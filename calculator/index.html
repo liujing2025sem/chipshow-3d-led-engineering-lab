@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Calculate whole LED cabinets, compare NovaStar primary outputs and measure projected louver openings. A free, offline engineering tool from Chipshow.">
+<title>LED wall calculator · Chipshow</title>
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "LED wall calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "JavaScript with BigInt support",
+  "author": {"@type": "Organization", "name": "Chipshow"},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "featureList": ["Whole-cabinet inside fit", "NovaStar primary port comparison", "Projected louver openings", "Copy Engineering Summary"],
+  "citation": [
+    "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+    "https://www.chipshow.com/led-engineering/500x500-vs-500x1000-cabinet-matrix-16x9-math/",
+    "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/"
+  ]
+}
+</script>
+<style>
+:root{--paper:#F7F8F7;--white:#FFFFFF;--green:#0C6F47;--ink:#19231f;--muted:#58665f;--line:#dde4df;--mint:#eaf5ee;--amber:#944608}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit}
+button{border:0;background:none;padding:0;cursor:pointer}
+button:disabled{cursor:default;opacity:.52}
+:focus-visible{outline:3px solid #2c956e;outline-offset:3px}
+p,h1,h2,h3,fieldset,figure{margin:0}
+a,.quiet:hover{color:var(--green);text-underline-offset:3px}
+.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1160px,92%);margin:auto}
+.row,.brand,.quiet,.copy,.choices button,.legend,.key{display:flex;align-items:center}
+.row{justify-content:space-between;gap:12px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{height:68px}
+.brand{gap:9px;font-size:23px;font-weight:700;letter-spacing:-.9px}
+.brand svg{width:30px;height:30px;fill:var(--green)}
+.quiet{gap:7px;font-size:14px;color:var(--muted);font-weight:500;min-height:40px}
+main{padding-top:34px}
+h1{font-size:clamp(36px,3.25vw,48px);letter-spacing:-.048em;line-height:1.13;font-weight:620}
+.intro{margin:8px 0 25px;font-size:17px;color:var(--muted);letter-spacing:-.01em}
+.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.choices button{gap:12px;padding:15px 17px;min-height:60px;background:var(--white);border:1px solid var(--line);border-radius:13px;letter-spacing:-.015em;font-weight:550;text-align:left;line-height:1.25}
+.choices .icon{width:25px;height:25px;color:#53655c;stroke-width:1.45}
+.choices button:hover{border-color:#85af99}
+.choices [aria-pressed=true]{color:var(--green);border-color:var(--green);background:var(--mint);box-shadow:inset 0 0 0 .5px var(--green)}
+.choices [aria-pressed=true] .icon{color:var(--green)}
+.workspace{display:grid;grid-template-columns:32% 1fr;gap:20px;align-items:start}
+article,aside,dialog{background:var(--white);border:1px solid #e2e7e3;border-radius:20px;box-shadow:0 3px 10px #1f372706,0 1px 2px #1f372704;min-width:0;padding:26px 28px}
+aside{padding-top:20px}
+h2{font-size:22px;letter-spacing:-.035em;font-weight:620}
+h3,legend{font-weight:600;letter-spacing:-.015em}
+#reset{color:var(--green);font-size:13px}
+#reset .icon{width:16px}
+fieldset{border:0;padding:0;min-width:0;margin-top:20px}
+legend{padding:0;margin-bottom:10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:13px;color:var(--muted);min-width:0}
+.control{margin-top:5px;display:flex;align-items:center;gap:4px;padding:0 12px;height:48px;border:1px solid #cfd8d2;border-radius:10px;background:#fbfcfb}
+.control:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #0c6f471e;background:var(--white)}
+.control:has(:invalid){border-color:#bf6c34}
+input{width:100%;min-width:0;outline:none!important;background:transparent;border:0;padding:0;color:var(--ink);font-size:17px;font-weight:500;font-variant-numeric:tabular-nums}
+.hint,.fine,.legend,footer,dialog p,dialog li{color:var(--muted)}
+.hint{display:flex;gap:10px;border-top:1px solid var(--line);margin-top:26px;padding-top:19px;font-size:14px;line-height:1.55}
+.hint .icon{color:var(--green);margin-top:2px}
+#error,.warn{color:var(--amber);font-size:14px}
+#error:not(:empty){margin-top:14px}
+.headline{font-size:clamp(25px,2.25vw,34px);font-weight:620;line-height:1.14;letter-spacing:-.04em;overflow-wrap:anywhere}
+#subtitle{color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+.copy{color:white;background:var(--green);border-radius:10px;gap:8px;font-size:14px;font-weight:550;padding:13px 16px;flex-shrink:0;justify-content:center;letter-spacing:-.01em}
+.copy:hover{background:#095b3c}
+#results{overflow-wrap:anywhere}
+figure{margin:20px 0 14px;padding:16px 12px 12px;border-radius:12px;background-color:var(--paper);background-image:radial-gradient(#dce5df .75px,transparent 1px);background-size:13px 13px}
+.drawing{width:100%;display:block;max-height:230px}
+.legend{justify-content:center;gap:20px;font-size:12px;margin-top:10px;flex-wrap:wrap}
+.key{gap:6px}
+.swatch{width:12px;height:12px;border-radius:3px;border:1px solid #348964;background:#83c6a4}
+.hatch{border-color:#aab9b1;background:repeating-linear-gradient(-45deg,#fff 0px 3px,#b4c3bc 3px 4px)}
+table{border-collapse:collapse;width:100%;margin-top:10px;font-size:14px}
+td,th{padding:10px 4px;text-align:right;border-bottom:1px solid #e6ebe7}
+th:first-child{text-align:left}
+thead th{font-weight:500;font-size:13px;color:var(--muted)}
+tbody th{font-weight:500}
+td{font-weight:550}
+tbody tr:last-child>*{border:0}
+td strong{color:var(--green);font-weight:650}
+th small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.fine,.alert{margin-top:14px;font-size:13px;line-height:1.55}
+.alert{border-radius:10px;background:#f1f7f3;color:#205539;padding:13px 15px;font-size:14px}
+.alert.warn{background:#fff5e8;color:var(--amber)}
+.ports{margin-top:16px}
+.ports td:last-child{font-size:18px}
+footer.wrap{margin:24px auto 32px;display:flex;gap:8px 24px;justify-content:space-between;font-size:13px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:500}
+footer a:hover{text-decoration:underline}
+#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);width:max-content;max-width:92vw;border-radius:12px;padding:14px 20px;background:#202823;color:white;box-shadow:0 5px 25px #11251524;z-index:1}
+#toast:empty{display:none}
+dialog{max-width:min(92vw,590px);max-height:88vh}
+dialog::backdrop{background:#12211745}
+dialog h3{margin:20px 0 5px}
+dialog a{display:block;margin-top:7px}
+dialog .quiet{min-width:40px;justify-content:center;font-size:25px}
+@media(max-width:1060px){
+.workspace{grid-template-columns:34% 1fr;gap:14px}
+article,aside{padding:20px}
+.choices button{gap:8px;padding:12px;font-size:14px}
+.choices{gap:8px}
+.copy{font-size:13px;padding:12px}
+.pair{gap:8px}
+.control{padding:0 8px}
+}
+@media(max-width:850px){
+.wrap{width:min(92%,710px)}
+.workspace{grid-template-columns:1fr}
+.choices{grid-template-columns:1fr 1fr;margin-bottom:14px}
+#inputs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+fieldset{margin-top:8px}
+.hint{margin-top:16px;padding-top:14px}
+}
+@media(max-width:600px){
+header .wrap{height:57px}
+.brand{font-size:20px;gap:7px}
+.brand svg{width:26px}
+.quiet{font-size:13px;gap:5px}
+main{padding-top:23px}
+h1{font-size:33px}
+.intro{font-size:15px;margin:6px 0 17px}
+.choices button{min-height:58px;gap:8px;padding:10px;font-size:13px;line-height:1.32;border-radius:10px}
+.choices .icon{height:22px;width:22px}
+article,aside{border-radius:16px;padding:17px}
+aside{padding-top:10px}
+h2{font-size:20px}
+#inputs{grid-template-columns:1fr;gap:5px}
+legend{margin-bottom:5px;font-size:14px}
+.control{height:42px;margin-top:3px;padding:0 11px}
+.pair{gap:10px}
+.hint{font-size:13px;margin-top:15px;padding-top:12px}
+article{display:flex;flex-direction:column}
+.output{display:contents}
+.copy{order:1;margin-top:14px;min-height:46px;font-size:14px}
+#subtitle{font-size:14px}
+figure{margin:14px 0 8px;padding:10px 2px}
+.legend{font-size:11px;gap:10px;margin-top:6px}
+.drawing text{font-size:23px}
+td,th{padding:9px 2px;font-size:13px}
+thead th{font-size:12px}
+.ports{table-layout:fixed}
+.ports th:first-child{width:35%}
+.ports th:nth-child(2){width:21%}
+.ports th:nth-child(3){width:14%}
+.ports th:nth-child(4){width:14%}
+.ports th,.ports td,.ports small{font-size:11px}
+.ports td:last-child{font-size:15px}
+footer.wrap{margin:19px auto 24px;display:grid}
+dialog{padding:19px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap row">
+    <div class="brand">
+      <svg viewBox="0 0 30 30" aria-hidden="true">
+        <defs><circle id="led" r="2.55"/></defs>
+        <use href="#led" x="9" y="3"/><use href="#led" x="15" y="3"/><use href="#led" x="21" y="3"/><use href="#led" x="27" y="3" opacity=".48"/>
+        <use href="#led" x="3" y="9"/><use href="#led" x="9" y="9"/><use href="#led" x="15" y="9" opacity=".55"/>
+        <use href="#led" x="3" y="15"/><use href="#led" x="9" y="15"/>
+        <use href="#led" x="3" y="21"/><use href="#led" x="9" y="21"/><use href="#led" x="15" y="21" opacity=".55"/>
+        <use href="#led" x="9" y="27"/><use href="#led" x="15" y="27"/><use href="#led" x="21" y="27"/><use href="#led" x="27" y="27" opacity=".48"/>
+      </svg>Chipshow
+    </div>
+    <button id="guide" class="quiet" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Calculation guide</button>
+  </div>
+</header>
+<main class="wrap">
+  <h1>LED wall calculator</h1>
+  <p class="intro">Fit whole cabinets, compare controller ports and measure louver openings.</p>
+  <nav class="choices" aria-label="Scenario presets">
+    <button aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="3.5" width="21" height="12" rx="1.6"/><path d="M10 15.5v5m4-5v5m-7 0h10M5 7h14M5 10h9"/></svg>14×48 ft Bulletin</button>
+    <button aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="1.5"/><path d="M2 9.3h20M2 14.7h20M8.7 4v16m6.6-16v16"/></svg>UHD 3840×2160</button>
+    <button aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="6" rx="1"/><path d="M12 8v4M4 16v-4h16v4m-8 0v-4"/><rect x="1" y="16" width="6" height="5" rx="1"/><rect x="9" y="16" width="6" height="5" rx="1"/><rect x="17" y="16" width="6" height="5" rx="1"/></svg>10-Cabinet 4th-Port Trap</button>
+    <button aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3.5" width="20" height="17" rx="1.5"/><path d="M5 7.5h14M5 10.5h14M5 13.5h14M5 16.5h14"/></svg>1000×500 Louver Facade</button>
+  </nav>
+  <div class="workspace">
+    <aside>
+      <div class="row"><h2 id="input-title">Dimensions</h2>
+        <button class="quiet" id="reset"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6m-6 0a9 9 0 1 1 1.3 7"/></svg>Reset</button>
+      </div>
+      <div id="inputs"></div>
+      <p id="error" role="alert"></p>
+      <div class="hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg><p id="hint"></p></div>
+    </aside>
+    <article aria-label="Calculation results">
+      <div class="output row">
+        <div aria-live="polite"><h2 class="headline" id="headline">232 cabinets</h2><p id="subtitle">29 columns × 8 rows</p></div>
+        <button class="copy" id="copy" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1"/></svg>Copy Engineering Summary</button>
+      </div>
+      <div id="results">
+        <p class="fine">A clear 48 × 14 ft opening fits 29 × 8 whole 500 mm squares, with 130.4 × 267.2 mm left over.</p>
+        <table aria-label="UHD example at 8-bit 60 Hz"><thead><tr><th>64 cabinets, 480 × 270 px each</th><th>Primary ports</th></tr></thead>
+          <tbody><tr><th>MX40 Pro v1.5.0 · 1G</th><td>13</td></tr><tr><th>COEX xR v1.0.1 · 5G</th><td>4</td></tr><tr><th>CX40 Pro v1.5.0 · 5G</th><td>3</td></tr></tbody>
+        </table>
+        <noscript>Enable JavaScript to edit the four examples and copy a summary.</noscript>
+      </div>
+    </article>
+  </div>
+</main>
+<footer class="wrap eng-spec-note">
+  <span>Free to use · Calculations stay on this device</span>
+  <a href="https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/">Chipshow native pixel worksheet ↗</a>
+</footer>
+<dialog id="notes" aria-labelledby="notes-title">
+  <div class="row"><h2 id="notes-title">Calculation guide</h2><form method="dialog"><button aria-label="Close" class="quiet">×</button></form></div>
+  <h3>Inside fit</h3>
+  <p>Use the opening after trim and clearance. One foot equals 304.8 mm. Divide each clear dimension by the corresponding cabinet size and take the whole part. The remainders are total spare lengths. Half of each is the margin on one edge of a centered grid.</p>
+  <a href="https://www.chipshow.com/led-engineering/500x500-vs-500x1000-cabinet-matrix-16x9-math/">Compare cabinet formats ↗</a>
+  <h3>Primary outputs at 8-bit, 60 Hz</h3>
+  <p>For each profile, divide the full-width port budget by pixels per cabinet and round down. Divide cabinet count by that capacity and round up. Pooling all pixels gives only a lower bound. Check routes, backups, input, firmware and load rectangles in VMP. Widths below 128 px may reduce the usable budget.</p>
+  <p class="fine">NovaStar tables in pixels per port · MX40 Pro v1.5.0, p. 42 (659,722) · COEX xR v1.0.1, p. 24 (2,592,000) · CX40 Pro v1.5.0, p. 33 (2,951,200). Both chassis examples use 9,000,000 px.</p>
+  <h3>Louver projection</h3>
+  <p>Count only gaps between bars. Divide their projected area by the outer rectangle. The repeat fraction uses one gap divided by one bar plus one gap. Optical transmission and wind loads require separate evidence.</p>
+  <a href="https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/">Compare façade sections ↗</a>
+  <p class="fine">Generic Reference Geometry — Confirm Project Mechanical Drawing per BOM</p>
+</dialog>
+<div id="toast" role="status"></div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const presets = [...document.querySelectorAll(".choices button")];
+const profiles = [
+  ["MX40 Pro v1.5.0","1G · A10s Pro",659722n,20n],
+  ["COEX xR v1.0.1","5G · CX40 Pro + CA50E",2592000n,6n],
+  ["CX40 Pro v1.5.0","5G · CA50E or XA50 Pro",2951200n,6n]
+];
+const portFields = [["Wall grid","Columns","Rows",""],["Cabinet raster","Width","Height","px"]];
+const scenarios = [
+  {title:"Dimensions",groups:[["Clear opening","Width","Height","mm"],["Cabinet face","Width","Height","mm"]],
+   values:["14630.4","4267.2","500","500"],run:fit,
+   hint:"Enter the clear opening after trim and service allowances. All cabinets use one orientation with no added gaps."},
+  {title:"Wall configuration",groups:portFields,values:["8","8","480","270"],run:ports,
+   hint:"Count primary feeds at 8-bit, 60 Hz with full load width. Keep each cabinet on a single output."},
+  {title:"Wall configuration",groups:portFields,values:["5","2","512","384"],run:ports,
+   hint:"This example reserves only three MX40 Pro outputs for the wall. Compare pooled pixels with whole cabinets."},
+  {title:"Louver geometry",groups:[["Panel","Width","Side rail","mm"],["Mechanical repeat","Bar height","Clear gap","mm"]],
+   values:["1000","30","20","20"],run:louver,
+   hint:"Twelve bars leave eleven clear slots. Two fixed 20 mm flanges complete the height. Each side rail has the width shown."}
+];
+let active = 0;
+let summary;
+let toastTimer;
+const num = value => value.toLocaleString("en-US");
+const ceil = (n,d) => (n+d-1n)/d;
+function decimal(value, places) {
+  const scale = 10n ** BigInt(places);
+  const digits = String(value % scale).padStart(places,"0").replace(/0+$/,"");
+  return num(value / scale) + (digits ? "." + digits : "");
+}
+const mm = length => decimal(length,3) + " mm";
+const margin = length => decimal(length*5n,4) + " mm";
+const percent = (part,whole) => decimal((part*10000n + whole/2n) / whole,2) + "%";
+const label = "Generic Reference Geometry — Confirm Project Mechanical Drawing per BOM";
+function table(title,headers,rows,style="") {
+  return `<table class="${style}" aria-label="${title}"><thead><tr>${headers.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(([name,...cells])=>`<tr><th scope="row">${name}</th>${cells.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+// Floating point is confined to drawing coordinates. The drawing uses one repeating tile, even for very large grids.
+function diagram(w,h,dx,dy,cellW,cellH,clear,caption) {
+  const scale = Math.min(596/Number(w),176/Number(h));
+  const [W,H,X,Y,C,R] = [w,h,dx,dy,cellW,cellH].map(n=>Number(n)*scale);
+  const x = 364-W/2, y = 128-H/2;
+  const fill = clear ? "#f8fbf9" : "url(#spare)";
+  const hair = Math.min(1.1,C/6,R/6);
+  return `<figure><svg class="drawing" viewBox="0 -6 686 234" role="img" aria-label="${caption}">
+    <defs>
+      <pattern id="spare" width="6" height="6" patternUnits="userSpaceOnUse">
+        <path d="M0 6L6 0" stroke="#b8c7bf" stroke-width="1.3"/>
+      </pattern>
+      <pattern id="module" width="${C}" height="${R}" patternUnits="userSpaceOnUse">
+        <rect width="${C}" height="${R}" fill="#93d1b1" stroke="#fff" stroke-width="${hair}"/>
+        <rect x="${hair}" y="${hair}" width="${C-2*hair}" height="${R-2*hair}" rx="1" fill="none" stroke="#428862" stroke-width="${hair*.62}"/>
+      </pattern>
+    </defs>
+    <g stroke="#87988f" stroke-width="1.2" fill="none">
+      <path d="M${x} ${y-9}v-11m0 5h${W}m0 -5v11M${x-9} ${y}h-11m5 0v${H}m-5 0h11"/>
+    </g>
+    <g font-size="15" font-weight="550" fill="#45554d" text-anchor="middle">
+      <text x="364" y="${y-23}">${mm(w)}</text>
+      <text transform="translate(${x-24} 128) rotate(-90)">${mm(h)}</text>
+    </g>
+    <g transform="translate(${x} ${y})">
+      <rect width="${W}" height="${H}" fill="${clear?"#87c9a6":fill}" stroke="#749183" stroke-width="1" stroke-dasharray="${clear?"none":"4 3"}"/>
+      ${clear ? Array.from({length:11},(_,i)=>`<rect x="${X}" y="${Y+(i+1)*R+i*C}" width="${W-2*X}" height="${C}" fill="${fill}"/>`).join("")
+      : `<g transform="translate(${X/2} ${Y/2})"><rect width="${W-X}" height="${H-Y}" fill="url(#module)"/></g>`}
+    </g>
+    </svg><figcaption class="legend"><span class="key"><i class="swatch"></i>${clear?"Bars and frame":"Cabinet"}</span>
+    ${clear?"Clear slots in white":`<span class="key"><i class="swatch hatch"></i>Unused opening</span>`}
+    </figcaption></figure>`;
+}
+function fit([w,h,cw,ch]) {
+  const col=w/cw, row=h/ch, count=col*row;
+  const dx=w%cw, dy=h%ch;
+  const description = `${num(col)} ${col===1n?"column":"columns"} × ${num(row)} ${row===1n?"row":"rows"}`;
+  const data = count ? [["Tiled size",mm(w-dx),mm(h-dy)],["Total spare",mm(dx),mm(dy)],["Margin per edge",margin(dx),margin(dy)]]
+    : [["Clear opening",mm(w),mm(h)],["Cabinet face",mm(cw),mm(ch)]];
+  const view = count ? diagram(w,h,dx,dy,cw,ch,false,description)
+    : '<p class="alert warn">No complete cabinet fits. Reduce the cabinet size or increase the opening.</p>';
+  return [`${num(count)} ${count===1n?"cabinet":"cabinets"}`,description,
+    view + table("Centered inside fit",["Measurement","Width","Height"],data),
+    `Clear opening ${mm(w)} × ${mm(h)}. Cabinet ${mm(cw)} × ${mm(ch)}. Centered grid with no extra gaps.`];
+}
+function ports([columns,rows,w,h]) {
+  const count=columns*rows, pixels=w*h, total=count*pixels;
+  const headroom=9000000n-total;
+  const matrix=profiles.map(([model,receiver,budget,outputs],i)=>{
+    const units=budget/pixels, minimum=ceil(total,budget);
+    const available=active===2 && i===0 ? 3n : outputs;
+    const name=`${model}<small> ${receiver}</small>`;
+    if (!units) return [name,num(budget),"0",num(minimum),'<span class="warn">No fit</span>'];
+    const needed=ceil(count,units);
+    const result=needed>available ? `<span class="warn">${num(needed)}<small> &gt; ${available} free</small></span>` : `<strong>${num(needed)}</strong> / ${available}`;
+    return [name,num(budget),num(units),num(minimum),result];
+  });
+  const unitLimit=profiles[0][2]/pixels;
+  const pooled=ceil(total,profiles[0][2]);
+  const issue=unitLimit && ceil(count,unitLimit)>pooled;
+  const comparison=issue ? `MX40 Pro · ${num(pooled)} pooled outputs carry only ${num(pooled*unitLimit)} intact cabinets. Plan ${num(ceil(count,unitLimit))} primary outputs.`
+    : "Pooled counts divide total pixels by port capacity. Primary counts keep each cabinet intact.";
+  const status=headroom<0n ? `${num(-headroom)} px over the 9,000,000 px chassis limit` : `${num(headroom)} px of headroom on a 9,000,000 px chassis`;
+  return [`${num(columns*w)} × ${num(rows*h)} px`, `${num(count)} cabinets · ${num(total)} pixels`,
+    `<p class="alert ${headroom<0n?"warn":""}">${status}</p>`+
+    table("NovaStar full-width profiles",["Profile","px / port","Units / port","Pooled","Ports / free"],matrix,"ports")+
+    `<p class="alert ${issue?"warn":""}">${comparison}</p>
+    <p class="fine">8-bit, 60 Hz · Primary outputs only. “No fit” means one cabinet exceeds a port. Verify full load width, routing, firmware, canvas and backups in VMP.</p>`,
+    `Grid ${columns} × ${rows}. Cabinet ${w} × ${h} px. Primary requirement / available outputs.`];
+}
+function louver([w,rail,bar,gap]) {
+  const span=w-2n*rail, flange=20000n;
+  const h=2n*flange+12n*bar+11n*gap;
+  const open=11n*span*gap, face=w*h;
+  const ratio=percent(open,face);
+  const data=[["One repeat",`${mm(gap)} ÷ ${mm(bar+gap)}`,percent(gap,bar+gap)],
+    ["Clear slots",`11 × ${mm(span)} × ${mm(gap)}`,decimal(open,6)+" mm²"],
+    ["Panel face",`${mm(w)} × ${mm(h)}`,decimal(face,6)+" mm²"]];
+  return [ratio+" open", "Projected face · 12 bars and 11 clear slots",
+    diagram(w,h,rail,flange,gap,bar,true,"Front elevation with eleven clear slots")+
+    table("Projected void area",["Boundary","Calculation","Result"],data)+
+    `<p class="fine">${label}. Projected openings do not establish wind relief or optical transmission.</p>`,
+    `Side rails ${mm(rail)} each. Bars ${mm(bar)} high. Top and bottom flanges 20 mm each.`];
+}
+
+function update() {
+  const fields=[...$("inputs").querySelectorAll("input")];
+  const invalid=fields.find(f=>!f.validity.valid);
+  const values=invalid ? [] : fields.map(field=>{
+    const [whole,fraction=""]=field.value.split(".");
+    return BigInt(whole+fraction.padEnd(Number(field.dataset.scale),"0"));
+  });
+  let message=invalid ? "Use up to 12 digits. Enter positive whole counts or positive mm values with up to three decimals." : "";
+  if (active===3 && !invalid && values[0]<=2n*values[1]) message="Panel width must exceed both side rails combined.";
+  $("error").textContent=message;
+  $("copy").disabled=Boolean(message);
+  $("toast").textContent="";
+  if (message) {
+    $("headline").textContent="Check dimensions";
+    $("subtitle").textContent=$("results").textContent="";
+    return;
+  }
+  const [title,detail,html,basis]=scenarios[active].run(values);
+  $("headline").textContent=title;
+  $("subtitle").textContent=detail;
+  $("results").innerHTML=html;
+  const lines=[...$("results").querySelectorAll("tr,p")].map(line=>
+    line.matches("tr") ? [...line.cells].map(cell=>cell.textContent).join(" | ") : line.textContent);
+  summary=["Chipshow · LED wall calculator",title,detail,basis,...lines].join("\n");
+}
+function select(index) {
+  active=index;
+  presets.forEach((button,i)=>button.setAttribute("aria-pressed",String(index===i)));
+  const {title,groups,values,hint}=scenarios[index];
+  $("input-title").textContent=title;
+  $("hint").textContent=hint;
+  $("inputs").innerHTML=groups.map(([legend,left,right,unit],i)=>{
+    const dimension=unit==="mm";
+    const pattern=dimension ? "(?=.*[1-9])[0-9]{1,12}([.][0-9]{1,3})?" : "[1-9][0-9]{0,11}";
+    const pair=[left,right].map((field,j)=>`<label>${field}<span class="control"><input required
+      aria-label="${legend} ${field.toLowerCase()}" inputmode="${dimension?"decimal":"numeric"}" pattern="${pattern}"
+      data-scale="${dimension?3:0}" value="${values[2*i+j]}">${unit}</span></label>`).join("");
+    return `<fieldset><legend>${legend}</legend><div class="pair">${pair}</div></fieldset>`;
+  }).join("");
+  update();
+}
+$("inputs").addEventListener("input",update);
+presets.forEach((button,i)=>button.onclick=()=>select(i));
+$("reset").onclick=()=>select(active);
+$("guide").onclick=()=>$("notes").showModal();
+$("copy").onclick=async()=>{
+  clearTimeout(toastTimer);
+  try {
+    await navigator.clipboard.writeText(summary);
+    $("toast").textContent="Copied to clipboard";
+  } catch (error) {
+    $("toast").textContent="Clipboard unavailable. Allow clipboard access and try again.";
+  }
+  toastTimer=setTimeout(()=>$("toast").textContent="",3000);
+};
+select(0);
+</script>
+</body>
+</html>

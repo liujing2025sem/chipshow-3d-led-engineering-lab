@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configuration Handoff Preview | Chipshow</title>
+<style>
+  :root { --bg:#f7f9fb; --card:#fff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --brand:#00613a; --brand-dark:#004c2d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  main { max-width:760px; margin:40px auto; padding:0 20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px; box-shadow:0 10px 30px rgba(15,23,42,.05); }
+  .badge { display:inline-block; background:#e6f4ee; color:var(--brand); font-weight:600; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.03em; }
+  h1 { margin:14px 0 8px; font-size:26px; }
+  p { color:var(--muted); margin:0 0 18px; }
+  table { width:100%; border-collapse:collapse; margin:18px 0 24px; font-size:14px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); width:38%; font-weight:600; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; }
+  a.btn { display:inline-flex; align-items:center; justify-content:center; padding:11px 18px; border-radius:10px; text-decoration:none; font-weight:600; font-size:14px; }
+  a.primary { background:var(--brand); color:#fff; }
+  a.primary:hover { background:var(--brand-dark); }
+  a.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .note { margin-top:18px; font-size:12.5px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="badge">LOCAL / GITHUB PAGES PREVIEW HANDOFF</span>
+    <h1>Engineering Inquiry Configuration Preview</h1>
+    <p>Your selected LED wall configuration was carried safely via <code>?studio_cfg=</code> (zero personal data, zero WordPress <code>?s=</code> conflict).</p>
+    <table id="spec-table">
+      <tbody><tr><th>Status</th><td>Reading configuration...</td></tr></tbody>
+    </table>
+    <div class="actions">
+      <a id="live-link" class="btn primary" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">Open Chipshow Official Contact Form</a>
+      <a class="btn ghost" href="../tools/led-wall-configurator/">Back to 3D Wall Configurator</a>
+      <a class="btn ghost" href="../">Back to Unified Hub</a>
+    </div>
+    <p class="note">Preview mode only: no data has been submitted automatically. Click the primary button above to continue on chipshow.com.</p>
+  </section>
+</main>
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  const values = params.getAll('studio_cfg');
+  const tbody = document.querySelector('#spec-table tbody');
+  const liveLink = document.getElementById('live-link');
+  function row(k, v) {
+    const tr = document.createElement('tr');
+    const th = document.createElement('th');
+    const td = document.createElement('td');
+    th.textContent = k;
+    td.textContent = String(v);
+    tr.append(th, td);
+    return tr;
+  }
+  if (values.length !== 1 || !/^[A-Za-z0-9_-]+$/.test(values[0])) {
+    tbody.replaceChildren(row('Configuration', 'No studio_cfg payload supplied — open the 3D Wall Configurator to generate one.'));
+    return;
+  }
+  const raw = values[0];
+  liveLink.href = 'https://www.chipshow.com/contact/?studio_cfg=' + encodeURIComponent(raw);
+  try {
+    const b64 = raw.replace(/-/g, '+').replace(/_/g, '/');
+    const pad = '='.repeat((4 - (b64.length % 4)) % 4);
+    const bytes = Uint8Array.from(atob(b64 + pad), c => c.charCodeAt(0));
+    const cfg = JSON.parse(new TextDecoder().decode(bytes));
+    const rows = [
+      ['Market', cfg.market ?? '—'],
+      ['Environment', cfg.envDomain ?? '—'],
+      ['Pixel Pitch', cfg.pitchUm ? (cfg.pitchUm / 1000) + ' mm' : '—'],
+      ['Wall Dimensions', (cfg.wMm && cfg.hMm) ? (cfg.wMm + ' × ' + cfg.hMm + ' mm') : '—'],
+      ['Site Voltage', cfg.siteV ? (cfg.siteV + ' V') : '—'],
+      ['Controller', cfg.controller ?? '—'],
+      ['Catalog Version', cfg.catalogVersion ?? '—'],
+    ];
+    tbody.replaceChildren(...rows.map(([k, v]) => row(k, v)));
+  } catch (err) {
+    tbody.replaceChildren(row('Configuration', 'Could not decode studio_cfg payload cleanly.'));
+  }
+})();
+</script>
+</body>
+</html>

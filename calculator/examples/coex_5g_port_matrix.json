@@ -1,0 +1,53 @@
+{
+  "bits": 8,
+  "frame_rate_hz": 60,
+  "cabinet_px": [
+    480,
+    270
+  ],
+  "count": 64,
+  "assumption": "Primary only. Intact cabinets, full tabulated load widths. Check firmware and routing.",
+  "profiles": [
+    {
+      "profile": "MX40 Pro v1.5.0 / A10s Pro / 1G",
+      "budget_px": 659722,
+      "per_port": 5,
+      "primary_groups": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "profile": "COEX xR v1.0.1 / CX40 Pro + CA50E / 5G",
+      "budget_px": 2592000,
+      "per_port": 20,
+      "primary_groups": [
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "profile": "CX40 Pro v1.5.0 / CA50E or XA50 Pro / 5G",
+      "budget_px": 2951200,
+      "per_port": 22,
+      "primary_groups": [
+        22,
+        21,
+        21
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED wall configurator for size and native resolution | Chipshow</title>
+<meta name="description" content="Calculate wall dimensions and cabinet count, check native resolution and see how a 4K UHD source fits an indoor LED wall.">
+<link rel="canonical" href="https://www.chipshow.com/tools/led-wall-configurator/">
+<meta property="og:title" content="LED wall configurator for size and native resolution | Chipshow">
+<meta property="og:description" content="Calculate wall dimensions and cabinet count, check native resolution and see how a 4K UHD source fits an indoor LED wall.">
+<meta property="og:url" content="https://www.chipshow.com/tools/led-wall-configurator/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../../assets/style-CrZMkHHu.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><nav class="wrap" aria-label="Tools">
+  <a href="../../tools/" class="wordmark" aria-label="Chipshow tools">CHIPSHOW</a>
+  <a href="../../tools/" class="nav-hub">All tools</a>
+  <a href="../../tools/led-wall-configurator/" class="nav-config" aria-current="page">Wall configurator</a>
+  <a href="../../contact/" class="contact">Contact engineering <span class="glyph" aria-hidden="true" style="--icon:url('../../assets/arrow.svg')"></span></a>
+</nav></header>
+<main id="main" class="wrap planner">
+    <div class="page-title">
+      <h1>LED wall configurator</h1>
+      <div class="utilities enhance">
+        <button id="share"><span class="glyph" aria-hidden="true" style="--icon:url('../../assets/link.svg')"></span> Copy link</button>
+        <button id="print"><span class="glyph" aria-hidden="true" style="--icon:url('../../assets/print.svg')"></span> Print</button>
+      </div>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <label id="manual-copy" hidden>Copy the configuration link<input readonly type="url"></label>
+    <dl data-direct-answer aria-live="polite" class="answer">
+      <div><dt>Wall size</dt><dd><span data-value="size">5.12 × 2.88</span> <small>m</small></dd></div>
+      <div><dt>Cabinets</dt><dd><span data-value="count">48</span> <small><span data-value="grid">8 × 6</span> grid</small></dd></div>
+      <div><dt>Native resolution</dt><dd><span data-value="resolution">4096 × 2304</span> <small><span data-value="resolutionUnit">px</span></small></dd></div>
+    </dl>
+    <div class="workspace">
+      <figure id="studio-preview" data-stage-state="idle">
+        <div class="toolbar">
+          <span id="face-label">Front elevation</span>
+          <button class="outline enhance" id="activate-3d"><span class="glyph" aria-hidden="true" style="--icon:url('../../assets/cube.svg')"></span> <span id="launch-label">Launch 3D</span></button>
+          <div id="stage-views" hidden>
+            <button data-mode="display" aria-pressed="true">Front</button>
+            <button data-mode="rear_signal" aria-pressed="false">Rear</button>
+            <button data-mode="service_70mm" aria-pressed="false">Service</button>
+          </div>
+          <button class="outline" id="back-2d" hidden>Back to 2D</button>
+        </div>
+        <div class="canvas-area">
+          <div class="elevation" aria-hidden="true">
+    <div class="wall" style="--nx:8;--ny:6;--ratio:1.7777777777777777">
+      <div class="ruler horizontal"><span data-value="width">5.12 m</span></div>
+      <div class="ruler vertical"><span data-value="height">2.88 m</span></div>
+      <div class="screen" style="--image:url('../../assets/display.svg')"></div>
+    </div></div>
+          <div id="stage-container" hidden></div>
+        </div>
+        <figcaption><span id="stage-detail"><span data-value="overview">8 columns × 6 rows of 640 × 480 mm cabinets</span></span><span id="stage-message" role="status"></span></figcaption>
+      </figure>
+      <section class="configure" aria-label="Configure your wall">
+        <div class="config-head"><h2>Wall layout</h2>
+          <button class="text-button enhance" id="reset"><span class="glyph" aria-hidden="true" style="--icon:url('../../assets/reset.svg')"></span> Reset</button></div>
+        <div id="scene-switch" class="switch enhance" role="group" aria-label="Installation">
+          <button data-scene="s1" aria-pressed="true">Indoor</button>
+          <button data-scene="s2" aria-pressed="false">Outdoor</button>
+        </div>
+        <div class="selected"><h3><span data-value="model">C-MAX-A P1.25 (COB)</span></h3>
+          <p><span data-value="cabinet">640 × 480 mm</span> cabinet · <span data-value="nits">500 nits</span></p></div>
+        <div class="axes enhance"><div class="dimension"><label for="columns">Columns</label><div class="stepper">
+    <button aria-label="Decrease columns" data-axis="columns" data-step="-1">−</button>
+    <input type="number" inputmode="numeric" min="1" max="32" required
+      id="columns" value="8" aria-describedby="input-error">
+    <button aria-label="Increase columns" data-axis="columns" data-step="1">+</button>
+  </div></div><div class="dimension"><label for="rows">Rows</label><div class="stepper">
+    <button aria-label="Decrease rows" data-axis="rows" data-step="-1">−</button>
+    <input type="number" inputmode="numeric" min="1" max="32" required
+      id="rows" value="6" aria-describedby="input-error">
+    <button aria-label="Increase rows" data-axis="rows" data-step="1">+</button>
+  </div></div></div>
+        <p id="input-error" role="alert" hidden>Enter 1 to 32 whole cabinets per side.</p>
+        <div class="area">Active area <strong><span data-value="area">14.746 m²</span></strong></div>
+        <p class="fine"><span data-value="clearance"></span></p>
+        <noscript><p>This indoor example uses eight columns and six rows. Enable JavaScript to change the layout or explore it in 3D.</p></noscript>
+        <a class="primary" data-contact href="../../contact/?studio_cfg=eyJiaXREZXB0aCI6OCwiY2F0YWxvZ1ZlcnNpb24iOiIyMDI2cTItMTM5YzBjMjFhNDM1IiwiY29udHJvbGxlciI6Im5vdmFzdGFyIiwiZW52RG9tYWluIjoiaW5kb29yIiwiZnBzIjo2MCwiaE1tIjoyODgwLCJsYW1wIjoic3RkIiwibWFya2V0IjoiVVMiLCJwYWNrTW9kZSI6bnVsbCwicGhhc2VzIjoxLCJwaXRjaFVtIjoxMjUwLCJwcm9kdWN0SWQiOiJkMS1maXhlZC0zYzhmODBhMTNiNTdkOTdjN2MyOCIsInNoYXBlIjp7ImtpbmQiOiJmbGF0In0sInNpdGVWIjoyNDAsInRpZXIiOiJzdGFuZGFyZCIsInYiOjEsIndNbSI6NTEyMH0">Request a project review <span class="glyph" aria-hidden="true" style="--icon:url('../../assets/arrow.svg')"></span></a>
+        <p class="context">Includes this layout and your <a href="#site">site settings</a>.</p>
+      </section>
+    </div>
+    <div class="engineering">
+      <section>
+        <h2><span data-value="heading">How does 4K UHD fit this wall?</span></h2><p><span data-value="mapping">Scale a 3840 × 2160 UHD source uniformly by 1.0667× to fill the wall. For 1:1 mapping, centre the image with 128 px on each side and 72 px above and below. No cropping is needed.</span></p>
+        <dl class="lines">
+          <div><dt>Pixels per cabinet</dt><dd><span data-value="pixelGrid">512 × 384 px</span></dd></div>
+          <div><dt>Peak power</dt><dd><span data-value="peak">Pending confirmation</span></dd></div>
+          <div><dt>Average power</dt><dd><span data-value="average">Pending confirmation</span></dd></div>
+          <div><dt>Cabinet weight, total</dt><dd><span data-value="weight">Pending confirmation</span></dd></div>
+        </dl>
+        <p class="fine"><span data-value="footnote"></span></p>
+        <a data-contact href="../../contact/?studio_cfg=eyJiaXREZXB0aCI6OCwiY2F0YWxvZ1ZlcnNpb24iOiIyMDI2cTItMTM5YzBjMjFhNDM1IiwiY29udHJvbGxlciI6Im5vdmFzdGFyIiwiZW52RG9tYWluIjoiaW5kb29yIiwiZnBzIjo2MCwiaE1tIjoyODgwLCJsYW1wIjoic3RkIiwibWFya2V0IjoiVVMiLCJwYWNrTW9kZSI6bnVsbCwicGhhc2VzIjoxLCJwaXRjaFVtIjoxMjUwLCJwcm9kdWN0SWQiOiJkMS1maXhlZC0zYzhmODBhMTNiNTdkOTdjN2MyOCIsInNoYXBlIjp7ImtpbmQiOiJmbGF0In0sInNpdGVWIjoyNDAsInRpZXIiOiJzdGFuZGFyZCIsInYiOjEsIndNbSI6NTEyMH0">Request the matching data sheet</a>
+      </section>
+      <div id="site"><section class="region"><h2>Which supply should the enquiry use?</h2>
+    <p>Choose the planning assumption that matches your site. Confirm the actual supply with your installer.</p>
+    <table data-spec><caption>Site conditions for the enquiry</caption><thead><tr>
+      <th scope="col" data-market="US">United States</th>
+      <th scope="col" data-market="EU">European Union</th>
+    </tr></thead><tbody><tr>
+      <td data-market="US">240 V AC, single phase</td><td data-market="EU">230 V AC, single phase</td>
+    </tr><tr class="market-choice">
+      <td data-market="US"><label><input type="radio" name="market" value="US" checked> Use US settings</label></td>
+      <td data-market="EU"><label><input type="radio" name="market" value="EU"> Use EU settings</label></td>
+    </tr></tbody></table>
+    <p class="fine" data-market="US">Cabinet depth is <span data-value="depth">48 mm</span> before mounting. For a wall-mounted display along a circulation path with a leading edge above 27 in and below 80 in, <a href="https://www.access-board.gov/ada/guides/chapter-3-protruding-objects/">ADA &#167;307.2</a> limits projection to 4 in (101.6 mm). Check the full projection, including the mount, on the site drawing.</p>
+  </section></div>
+    </div>
+    <nav class="next" aria-label="Next steps">
+      <a href="../../tools/mip-vs-cob-vs-smd-selector/">Compare MiP, COB and SMD <span class="glyph" aria-hidden="true" style="--icon:url('../../assets/arrow.svg')"></span></a>
+      <a href="../../tools/led-supplier-rfq-audit-checklist/">Review a supplier proposal <span class="glyph" aria-hidden="true" style="--icon:url('../../assets/arrow.svg')"></span></a>
+    </nav>
+  </main>
+<footer class="eng-spec-note"><div class="wrap">
+  <strong>Chipshow</strong>
+  <span>Verify site power, structural loads and installation clearances against the final project drawings.</span>
+</div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"LED wall configurator","url":"https://www.chipshow.com/tools/led-wall-configurator/","description":"Calculate wall dimensions and cabinet count, check native resolution and see how a 4K UHD source fits an indoor LED wall.","brand":{"@type":"Brand","name":"Chipshow"},"applicationCategory":"DesignApplication","operatingSystem":"Any"}</script>
+<script type="module" src="../../assets/client-DHWB1cZc.js"></script>
+</body></html>
