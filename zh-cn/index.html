@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED 显示屏 3D 配屏与箱体、控制器网口计算｜Chipshow 工程实验室</title>
+<meta name="description" content="在 Chipshow 3D 工程实验室，按安装净尺寸规划室内外 LED 显示屏，计算整箱拼接数量、整屏分辨率和控制器网口带载。旋转箱体查看内部结构，模拟真空吸盘前维护，调节巡演租赁屏的弧度锁，还能改变日照角度，观察透明屏灯条在地面上的投影。">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="x-default" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="en" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="ar" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="de" href="https://www.chipshow.com/3d-lab/de/">
+<link rel="alternate" hreflang="es" href="https://www.chipshow.com/3d-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="ja" href="https://www.chipshow.com/3d-lab/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.chipshow.com/3d-lab/pt-br/">
+<link rel="alternate" hreflang="vi" href="https://www.chipshow.com/3d-lab/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="nl" href="https://www.chipshow.com/3d-lab/nl/">
+<link rel="alternate" hreflang="it" href="https://www.chipshow.com/3d-lab/it/">
+<link rel="alternate" hreflang="ru" href="https://www.chipshow.com/3d-lab/ru/">
+<link rel="alternate" hreflang="tr" href="https://www.chipshow.com/3d-lab/tr/">
+<meta property="og:title" content="LED 显示屏 3D 配屏与箱体、控制器网口计算｜Chipshow 工程实验室">
+<meta property="og:description" content="在 Chipshow 3D 工程实验室，按安装净尺寸规划室内外 LED 显示屏，计算整箱拼接数量、整屏分辨率和控制器网口带载。旋转箱体查看内部结构，模拟真空吸盘前维护，调节巡演租赁屏的弧度锁，还能改变日照角度，观察透明屏灯条在地面上的投影。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="icon" href="../favicon.ico">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "LED 显示屏 3D 配屏与箱体、控制器网口计算｜Chipshow 工程实验室", "description": "在 Chipshow 3D 工程实验室，按安装净尺寸规划室内外 LED 显示屏，计算整箱拼接数量、整屏分辨率和控制器网口带载。旋转箱体查看内部结构，模拟真空吸盘前维护，调节巡演租赁屏的弧度锁，还能改变日照角度，观察透明屏灯条在地面上的投影。", "url": "https://www.chipshow.com/3d-lab/zh-cn/", "inLanguage": "zh-CN", "publisher": {"@type": "Organization", "name": "Chipshow", "url": "https://www.chipshow.com/"}, "hasPart": [{"@type": "WebApplication", "name": "Chipshow C-MAX-A COB 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/"}, {"@type": "WebApplication", "name": "Chipshow C-Shine-Plus 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-shine-plus/"}, {"@type": "WebApplication", "name": "Chipshow C-Fit-Easy & C-Trans 12-Louver 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"}, {"@type": "WebApplication", "name": "Chipshow 3D LED Wall Configurator", "url": "https://www.chipshow.com/3d-lab/wall-configurator/"}, {"@type": "WebApplication", "name": "Chipshow Integer LED Wall & Port Calculator", "url": "https://www.chipshow.com/3d-lab/port-calculator/"}]}</script>
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --brand: #00613a;
+    --brand-hover: #004c2d;
+    --brand-soft: #e6f4ee;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .nav-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--brand);
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: .04em;
+  }
+  .brand-mark {
+    width: 14px;
+    height: 18px;
+    border-left: 4px solid var(--brand);
+    border-right: 4px solid var(--brand);
+    transform: skewX(-12deg);
+    display: inline-block;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13.5px;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  nav a:hover { color: var(--brand); }
+  nav a.quote-link {
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-strip {
+    background: #f1f5f9;
+    border-bottom: 1px solid var(--line);
+  }
+  .lang-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .lang-label { color: var(--muted); font-weight: 700; margin-inline-end: 6px; }
+  .lang-pill {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+  }
+  .lang-pill:hover { color: var(--brand); background: #fff; border-color: var(--line); }
+  .lang-pill.active { background: var(--brand); color: #fff; }
+  main { max-width: 1220px; margin: 0 auto; padding: 30px 24px 60px; }
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 34px 30px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 26px;
+    align-items: center;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    letter-spacing: .04em;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 12px; font-size: clamp(25px, 2.9vw, 36px); line-height: 1.2; letter-spacing: -.02em; }
+  .hero p { margin: 0 0 20px; color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13.8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-hover); }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+  .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 15px; }
+  .metric strong { display: block; font-size: 20px; color: var(--ink); line-height: 1.2; }
+  .metric span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 32px 0 16px;
+    flex-wrap: wrap;
+  }
+  .section-head h2 { margin: 0; font-size: 20px; }
+  .section-head p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { border-color: #cbd5e1; box-shadow: 0 14px 32px rgba(15, 23, 42, .07); transform: translateY(-2px); }
+  .thumb { aspect-ratio: 16 / 10; background: #eef2f6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 17.5px; line-height: 1.3; }
+  .card p { margin: 0 0 16px; font-size: 13.6px; color: var(--muted); flex: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  footer {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 18px 24px 36px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding: 22px; }
+    .grid, .grid-two { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span><bdi>CHIPSHOW 3D LAB</bdi></a>
+    <nav aria-label="Primary">
+      <a href="../tools/led-wall-configurator/">3D 配屏</a>
+      <a href="../tools/">全部工具</a>
+      <a href="../showcases/Chipshow_CMAX_Lumiere.html?lang=zh">C-MAX-A COB</a>
+      <a href="../showcases/Chipshow_CShine_Plus_ArcStage.html?lang=zh">C-Shine-Plus</a>
+      <a href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html?lang=zh">C-Fit-Easy × C-Trans</a>
+      <a href="../calculator/index.html">网口计算</a>
+      <a class="quote-link" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">获取报价</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lang-strip" aria-label="Language switcher">
+  <div class="lang-inner">
+    <span class="lang-label">语言选择（15 种）:</span>
+      <a href="../" class="lang-pill">English</a>
+      <a href="../ar/" class="lang-pill">العربية</a>
+      <a href="../de/" class="lang-pill">Deutsch</a>
+      <a href="../es/" class="lang-pill">Español</a>
+      <a href="../fr/" class="lang-pill">Français</a>
+      <a href="../ja/" class="lang-pill">日本語</a>
+      <a href="../ko/" class="lang-pill">한국어</a>
+      <a href="../pt-br/" class="lang-pill">Português</a>
+      <a href="../vi/" class="lang-pill">Tiếng Việt</a>
+      <a href="../zh-cn/" aria-current="page" class="lang-pill active">简体中文</a>
+      <a href="../zh-tw/" class="lang-pill">繁體中文</a>
+      <a href="../nl/" class="lang-pill">Nederlands</a>
+      <a href="../it/" class="lang-pill">Italiano</a>
+      <a href="../ru/" class="lang-pill">Русский</a>
+      <a href="../tr/" class="lang-pill">Türkçe</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="pill">Chipshow 3D 工程实验室</span>
+      <h1>用 3D 规划你的 LED 显示屏</h1>
+      <p>拆开箱体看结构，调节巡演屏的拼接弧度，观察透明屏在阳光下的投影。选好箱体，排出行列，就能核对整屏尺寸和所需的控制器网口数。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../tools/led-wall-configurator/">开始配屏</a>
+        <a class="btn btn-secondary" href="../showcases/Chipshow_CMAX_Lumiere.html?lang=zh">查看 C-MAX-A COB</a>
+        <a class="btn btn-secondary" href="../calculator/index.html">计算箱体和网口数量</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric"><strong>3</strong><span>组交互式 3D 产品演示</span></div>
+      <div class="metric"><strong>6</strong><span>款工程工具与指南</span></div>
+      <div class="metric"><strong>60 FPS</strong><span>桌面端实测 · C-Shine-Plus 正面视图</span></div>
+      <div class="metric"><strong>免登录</strong><span>浏览器直接打开</span></div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>交互式 3D 产品展示</h2>
+    <p>拖动旋转模型，滚动鼠标滚轮缩放，用控制面板逐一操作各部件。</p>
+  </div>
+  <section class="grid">
+    <article class="card">
+      <div class="thumb"><img src="../previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">室内 COB · 640×480 mm</span>
+        <h3>C-MAX-A COB · Lumiere</h3>
+        <p>翻到背面，查看压铸镁合金背板的蜂窝筋结构。用真空吸盘从正面取下模组，模拟前维护，再通过爆炸图逐层查看内部构造。切换到高管会议室，在 4×3 箱体拼成的整屏上对比亮面与防眩光表面的反光效果。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CMAX_Lumiere.html?lang=zh">逐层查看箱体</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">巡演租赁 · 500×500 mm</span>
+        <h3>C-Shine-Plus · ArcStage</h3>
+        <p>动手操作 6 组机构。将弧度锁从 -10° 调到 +10°，快拆中脊电源盒，取下磁吸模组，再展开防撞护角、扣紧吊梁快锁，启动散热风扇。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CShine_Plus_ArcStage.html?lang=zh">试用六组机构</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 12-louver 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">户外固装与透明幕墙</span>
+        <h3>C-Fit-Easy × C-Trans · Solaris</h3>
+        <p>打开 C-Fit-Easy 户外固装箱体（960×960 mm）的 IP65 后门，查看双散热风扇。切换到 C-Trans 透明幕墙，改变太阳位置，实时观察 12 根 LED 格栅灯条在地面投下的阴影。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html?lang=zh">对比两款产品</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-head">
+    <h2>LED 配屏与工程精算</h2>
+    <p>核对整屏物理分辨率，预览 4K UHD 信号的画面适配效果，计算控制器各网口的带载量。</p>
+  </div>
+  <section class="grid grid-two">
+    <article class="card">
+      <div class="thumb"><img src="../previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">3D 配屏与工程工具</span>
+        <h3>Chipshow Studio LED 显示屏配置器</h3>
+        <p>切换室内或户外箱体，设置拼接行列数。进入前维护视图，查看模组向前抽出 70 mm 的行程。询价时，链接参数 ?studio_cfg= 会将当前配屏方案带入询价单。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../tools/led-wall-configurator/">打开 3D 配置器</a>
+          <a class="btn btn-secondary" href="../tools/">查看全部工程工具</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/integer_calculator.webp" alt="Chipshow Integer LED Wall Calculator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">按整箱计算</span>
+        <h3>箱体排布、控制器网口与格栅开孔率计算器</h3>
+        <p>按安装洞口净尺寸计算可容纳的整箱数量。以单个箱体由同一网口带载为前提，核算 1G / 5G 控制器网口的带载量和所需数量，再根据灯条间距计算幕墙正投影开孔率。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../calculator/index.html">打开计算器</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <span>Chipshow 3D 工程实验室</span>
+  <span>交互式 3D 模型根据产品工程结构重建。请对照工厂签署的图纸，确认最终机械与电气规格。</span>
+</footer>
+</body>
+</html>

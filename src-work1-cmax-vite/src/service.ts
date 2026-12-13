@@ -71,7 +71,7 @@ function printLayout() {
   return new T.MeshStandardMaterial({map:texture(c),roughness:.39,metalness:.26})
 }
 
-export const layerNames=['COB 光学封胶','RGB 发光基板','驱动 PCB','铝散热背板','镁合金背壳']
+export const layerNames=['COB resin','RGB substrate','Driver PCB','Heat spreader','Magnesium chassis'] as const
 export function moduleLayers() {
   const pcb = new Solids(), plate = new Solids(), tray = new Solids(), rgb = new Solids()
   // Z increases towards the viewer. The mating spring pins stop at the cold plate.

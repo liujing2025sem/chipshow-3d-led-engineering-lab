@@ -35,11 +35,14 @@ export function contact(w:number,h:number,face:boolean,art:T.Texture) {
       varying vec2 coord;
       void main() {
         vec2 p=(coord-.5)*vec2(1.78,.91);
-        float drop=exp(-6.*pow(abs(p.x*.98),4.)-18.*pow(abs(p.y-.05),2.));
-        float soft=exp(-125.*pow(max(abs(p.x)-.407,0.),2.)-124.*p.y*p.y);
-        float hard=exp(-800.*pow(max(abs(p.x)-.459,0.),2.)-1370.*p.y*p.y);
-        float core=exp(-4000.*pow(max(abs(p.x)-.477,0.),2.)-3900.*p.y*p.y);
-        float a=.16*drop+.25*soft+.32*hard+.265*core;
+        // Keep a narrow contact seam, with a wider, offset penumbra and no
+        // hard cutoff at the outer edge of the floor plane.
+        float x2=p.x*p.x;
+        float drop=exp(-6.8*x2*x2-17.*(p.y-.055)*(p.y-.055));
+        vec3 edge=max(abs(p.x)-vec3(.399,.457,.48),0.);
+        vec3 shadow=exp(-vec3(95.,580.,3550.)*edge*edge-vec3(92.,790.,4050.)*p.y*p.y);
+        float a=.145*drop+dot(shadow,vec3(.224,.278,.318));
+        a*=1.-smoothstep(.74,1.,max(abs(coord.x-.5),abs(coord.y-.5))*2.);
         float bleed=front*exp(-130.*pow(max(abs(p.x)-.397,0.),2.)-47.*pow(abs(p.y+.078),2.))*smoothstep(.012,.08,-p.y);
         vec3 color=mix(vec3(.055,.094,.145),texture2D(art,vec2(p.x+.5,-p.y),6.).rgb,bleed*.82);
         gl_FragColor=vec4(color,(a+.11*bleed)*opacity);

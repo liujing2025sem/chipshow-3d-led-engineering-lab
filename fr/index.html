@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configurateur 3D de murs LED et outils de calcul | Chipshow</title>
+<meta name="description" content="Concevez votre mur LED en 3D avec Chipshow. Explorez les caissons, simulez la maintenance par l’avant et calculez la charge par port du contrôleur.">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="x-default" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="en" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="ar" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="de" href="https://www.chipshow.com/3d-lab/de/">
+<link rel="alternate" hreflang="es" href="https://www.chipshow.com/3d-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="ja" href="https://www.chipshow.com/3d-lab/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.chipshow.com/3d-lab/pt-br/">
+<link rel="alternate" hreflang="vi" href="https://www.chipshow.com/3d-lab/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="nl" href="https://www.chipshow.com/3d-lab/nl/">
+<link rel="alternate" hreflang="it" href="https://www.chipshow.com/3d-lab/it/">
+<link rel="alternate" hreflang="ru" href="https://www.chipshow.com/3d-lab/ru/">
+<link rel="alternate" hreflang="tr" href="https://www.chipshow.com/3d-lab/tr/">
+<meta property="og:title" content="Configurateur 3D de murs LED et outils de calcul | Chipshow">
+<meta property="og:description" content="Concevez votre mur LED en 3D avec Chipshow. Explorez les caissons, simulez la maintenance par l’avant et calculez la charge par port du contrôleur.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/fr/">
+<link rel="icon" href="../favicon.ico">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Configurateur 3D de murs LED et outils de calcul | Chipshow", "description": "Concevez votre mur LED en 3D avec Chipshow. Explorez les caissons, simulez la maintenance par l’avant et calculez la charge par port du contrôleur.", "url": "https://www.chipshow.com/3d-lab/fr/", "inLanguage": "fr", "publisher": {"@type": "Organization", "name": "Chipshow", "url": "https://www.chipshow.com/"}, "hasPart": [{"@type": "WebApplication", "name": "Chipshow C-MAX-A COB 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/"}, {"@type": "WebApplication", "name": "Chipshow C-Shine-Plus 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-shine-plus/"}, {"@type": "WebApplication", "name": "Chipshow C-Fit-Easy & C-Trans 12-Louver 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"}, {"@type": "WebApplication", "name": "Chipshow 3D LED Wall Configurator", "url": "https://www.chipshow.com/3d-lab/wall-configurator/"}, {"@type": "WebApplication", "name": "Chipshow Integer LED Wall & Port Calculator", "url": "https://www.chipshow.com/3d-lab/port-calculator/"}]}</script>
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --brand: #00613a;
+    --brand-hover: #004c2d;
+    --brand-soft: #e6f4ee;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .nav-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--brand);
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: .04em;
+  }
+  .brand-mark {
+    width: 14px;
+    height: 18px;
+    border-left: 4px solid var(--brand);
+    border-right: 4px solid var(--brand);
+    transform: skewX(-12deg);
+    display: inline-block;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13.5px;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  nav a:hover { color: var(--brand); }
+  nav a.quote-link {
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-strip {
+    background: #f1f5f9;
+    border-bottom: 1px solid var(--line);
+  }
+  .lang-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .lang-label { color: var(--muted); font-weight: 700; margin-inline-end: 6px; }
+  .lang-pill {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+  }
+  .lang-pill:hover { color: var(--brand); background: #fff; border-color: var(--line); }
+  .lang-pill.active { background: var(--brand); color: #fff; }
+  main { max-width: 1220px; margin: 0 auto; padding: 30px 24px 60px; }
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 34px 30px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 26px;
+    align-items: center;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    letter-spacing: .04em;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 12px; font-size: clamp(25px, 2.9vw, 36px); line-height: 1.2; letter-spacing: -.02em; }
+  .hero p { margin: 0 0 20px; color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13.8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-hover); }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+  .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 15px; }
+  .metric strong { display: block; font-size: 20px; color: var(--ink); line-height: 1.2; }
+  .metric span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 32px 0 16px;
+    flex-wrap: wrap;
+  }
+  .section-head h2 { margin: 0; font-size: 20px; }
+  .section-head p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { border-color: #cbd5e1; box-shadow: 0 14px 32px rgba(15, 23, 42, .07); transform: translateY(-2px); }
+  .thumb { aspect-ratio: 16 / 10; background: #eef2f6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 17.5px; line-height: 1.3; }
+  .card p { margin: 0 0 16px; font-size: 13.6px; color: var(--muted); flex: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  footer {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 18px 24px 36px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding: 22px; }
+    .grid, .grid-two { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span><bdi>CHIPSHOW 3D LAB</bdi></a>
+    <nav aria-label="Primary">
+      <a href="../tools/led-wall-configurator/">Configurateur 3D</a>
+      <a href="../tools/">Tous les outils</a>
+      <a href="../showcases/Chipshow_CMAX_Lumiere.html">C-MAX-A COB</a>
+      <a href="../showcases/Chipshow_CShine_Plus_ArcStage.html">C-Shine-Plus</a>
+      <a href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html">C-Fit-Easy × C-Trans</a>
+      <a href="../calculator/index.html">Calcul des ports</a>
+      <a class="quote-link" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">Demander un devis</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lang-strip" aria-label="Language switcher">
+  <div class="lang-inner">
+    <span class="lang-label">Langues (15):</span>
+      <a href="../" class="lang-pill">English</a>
+      <a href="../ar/" class="lang-pill">العربية</a>
+      <a href="../de/" class="lang-pill">Deutsch</a>
+      <a href="../es/" class="lang-pill">Español</a>
+      <a href="../fr/" aria-current="page" class="lang-pill active">Français</a>
+      <a href="../ja/" class="lang-pill">日本語</a>
+      <a href="../ko/" class="lang-pill">한국어</a>
+      <a href="../pt-br/" class="lang-pill">Português</a>
+      <a href="../vi/" class="lang-pill">Tiếng Việt</a>
+      <a href="../zh-cn/" class="lang-pill">简体中文</a>
+      <a href="../zh-tw/" class="lang-pill">繁體中文</a>
+      <a href="../nl/" class="lang-pill">Nederlands</a>
+      <a href="../it/" class="lang-pill">Italiano</a>
+      <a href="../ru/" class="lang-pill">Русский</a>
+      <a href="../tr/" class="lang-pill">Türkçe</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="pill">Laboratoire d’ingénierie 3D Chipshow</span>
+      <h1>Concevez votre mur LED en 3D</h1>
+      <p>Examinez l’intérieur d’un caisson, réglez la courbure d’un écran de tournée et observez les ombres projetées par une façade LED transparente. Définissez le calepinage et déterminez le nombre de ports nécessaires.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../tools/led-wall-configurator/">Configurer un mur LED</a>
+        <a class="btn btn-secondary" href="../showcases/Chipshow_CMAX_Lumiere.html">Explorer le C-MAX-A COB</a>
+        <a class="btn btn-secondary" href="../calculator/index.html">Calculer les caissons et les ports</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric"><strong>3</strong><span>Démonstrations 3D interactives</span></div>
+      <div class="metric"><strong>6</strong><span>Outils et guides de conception</span></div>
+      <div class="metric"><strong>60 FPS</strong><span>Vue de face du C-Shine-Plus sur PC de bureau en essai</span></div>
+      <div class="metric"><strong>Sans inscription</strong><span>Accès direct depuis le navigateur</span></div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>Démonstrations interactives des produits en 3D</h2>
+    <p>Faites glisser le modèle pour le faire pivoter, zoomez avec la molette et actionnez chaque mécanisme à l’écran.</p>
+  </div>
+  <section class="grid">
+    <article class="card">
+      <div class="thumb"><img src="../previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">COB intérieur · 640×480 mm</span>
+        <h3>C-MAX-A COB · Lumiere</h3>
+        <p>Observez la structure en nid d’abeille au dos du caisson en magnésium moulé sous pression. Pour la maintenance par l’avant, retirez un module à la ventouse, puis détaillez les couches en vue éclatée. Comparez les finitions brillante et antireflet sur un mur de 4×3 caissons en salle du conseil.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CMAX_Lumiere.html">Voir l’éclaté du caisson</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">Location et tournée · 500×500 mm</span>
+        <h3>C-Shine-Plus · ArcStage</h3>
+        <p>Essayez les 6 mécanismes. Réglez les verrous de courbure de -10° à +10°, déclipsez le boîtier d’alimentation du montant central et retirez les modules aimantés. Déployez les protections d’angle, verrouillez la barre d’accroche et lancez le ventilateur de refroidissement.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CShine_Plus_ArcStage.html">Tester les mécanismes</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 12-louver 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">Installation fixe en extérieur et façade</span>
+        <h3>C-Fit-Easy × C-Trans · Solaris</h3>
+        <p>Ouvrez la porte arrière IP65 du caisson C-Fit-Easy de 960×960 mm pour installation fixe en extérieur et observez les deux ventilateurs. Passez à la façade transparente C-Trans et modifiez la position du soleil pour suivre en temps réel l’ombre portée des 12 lames LED.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html">Comparer les deux systèmes</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-head">
+    <h2>Configurateur de murs LED et outils de calcul de précision</h2>
+    <p>Vérifiez la résolution native, le cadrage d’une source 4K UHD et la charge de chaque sortie du contrôleur.</p>
+  </div>
+  <section class="grid grid-two">
+    <article class="card">
+      <div class="thumb"><img src="../previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">Configuration 3D et outils d’ingénierie</span>
+        <h3>Configurateur de murs LED Chipshow Studio</h3>
+        <p>Choisissez des caissons d’intérieur ou d’extérieur et réglez le nombre de rangées et de colonnes. Visualisez la course de 70 mm du module lors de la maintenance par l’avant. Le paramètre ?studio_cfg= joint votre configuration à la demande de devis.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../tools/led-wall-configurator/">Ouvrir le configurateur 3D</a>
+          <a class="btn btn-secondary" href="../tools/">Voir tous les outils d’ingénierie</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/integer_calculator.webp" alt="Chipshow Integer LED Wall Calculator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">Calcul par caissons entiers</span>
+        <h3>Calculateur de caissons, de ports de contrôleur et de lames</h3>
+        <p>Déterminez combien de caissons entiers tiennent dans l’ouverture libre. Vérifiez la charge des ports 1G / 5G sans répartir un caisson sur plusieurs sorties et calculez le taux d’ouverture de la façade à lames.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../calculator/index.html">Ouvrir le calculateur</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <span>Laboratoire d’ingénierie 3D Chipshow</span>
+  <span>Les modèles 3D sont des reconstitutions techniques interactives. Vérifiez les caractéristiques mécaniques et électriques définitives sur les plans d’usine signés.</span>
+</footer>
+</body>
+</html>

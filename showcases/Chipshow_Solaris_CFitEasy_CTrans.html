@@ -1,9 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chipshow Solaris · 户外 LED 工程展台</title>
+<title>Chipshow C-Fit-Easy &amp; C-Trans Facade — Interactive 3D Outdoor LED Showcase</title>
+<meta name="description" content="Explore Chipshow C-Fit-Easy (960×960 mm outdoor fixed cabinet with 4×4 front service, IP65 rear door, and dual fans) and C-Trans Facade (12-louver transparent media facade with real sunlight shadow projection) in real-time 3D.">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/">
+<meta property="og:title" content="Chipshow C-Fit-Easy &amp; C-Trans Facade — Interactive 3D Outdoor LED Showcase">
+<meta property="og:description" content="Explore Chipshow C-Fit-Easy (960×960 mm outdoor fixed cabinet with 4×4 front service, IP65 rear door, and dual fans) and C-Trans Facade (12-louver transparent media facade with real sunlight shadow projection) in real-time 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Chipshow C-Fit-Easy & C-Trans Facade — Interactive 3D Outdoor LED Showcase",
+  "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/",
+  "softwareVersion": "2.0",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "JavaScript and WebGL 2",
+  "inLanguage": ["en", "zh-CN"],
+  "publisher": {"@type":"Organization","name":"Chipshow","url":"https://www.chipshow.com/"},
+  "about": [
+    {
+      "@type": "3DModel",
+      "name": "C-Fit-Easy 960×960 mm",
+      "description": "960 × 960 × 130 mm outdoor LED cabinet with 4 × 4 front-service modules, M12 eyebolts, quick-release locks, a 115° IP65 rear service door and dual cooling fans.",
+      "about": {"@type":"Product","name":"C-Fit-Easy","model":"C-Fit-Easy 960×960 mm","brand":{"@type":"Brand","name":"Chipshow"}}
+    },
+    {
+      "@type": "3DModel",
+      "name": "C-Trans Facade",
+      "description": "1000 × 500 × 75 mm transparent media facade with 12 horizontal LED louvers and open gaps that project sunlight onto the floor.",
+      "about": {"@type":"Product","name":"C-Trans Facade","model":"C-Trans Facade","brand":{"@type":"Brand","name":"Chipshow"}}
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231457ed'/%3E%3Cpath fill='white' d='M33 9H12L5 29H26L28 23H15L18 15H31Z'/%3E%3C/svg%3E">
 <style>
 :root{--blue:#155bef;--ink:#121e31;--text:#344357;--muted:#65758a;--line:#e3e8ef;--mist:#f1f4f8;--head:72px;--side:clamp(338px,25vw,402px);font:14px/1.5 Arial,"Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
@@ -13,7 +47,7 @@ body{height:100vh;height:100dvh;display:grid;grid-template:var(--head) 1fr/1fr v
 button,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--blue);-webkit-tap-highlight-color:transparent}
 button{background:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:0;white-space:nowrap;transition:color .16s,background .16s,box-shadow .16s}
 button:hover{color:var(--blue)}
-button:focus-visible,input:focus-visible{outline:3px solid #609cfa;outline-offset:3px}
+:is(a,button,input):focus-visible{outline:3px solid #609cfa;outline-offset:3px}
 [hidden]{display:none!important}
 svg{display:block;flex:none}
 .ico{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
@@ -22,28 +56,42 @@ header{position:relative;z-index:5;grid-column:1/-1;display:grid;align-items:cen
 .brand{gap:21px}
 .logo{display:flex;align-items:center;gap:7px;font:bold italic 28px/1 Arial;letter-spacing:-1.65px;color:#104de1}
 .logo sup{font:700 10px Arial;align-self:flex-start;margin:2px 0 0 -5px}
-.brandTitle{font-size:15px;font-weight:600;border-left:1px solid #d5dde7;padding-left:21px;letter-spacing:.45px;white-space:nowrap}
+header a{text-decoration:none;white-space:nowrap;font-weight:600}
+.lab{font-size:15px;color:var(--text);border-left:1px solid #d5dde7;padding-left:21px}
+.lab:hover{color:var(--blue)}
 .tabset{padding:4px;background:#eef2f7;border-radius:12px;gap:2px}
 .tabset button{font-weight:600;font-size:14px;padding:0 21px;height:38px;color:#536178;border-radius:9px}
 .tabset button[aria-pressed=false]:hover{color:#164cba}
 .tabset [aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:0 2px 4px #1453d829}
-.system{justify-content:flex-end;gap:21px}
+.system{justify-content:flex-end;gap:19px}
 .readout{gap:8px;color:var(--text);font-size:13px;font-weight:600}
 .readout:before{content:"";width:7px;height:7px;background:#10b47c;border-radius:50%;box-shadow:0 0 0 3px #e5f8f2}
-.system button{font-size:13px;border-left:1px solid #d5dde7;padding-left:21px}
+#languages{display:flex;align-items:center;line-height:1;border:1px solid #dbe3ee;border-radius:24px;font-size:12px;color:#a9b5c6;padding:2px}
+#languages button{width:34px;height:28px;border-radius:20px;color:#56657a;font-weight:600}
+#languages button:hover,#languages [aria-pressed=true]{color:#104ed6;background:#eaf1ff}
+.quote{display:flex;align-items:center;gap:5px;padding:8px 12px;color:#104ed6;background:#edf4ff;border-radius:9px;font-size:13px}
+.quote:hover{background:#dfebff}
+.quote .ico{width:15px;height:15px;stroke-width:2}
 main{position:relative;isolation:isolate;min-height:0;min-width:0;overflow:hidden;background:radial-gradient(ellipse at 47% 44%,var(--mid,#f7fafc) 0%,transparent 74%),linear-gradient(179deg,var(--top,#eef3f9),var(--base,#cbd5e3));color:var(--ink)}
 canvas#scene{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:grab;touch-action:none;outline:none}
 canvas#scene:active{cursor:grabbing}
-.caption{position:absolute;top:clamp(24px,4vh,48px);left:clamp(26px,3vw,56px);pointer-events:none}
+.caption{position:absolute;top:clamp(20px,3vh,36px);left:clamp(26px,2.5vw,56px);pointer-events:none}
 h1{font-size:clamp(33px,2.7vw,51px);font-weight:700;letter-spacing:-1.65px;line-height:1.11}
-.info{font-size:14px;color:#506075;margin-top:10px;gap:13px;font-weight:500}
-#size{padding-left:13px;border-left:1px solid #bac6d4;line-height:1.1;letter-spacing:.18px}
+.info{font-size:14px;color:#485972;margin-top:6px;gap:2px;font-weight:500;flex-direction:column;align-items:flex-start}
+#size{font-size:.95em;color:#586b83;letter-spacing:.12px}
 .stageTools{position:absolute;right:26px;top:28px;gap:10px;z-index:2}
 .tool{height:36px;padding:0 12px;gap:7px;background:#ffffffe0;color:#47576d;border-radius:9px;border:1px solid #dbe3ee;box-shadow:0 2px 4px #1c346308;font-size:13px}
 .tool .ico{width:17px}
 .tool[aria-pressed=true]{color:#1256e4;background:white}
 .tool:hover{background:#f3f8ff}
-#home{width:37px;padding:0}
+#home,#full{width:37px;padding:0}
+#tour{background:var(--blue);color:#fff;border-color:transparent;font-weight:600;box-shadow:0 2px 5px #16429f21}
+#tour:hover{background:#104ed6}
+#tour .ico{width:15px;height:15px;fill:currentColor}
+#cue{position:absolute;top:28px;left:clamp(26px,2.5vw,56px);padding:9px 14px;display:flex;align-items:center;gap:11px;pointer-events:none;background:#fffffff5;box-shadow:0 3px 12px #24395914;border-radius:9px;font-size:14px;font-weight:600;overflow:hidden}
+#cue:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--blue);transform-origin:left;transform:scaleX(var(--progress,0))}
+#step{color:#1056dc;font-size:12px}
+main.touring .caption{display:none}
 #pins{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .callout{position:absolute;left:0;top:0;transition:opacity .25s;opacity:0;white-space:nowrap}
 .callout.show{opacity:1}
@@ -103,7 +151,7 @@ input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 5px #155bef18}
 .sunModes button:last-child .ico{color:#6867d9}
 .sunModes button:hover{border-color:#aac5ff}
 .sunModes [aria-pressed=true]{color:#1258ed;background:#edf4ff;border-color:#8cb2ff;font-weight:600}
-.param{display:grid;align-items:center;grid-template-columns:66px 1fr 48px;gap:10px;height:calc(var(--row)*.86);font-size:14px;color:var(--text)}
+.param{display:grid;align-items:center;grid-template-columns:74px 1fr 46px;gap:10px;height:calc(var(--row)*.86);font-size:14px;color:var(--text)}
 .param output{color:#1b2e48;font-weight:600;font-size:14px}
 #sun{padding-bottom:calc(var(--gap) - 7px)}
 #display{flex:1;display:flex;flex-direction:column}
@@ -118,16 +166,65 @@ input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 5px #155bef18}
 #facade b{margin-left:auto;font:600 15px Arial}
 #facade .value{color:var(--blue);font-size:21px}
 #facade p{color:var(--muted);font-size:12.5px;margin-top:9px}
+.line button .label{white-space:normal;line-height:1.22;text-align:left}
+.line button .state{font-size:12.5px;color:#546681}
+.line button[aria-checked=true] .state{color:#1056dc}
+.line button:focus-visible{border-radius:6px}
 body[data-b] #hardware,body:not([data-b]) #facade{display:none}
 @media(min-height:980px){:root{font-size:15px;--head:78px}.line,.param,.views button{font-size:15px}.sunModes button{padding:13px 0}.dock{bottom:27px}.switch{scale:1.06}.heading{margin-bottom:22px}}
 @media(max-height:820px){:root{--head:62px}aside{--gap:18px;--row:43px}.tabset button{height:34px}.caption{top:25px}.stageTools{top:23px}.dock{bottom:13px;gap:9px}.views button{height:38px}.sunModes{margin-bottom:9px}.sunModes button{padding:8px 0}.screens button{gap:7px}.heading{margin-bottom:10px}}
 @media(max-height:725px){aside{--gap:14px;--row:37px}.usage{display:none}.dock{bottom:16px}.preview{aspect-ratio:1.6}.screens{margin-top:0}#speed{height:17px}.sunModes{margin-bottom:5px}.sunModes button{padding:7px 0}.caption{top:20px}h1{font-size:30px}}
-@media(max-width:1210px){:root{--side:315px}.views button{padding:0 10px}.brand{gap:14px}.brandTitle{padding-left:14px;font-size:14px}.tabset button{padding:0 16px}header{padding:0 21px}#axis{width:62px;height:62px;left:14px;bottom:19px}.caption{left:24px}.stageTools{right:19px}.sunModes{gap:5px}}
-@media(max-width:1060px){.brandTitle,#axis{display:none}.views button{gap:5px;padding:0 9px}.views{gap:0}.tabset button{font-size:13px}.stageTools{gap:6px}.tool{padding:0 9px}.info{font-size:13px}.caption{left:17px}h1{font-size:29px}}
-@media(max-width:900px){:root{--head:59px;--side:286px}aside{padding:0 16px}.views button{flex-direction:column;height:51px;width:64px;gap:3px;font-size:12px}.views{padding:4px}.usage{display:none}.stageTools{top:16px;right:13px}.caption{top:17px}.info{gap:7px;font-size:12px}#size{padding-left:7px}.tool span,.system button span{display:none}.system{gap:12px}.system button{padding-left:12px}.logo{font-size:22px;gap:4px}.logo svg{width:29px}.tabset button{padding:0 9px}.sunModes button{font-size:12px}.param{grid-template-columns:65px 1fr 43px}.line{font-size:13px}.line button{gap:7px}.screens{gap:9px}}
+@media(max-width:1210px){
+ :root{--side:315px}
+ .views button{padding:0 10px}.brand{gap:14px}.lab{padding-left:14px;font-size:14px}.tabset button{padding:0 16px}
+ header{padding:0 21px}.system{gap:12px}.readout{font-size:12px}
+ #axis{width:62px;height:62px;left:14px;bottom:19px}.caption,#cue{left:24px}.stageTools{right:19px}
+ .sunModes{gap:5px}.sunModes button{font-size:12px}.line button{gap:8px}.line{font-size:13px}
+}
+@media(max-width:1060px){
+ #axis,.readout{display:none}.views button{gap:5px;padding:0 9px}.views{gap:0}.tabset button{font-size:13px;padding:0 11px}
+ .stageTools{gap:6px}.tool{padding:0 9px}.info{font-size:13px}.caption,#cue{left:17px}h1{font-size:29px}
+ .logo{font-size:23px;gap:4px}.logo svg{width:29px}.tool#annotate span{display:none}#annotate{width:37px;padding:0}
+}
+@media(max-width:900px){
+ :root{--head:59px;--side:286px}header{padding:0 13px;grid-template-columns:auto 1fr auto}.tabset{justify-self:center}
+ aside{padding:0 16px}.views button{flex-direction:column;height:51px;width:64px;gap:3px;font-size:12px}.views{padding:4px}.usage{display:none}
+ .stageTools{top:16px;right:13px}.caption,#cue{top:17px}.info{font-size:12px}
+ .brand{gap:9px}.lab{padding-left:9px;font-size:12px}.system{gap:9px}.logo{font-size:21px}.logo svg{width:25px}
+ .tabset button{padding:0 9px}.param{grid-template-columns:70px 1fr 43px}.line button{gap:7px}.screens{gap:9px}
+ .quote{padding:8px 9px;font-size:12px}.sunModes button{gap:3px}#cue{font-size:12px;gap:7px;padding:9px}
+}
 @media(max-width:740px){
-:root{--head:96px}body{grid-template:var(--head) minmax(320px,51dvh) minmax(195px,1fr)/100%;overflow:auto}header{grid-template-columns:1fr auto;grid-template-rows:49px 41px;padding:0 16px}.tabset{grid-row:2;grid-column:1/-1;justify-self:stretch;padding:3px}.tabset button{flex:1;height:32px}.system button span,.brandTitle{display:block}.brandTitle{font-size:12px}.brand{gap:10px}.brandTitle{padding-left:10px}.logo{font-size:21px}.logo svg{width:25px}.system{font-size:12px}.readout{font-size:11px}.system button{font-size:12px;gap:4px}.info{margin-top:4px}.tool{padding:0;width:34px;height:33px}#home{width:34px}.caption{left:16px;top:14px}h1{font-size:24px;letter-spacing:-.8px}.dock{bottom:10px;width:100%;padding:0 11px}.views{width:100%;justify-content:space-evenly;gap:2px;border-radius:11px}.views button{flex:1;padding:0 2px;height:43px;font-size:11px;gap:1px}.views .ico{width:17px}.callout button{font-size:11px;height:26px;padding:0 6px}aside{border:0;border-top:1px solid var(--line);padding:0 20px;--gap:19px;--row:45px}.line{font-size:14px}.line button{gap:10px}.heading{margin-bottom:8px}.preview{max-height:68px}.sunModes button{padding:11px 0}.usage{display:none}#display{padding-bottom:30px}}
-@media(max-width:400px){.brandTitle{display:none}.tabset button{font-size:12px}.stageTools{right:9px}.caption{left:11px}.info{font-size:11px}.views button{font-size:10.5px}}
+ :root{--head:96px}
+ body{grid-template:var(--head) minmax(320px,51dvh) minmax(195px,1fr)/100%;overflow:auto}
+ header{grid-template-columns:1fr auto;grid-template-rows:49px 41px;padding:0 13px}
+ .tabset{grid-row:2;grid-column:1/-1;justify-self:stretch;padding:3px}.tabset button{flex:1;height:32px}
+ .info{margin-top:5px;flex-direction:row;gap:8px;align-items:center}#size{padding-left:8px;border-left:1px solid #bac6d4;line-height:1.1;font-size:inherit}
+ .stageTools{top:13px}.tool{height:33px}#home,#full,#annotate{width:33px}
+ #tour{font-size:12px;gap:5px}.caption{left:15px;top:14px}h1{font-size:24px;letter-spacing:-.8px}
+ .dock{bottom:10px;width:100%;padding:0 11px}.views{width:100%;justify-content:space-evenly;gap:2px;border-radius:11px}
+ .views button{flex:1;padding:0 2px;height:43px;font-size:11px;gap:1px}.views .ico{width:17px}
+ .callout button{font-size:11px;height:26px;padding:0 6px}
+ aside{border:0;border-top:1px solid var(--line);padding:0 20px;--gap:19px;--row:45px;overscroll-behavior-y:contain}
+ .line{font-size:14px}.line button{gap:10px}.heading{margin-bottom:8px}.preview{max-height:68px}
+ .sunModes button{padding:11px 0;font-size:13px;gap:5px}.usage{display:none}#display{padding-bottom:30px}
+ #cue{left:12px;top:12px;font-size:12px;max-width:calc(100% - 204px);padding:6px 9px;line-height:1.25;min-height:35px}
+ #step{white-space:nowrap;font-size:11px}
+}
+@media(max-width:500px){
+ .tabset button{font-size:12px}.stageTools{right:10px;gap:5px}.caption{left:12px}.info{font-size:11px}
+ .views button{font-size:10.5px}.brand{gap:8px}.lab{padding-left:8px}.logo{font-size:19px}.logo svg{width:23px}
+ #languages{font-size:11px}#languages button{width:29px;height:27px}
+ .system{gap:8px}.quote{font-size:11.5px;padding:8px;gap:3px}
+ #cue{max-width:calc(100% - 188px)}
+}
+@media(max-width:374px){
+ header{padding:0 8px}.logo{font-size:18px}.brand{gap:5px}.lab{padding-left:5px}.quote .ico{display:none}
+ .system{gap:4px}.quote{padding:8px 6px}h1{font-size:20px}
+ #tour{padding:0 7px}#tour .ico{display:none}
+ .stageTools{right:6px;gap:3px}#cue{left:6px;max-width:calc(100% - 154px)}
+ aside{padding:0 14px}.views button{width:auto}.line button{gap:6px;font-size:13px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script type="importmap">
@@ -141,75 +238,108 @@ body[data-b] #hardware,body:not([data-b]) #facade{display:none}
    <svg width="36" height="34" viewBox="0 0 36 34" aria-hidden="true"><path fill="#0f50e6" d="m11 2 24 0-4 7H15l-5 8 5 8h16l4 7H11L1.8 17z"/><path fill="#4189ff" d="M17 13h8l-4.5 8H13z"/><path fill="#0f50e6" d="M28 13h7l-4.5 8h-7z"/></svg>
    Chipshow<sup>®</sup>
   </div>
-  <div class="brandTitle">户外 LED 工程展台</div>
+  <a href="../" class="lab" data-zh="3D 展厅">3D Lab</a>
  </div>
- <nav class="tabset" aria-label="产品切换" id="models">
+ <nav class="tabset" aria-label="Product" data-aria="选择产品" id="models">
   <button data-i="panel" aria-pressed="true">C-Fit-Easy</button><button data-i="strip" aria-pressed="false">C-Trans Facade</button>
  </nav>
- <div class="system"><span class="readout" id="fps">3D</span><button id="full" data-i="expand" title="全屏显示"><span>全屏</span></button></div>
+ <div class="system">
+  <span class="readout" id="fps">3D</span>
+  <div id="languages" role="group" aria-label="Language" data-aria="语言">
+   <button lang="en" aria-label="English" aria-pressed="true">EN</button> / <button lang="zh-CN" aria-label="中文" aria-pressed="false">CN</button>
+  </div>
+  <a class="quote" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener"><span data-zh="获取报价">Request Quote</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ </div>
 </header>
 <main id="stage">
- <canvas id="scene" aria-label="户外 LED 箱体三维模型，拖动旋转，滚轮缩放，右键平移，双击复位"></canvas>
+ <canvas id="scene" aria-label="3D outdoor LED display. Drag to orbit, scroll to zoom, right-drag to pan or double-click to reset the view." data-aria="户外 LED 显示屏三维模型，拖动旋转，滚轮缩放，右键平移，双击复位视角"></canvas>
  <div id="pins"></div>
  <div class="caption">
   <h1 id="title">C-Fit-Easy</h1>
-  <div class="info"><span id="kind">户外固装屏</span><span id="size">960 × 960 × 130 mm</span></div>
+  <div class="info"><span id="kind">Outdoor fixed LED cabinet</span><span id="size">960 × 960 × 130 mm</span></div>
  </div>
+ <div id="cue" role="status" hidden><span id="step"></span><span id="chapter"></span></div>
  <div class="stageTools">
-  <button class="tool" id="annotate" aria-pressed="true" data-i="tag" title="显示或隐藏部件标注"><span>部件标注</span></button>
-  <button class="tool" id="home" data-i="focus" title="复位视角" aria-label="复位视角"></button>
+  <button class="tool" id="tour" aria-pressed="false" data-i="play">Auto Tour</button>
+  <button class="tool" id="annotate" aria-pressed="true" data-i="tag" title="Show or hide part labels" data-title="显示或隐藏部件标注"><span data-zh="部件标注">Labels</span></button>
+  <button class="tool" id="home" data-i="focus" title="Reset view" data-title="复位视角"></button>
+  <button class="tool" id="full" data-i="expand" title="Full screen"></button>
  </div>
  <canvas id="axis" width="192" height="192" aria-hidden="true"></canvas>
  <div class="dock">
-  <nav class="views" id="views" aria-label="预设视角">
-    <button data-i="cube" aria-pressed="true">整机 3/4</button><button data-i="front">正面</button><button data-i="back" title="背面检修门">背面</button><button data-i="side" title="侧面厚度">侧面</button><button data-i="top">俯视</button><button data-i="chip" id="macro"><span id="zoomLabel">电气微距</span></button>
+  <nav class="views" id="views" aria-label="Camera views" data-aria="预设视角">
+    <button data-i="cube" aria-pressed="true" data-zh="整机 3/4">3/4 view</button>
+    <button data-i="front" data-zh="正面">Front</button>
+    <button data-i="back" data-zh="背面">Rear</button>
+    <button data-i="side" data-zh="侧面" title="Side profile" data-title="侧面厚度">Side</button>
+    <button data-i="top" data-zh="俯视">Top</button>
+    <button data-i="chip" id="macro"><span id="zoomLabel">Circuitry</span></button>
   </nav>
-  <div class="usage"><span data-i="orbit">拖动旋转</span><span data-i="mouse">滚轮缩放</span><span data-i="pan">右键平移</span></div>
+  <div class="usage"><span data-i="orbit" data-zh="拖动旋转">Drag to orbit</span><span data-i="mouse" data-zh="滚轮缩放">Scroll to zoom</span><span data-i="pan" data-zh="右键平移">Right-drag to pan</span></div>
  </div>
  <p id="alert" role="alert" hidden></p>
 </main>
-<aside aria-label="产品与测试控制">
+<aside aria-label="Product controls" data-aria="产品与测试控制">
  <section>
-  <div class="heading"><h2 data-i="tune" id="mechanic">机构控制</h2><button id="reset" class="subtle" data-i="undo">全部重置</button></div>
+  <div class="heading"><h2 data-i="tune" id="mechanic">Cabinet controls</h2><button id="reset" class="subtle" data-i="undo" data-zh="全部重置">Reset all</button></div>
   <div id="hardware">
-   <div class="line"><button id="drawer" role="switch" aria-checked="false" data-i="layers">前维护模组<span class="state">已收回</span><span class="switch"></span></button></div>
-   <div class="line"><button id="door" role="switch" aria-checked="false" data-i="door">IP65 检修门<span class="state">已锁定</span><span class="switch"></span></button></div>
-   <div class="line"><button id="fan" role="switch" aria-checked="false" data-i="fan">双散热风扇<span class="state">0 RPM</span><span class="switch"></span></button></div>
-   <input type="range" id="speed" class="zero" aria-label="风扇转速 RPM" min="0" max="2400" step="60" value="0">
-   <div class="line"><button id="lock" role="switch" aria-checked="false" data-i="lock" title="同步切换两侧凸轮、定位销和顶部吊环">快锁与吊环<span class="state">锁定 · 正向</span><span class="switch"></span></button></div>
+   <div class="line"><button id="drawer" role="switch" aria-checked="false" data-i="layers"><span class="label" data-zh="前维护模组">Front-service module</span><span class="state">Seated</span><span class="switch"></span></button></div>
+   <div class="line"><button id="door" role="switch" aria-checked="false" data-i="door"><span class="label" data-zh="IP65 检修门">IP65 rear door</span><span class="state">Locked</span><span class="switch"></span></button></div>
+   <div class="line"><button id="fan" role="switch" aria-checked="false" data-i="fan"><span class="label" data-zh="双散热风扇">Dual cooling fans</span><span class="state">0 RPM</span><span class="switch"></span></button></div>
+   <input type="range" id="speed" class="zero" aria-label="Fan speed in RPM" data-aria="风扇转速 RPM" min="0" max="2400" step="60" value="0">
+   <div class="line"><button id="lock" role="switch" aria-checked="false" data-i="lock" title="Rotate the side cams and eyebolts and retract the locating pins" data-title="同步切换两侧凸轮、定位销和顶部吊环"><span class="label" data-zh="快锁与吊环">Locks &amp; eyebolts</span><span class="state">Locked</span><span class="switch"></span></button></div>
   </div>
   <div id="facade">
-   <div class="line" data-i="strip">独立发光灯条<b>12 根</b></div>
-   <div class="line" data-i="gap">透光缝隙<b>11 × 20 mm</b></div>
-   <div class="line" data-i="sun">投影开孔率<b class="value">41.36%</b></div>
-   <div class="line"><button id="glass" role="switch" aria-checked="false" data-i="layers">幕墙玻璃背板<span class="state">已移除</span><span class="switch"></span></button></div>
-   <p>30 mm 阳极氧化铝侧轨，20 mm 上下安装法兰。</p>
+   <div class="line" data-i="strip"><span data-zh="独立 LED 灯条">LED louvers</span><b id="louverCount"></b></div>
+   <div class="line" data-i="gap"><span data-zh="透光缝隙">Open gaps</span><b id="gapCount"></b></div>
+   <div class="line" data-i="sun"><span data-zh="投影开孔率">Open area</span><b class="value" id="openArea"></b></div>
+   <div class="line"><button id="glass" role="switch" aria-checked="false" data-i="layers"><span class="label" data-zh="幕墙玻璃背板">Glass backing</span><span class="state">Off</span><span class="switch"></span></button></div>
+   <p data-zh="30 mm 阳极氧化铝侧轨，20 mm 上下安装法兰。">30 mm anodized aluminum side rails with 20 mm top and bottom mounting flanges.</p>
   </div>
  </section>
  <section id="sun">
-  <div class="heading"><h2 data-i="sun">日光与亮度</h2><button id="shadowView" data-i="gap" aria-pressed="false">查看投影</button></div>
+  <div class="heading"><h2 data-i="sun" data-zh="日光与亮度">Sun &amp; brightness</h2><button id="shadowView" data-i="gap" aria-pressed="false" data-zh="查看投影">Shadows</button></div>
   <div class="sunModes" id="presets">
-   <button data-i="sun" aria-pressed="true">正午</button><button data-i="sunset">黄金时刻</button><button data-i="moon">蓝调黄昏</button>
+   <button data-i="sun" aria-pressed="true" data-zh="正午">Midday</button><button data-i="sunset" data-zh="黄金时刻">Golden hour</button><button data-i="moon" data-zh="蓝调黄昏">Blue hour</button>
   </div>
-  <label class="param">高度角<input type="range" id="elevation" min="3" max="88" value="47"><output id="elOut">47°</output></label>
-  <label class="param">方位角<input type="range" id="azimuth" min="-180" max="180" value="-34"><output id="azOut">−34°</output></label>
-  <label class="param">LED 亮度<input type="range" id="power" min="0" max="100" value="85"><output id="powOut">85%</output></label>
+  <label class="param"><span data-zh="高度角">Elevation</span><input type="range" id="elevation" min="3" max="88" value="47"><output id="elOut">47°</output></label>
+  <label class="param"><span data-zh="方位角">Azimuth</span><input type="range" id="azimuth" min="-180" max="180" value="-34"><output id="azOut">−34°</output></label>
+  <label class="param"><span data-zh="LED 亮度">LED level</span><input type="range" id="power" min="0" max="100" value="85"><output id="powOut">85%</output></label>
  </section>
  <section id="display">
-  <div class="heading"><h2 data-i="monitor">屏显测试</h2><button class="subtle" id="pause" data-i="pause">暂停动效</button></div>
+  <div class="heading"><h2 data-i="monitor" data-zh="屏显测试">Test patterns</h2><button class="subtle" id="pause" data-i="pause">Pause motion</button></div>
   <div class="screens" id="screens">
-   <button aria-pressed="true"><span class="preview"></span>流光</button>
-   <button><span class="preview"></span>极光</button>
-   <button><span class="preview"></span>色条</button>
-   <button><span class="preview" data-i="off"></span>息屏</button>
+   <button aria-pressed="true"><span class="preview"></span><span data-zh="流光">Silk</span></button>
+   <button><span class="preview"></span><span data-zh="极光">Aurora</span></button>
+   <button><span class="preview"></span><span data-zh="色条">Color bars</span></button>
+   <button><span class="preview" data-i="off"></span><span data-zh="息屏">Off</span></button>
   </div>
  </section>
 </aside>
 <script>
-const fail = message => {
- const box = document.getElementById('alert');
- box.hidden = false;
- box.textContent = '场景运行异常，请检查 WebGL 2 和 CDN 连接。' + message;
+const pageURL=new URL(location.href);
+let chinese=pageURL.searchParams.get('lang')==='zh';
+const tr=(en,zh)=>chinese?zh:en;
+// Keep the English copy in the document, including when the CDN is still loading.
+const translations=Array.from(document.querySelectorAll('[data-zh],[data-aria],[data-title]'),el=>{
+ if(el.hasAttribute('data-zh')){
+  const node=el.lastChild,en=node.data;
+  return ()=>node.data=tr(en,el.dataset.zh);
+ }
+ const attr=el.hasAttribute('data-aria')?'aria-label':'title',en=el.getAttribute(attr);
+ const zh=attr==='title'?el.dataset.title:el.dataset.aria;
+ return ()=>el.setAttribute(attr,tr(en,zh));
+});
+function localize(){
+ document.documentElement.lang=tr('en','zh-CN');
+ for(const translate of translations)translate();
+ document.querySelectorAll('#languages button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===Number(chinese))));
+}
+localize();
+const fail=message=>{
+ const box=document.getElementById('alert');
+ box.hidden=false;
+ box.textContent=tr('Unable to display the scene. Check WebGL 2 and the CDN connection. ','场景运行异常，请检查 WebGL 2 和 CDN 连接。')+message;
 };
 window.addEventListener('error',event=>fail(event.message));
 window.addEventListener('unhandledrejection',event=>fail(event.reason.message));
@@ -245,7 +375,7 @@ const icons = {
  sunset:'M2 17h20M5 21h14M6 17a6 6 0 0 1 12 0M12 7V2M9 5l3 3 3-3M2 10l2 2m16 0 2-2',
  moon:'M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11ZM17 3v5m-2.5-2.5h5',
  monitor:'M3 3h18v14H3zM8 21h8m-4-4v4',
- pause:'M8 5v14M16 5v14',play:'M6 4v16l13-8z',off:'M12 2v10M6 5a9 9 0 1 0 12 0'
+ pause:'M8 5v14M16 5v14',play:'M6 4v16l13-8z',stop:'M6 6h12v12H6z',off:'M12 2v10M6 5a9 9 0 1 0 12 0'
 };
 const icon = id => `<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="${icons[id]}"/></svg>`;
 document.querySelectorAll('[data-i]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.i)));
@@ -258,7 +388,7 @@ const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,powerPrefer
 renderer.shadowMap.enabled=true;
 renderer.shadowMap.type=T.PCFSoftShadowMap;
 renderer.shadowMap.autoUpdate=false;
-renderer.transmissionResolutionScale=.6;
+renderer.transmissionResolutionScale=.45;
 const controls=new OrbitControls(camera,canvas);
 controls.enableDamping=true;
 controls.dampingFactor=.115;
@@ -508,6 +638,7 @@ const bars=paint(700,500,(c,w,h)=>{
 });
 const images=[warmArt,coolArt,bars];
 document.querySelectorAll('.preview').forEach((el,i)=>{if(i<3)el.append(images[i].image)});
+const LOUVER_COUNT=12, LEDS_PER_BAR=94, PITCH=40, BAR_HEIGHT=20;
 const drive={
  image:{value:warmArt},motion:{value:0},art:{value:0},current:{value:.85},
  lightDir:{value:V()},lightLevel:{value:1}
@@ -539,7 +670,7 @@ function emitter(strip){
   float facing=max(0.,dot(n,v));
   vec2 uv=coord;
   #if STRIP==1
-   vec2 count=vec2(94.,12.);
+   vec2 count=vec2(${LEDS_PER_BAR}.,${LOUVER_COUNT}.);
   #else
    vec2 count=vec2(192.);
   #endif
@@ -1086,27 +1217,37 @@ glassPanel.castShadow=false;glassPanel.receiveShadow=false;
 glazing.visible=false;
 const capGeometry=new T.SphereGeometry(3.55,10,5,0,PI*2,0,PI*.5);
 capGeometry.rotateX(PI/2);
-const optics=new T.InstancedMesh(capGeometry,lens,12*94);
-const capTransform=new T.Matrix4();
-for(let row=0;row<12;row++){
- const y=-220+row*40;
- box(facade,0,y,22.5,940,20,5,graphite,.85);
- box(facade,0,y,25.5,938,14,2,black,.6);
+// Each bar retains an independent local frame after batching. The space between
+// bars is empty, so all twelve floor bands come from the directional shadow map.
+const louvers=Array.from({length:LOUVER_COUNT},(_,row)=>{
+ const bar=group(facade,0,(row-(LOUVER_COUNT-1)/2)*PITCH,0,true);
+ bar.name='C-Trans Louver '+(row+1);
+ box(bar,0,0,22.5,940,BAR_HEIGHT,5,graphite,.85);
+ box(bar,0,0,25.5,938,14,2,black,.6);
  for(const s of signs){
-  box(facade,0,y+s*8.7,26,938,1.6,3,gun,.55);
-  box(facade,0,y+s*5.7,19.6,939,1.9,1.6,black,.4);
-  box(facade,s*462,y,27,12,17,3,gun,.9);
-  bolt(facade,s*464,y,29,2.45);
+  box(bar,0,s*8.7,26,938,1.6,3,gun,.55);
+  box(bar,0,s*5.7,19.6,939,1.9,1.6,black,.4);
+  box(bar,s*462,0,27,12,17,3,gun,.9);
+  bolt(bar,s*464,0,29,2.45);
  }
- lightPlane(facade,0,y,26.75,918,9.2,linear,0,row/12,1,1/12);
- for(let j=0;j<94;j++)optics.setMatrixAt(row*94+j,capTransform.makeTranslation((j-46.5)*918/94,y,26.95));
-}
+ lightPlane(bar,0,0,26.75,918,9.2,linear,0,row/LOUVER_COUNT,1,1/LOUVER_COUNT);
+ return bar;
+});
 bake(solid);bake(facade);
+const caps=new T.InstancedMesh(capGeometry,lens,LEDS_PER_BAR);
+const capTransform=new T.Matrix4();
+for(let j=0;j<LEDS_PER_BAR;j++){
+ const x=((j+.5)/LEDS_PER_BAR-.5)*918;
+ caps.setMatrixAt(j,capTransform.makeTranslation(x,0,26.95));
+}
+for(const bar of louvers)bar.add(caps.clone());
+const gapWidth=PITCH-BAR_HEIGHT,gaps=louvers.length-1;
+$('gapCount').textContent=gaps+' × '+gapWidth+' mm';
+$('openArea').textContent=(100*940*gaps*gapWidth/(1000*500)).toFixed(2)+'%';
 for(const pin of pins)pin.userData.home=pin.position.y;
-for(const root of [solid,tray,facade])for(const mesh of root.children){
+for(const root of [solid,tray,...louvers])for(const mesh of root.children){
  if(mesh.material===dense||mesh.material===linear)mesh.renderOrder=-3;
 }
-facade.add(optics);
 facade.visible=false;
 extend(0);
 
@@ -1139,9 +1280,14 @@ function pose(id){
  if(id===8)return state.door?[65,7,608,160,-476,595,930]:[177,6,0,160,-69,595,930];
  if(id===9)return [180,0,0,-429,-65,322,938];
  if(id===10){
-  const az=range('azimuth')*rad,el=range('elevation')*rad;
-  const across=clamp(280/Math.tan(el),40,960);
-  return [Math.cos(az)>=0?168:12,58,-Math.sin(az)*across*.678,-217,-Math.cos(az)*across*.85,1090+across*1.21,1380+across*1.42];
+  const az=(tour?times[1][1]:$('azimuth').valueAsNumber)*rad;
+  const el=(tour?times[1][0]:$('elevation').valueAsNumber)*rad;
+  const length=clamp(574/Math.tan(el),60,2100);
+  const x=-Math.sin(az)*length,z=-Math.cos(az)*length;
+  const yaw=Math.cos(az)>=0?168:12;
+  const depth=Math.abs(x*Math.sin(yaw*rad)+z*Math.cos(yaw*rad));
+  const across=Math.abs(x*Math.cos(yaw*rad)-z*Math.sin(yaw*rad));
+  return [yaw,58,x*.53,-212,z*.51,1100+depth,1320+across*1.12];
  }
  if(B)return [35,21,94,-69,-59,1110,1520];
  if(state.door)return [34,16,165,-40,-178,1740,2030];
@@ -1158,7 +1304,7 @@ function locate(yaw,el,d,target){
 function aim(id,duration=.92){
  const [yaw,el,x,y,z,h,w]=pose(id);
  const compact=stage.clientWidth<610||stage.clientHeight<570;
- const fit=compact&&[0,1,2,3,7].includes(id)?Math.max(1,stage.clientHeight/(stage.clientHeight-144)*.82):1;
+ const fit=compact&&[0,1,2,3,7,10].includes(id)?Math.max(1,stage.clientHeight/(stage.clientHeight-144)*.82):1;
  const height=Math.max(h*fit,w/camera.aspect);
  const d=height/(2*Math.tan(camera.fov*rad/2));
  const to=V(x,y,z);
@@ -1179,12 +1325,12 @@ function aim(id,duration=.92){
  const start=new T.Spherical().setFromVector3(camera.position.clone().sub(controls.target));
  const turn=yaw*rad-start.theta;
  const delta=Math.atan2(Math.sin(turn),Math.cos(turn));
- const from=controls.target.clone();
+ const from=controls.target.clone(),target=V();
  const sweep=Math.abs(delta)>1.2?Math.max(0,2750-Math.min(start.radius,d)):0;
  flight={time:0,duration,move(t){
   const u=ease(t),arc=Math.sin(u*PI);
   locate(start.theta+delta*u,mix(PI/2-start.phi,el*rad,u),
-   mix(start.radius,d,u)+sweep*arc,from.clone().lerp(to,u));
+   mix(start.radius,d,u)+sweep*arc,target.lerpVectors(from,to,u));
  }};
 }
 let pixelLimit=1,headroom=0;
@@ -1217,11 +1363,19 @@ function range(id,val){
  input.style.setProperty('--fill',(t*100)+'%');
  return input.valueAsNumber;
 }
-const times=[[47,-34],[19,-48],[5,64]];
-function light(){
- const alt=range('elevation'),az=range('azimuth'),power=range('power');
- $('elOut').textContent=alt+'°';$('azOut').textContent=az+'°';$('powOut').textContent=power+'%';
- pressed('presets',times.findIndex(t=>t[0]===alt&&t[1]===az));
+const times=[[47,-34],[19,139],[5,64]];
+function brightness(){
+ const power=range('power');
+ $('powOut').textContent=power+'%';
+ drive.current.value=power/100;
+}
+function light(alt,az){
+ const elevation=Math.round(alt),azimuth=Math.round(az);
+ if($('elOut').value!==elevation+'°'||$('azOut').value!==azimuth+'°'||!$('elevation').style.getPropertyValue('--fill')){
+  range('elevation',elevation);range('azimuth',azimuth);
+  $('elOut').value=elevation+'°';$('azOut').value=azimuth+'°';
+  pressed('presets',times.findIndex(t=>t[0]===elevation&&t[1]===azimuth));
+ }
  const night=1-ease((alt-5)/11),gold=1-ease((alt-20)/21);
  function tint(day,evening,dusk){return new T.Color(day).lerp(new T.Color(evening),gold).lerp(new T.Color(dusk),night)}
  const skyColors=[['--top',0xf1f5fa,0xfff4e2,0xa1b7dc],['--mid',0xf9fbfd,0xfff5eb,0xb5cae8],['--base',0xd0dbe8,0xddc7b3,0x758db7]];
@@ -1235,14 +1389,11 @@ function light(){
  scene.environmentIntensity=.77-.23*gold-.22*night;
  rim.intensity=1.21-.61*night;
  receiver.opacity=(state.b?.57:.32)*(1-.6*night);
- drive.current.value=power/100;
  drive.lightLevel.value=sun.intensity/2.55;
  shadowDirty();
 }
 function day(i){
- const [alt,az]=times[i];
- range('elevation',alt);range('azimuth',az);
- light();
+ light(...times[i]);
  if(view===10)aim(10,.73);
 }
 function screen(index){
@@ -1251,7 +1402,7 @@ function screen(index){
  drive.art.value=index;
  if(index!==3)drive.image.value=images[index];
  $('pause').hidden=index>=2;
- $('pause').innerHTML=icon(state.play?'pause':'play')+(state.play?'暂停动效':'播放动效');
+ $('pause').innerHTML=state.play?icon('pause')+tr('Pause motion','暂停动效'):icon('play')+tr('Play motion','播放动效');
 }
 function motor(rpm){
  state.rpm=range('speed',rpm);
@@ -1263,44 +1414,135 @@ function command(id,on){
  state[id]=on;
  toggle(id,on);
  if(id==='drawer')aim(on?6:0);
- if(id==='door'){
-  if(!on&&doorP===0)status('door','已锁定');
-  aim(2,on?1.44:1.2);
- }
+ if(id==='door')aim(2,on?1.44:1.2);
  if(id==='lock')aim(7);
+}
+function productCopy(){
+ const b=state.b;
+ $('title').textContent=b?'C-Trans Facade':'C-Fit-Easy';
+ $('kind').textContent=b?tr('Transparent media facade','透明格栅幕墙'):tr('Outdoor fixed LED cabinet','户外固装屏');
+ $('size').textContent=b?'1000 × 500 × 75 mm':'960 × 960 × 130 mm';
+ $('zoomLabel').textContent=b?tr('Optics','光学微距'):tr('Circuitry','电气微距');
+ $('macro').title=b?tr('LED lens detail','灯珠透镜特写'):tr('Power supply and receiver card','开关电源与接收卡');
+ $('mechanic').innerHTML=b?icon('strip')+tr('Louver assembly','格栅结构'):icon('tune')+tr('Cabinet controls','机构控制');
+ $('louverCount').textContent=louvers.length+tr('',' 根');
 }
 function product(b){
  state.b=b;
  document.body.toggleAttribute('data-b',b);
  pressed('models',Number(b));
- $('title').textContent=b?'C-Trans Facade':'C-Fit-Easy';
- $('kind').textContent=b?'透明格栅幕墙':'户外固装屏';
- $('size').textContent=b?'1000 × 500 × 75 mm':'960 × 960 × 130 mm';
- $('zoomLabel').textContent=b?'光学微距':'电气微距';
- $('mechanic').innerHTML=icon(b?'strip':'tune')+(b?'格栅结构':'机构控制');
+ productCopy();
  document.querySelector('aside').scrollTop=0;
- light();aim(0,1.15);
+ light($('elevation').valueAsNumber,$('azimuth').valueAsNumber);
+ aim(0,1.15);
 }
 function setGlass(on){
  state.glass=on;glazing.visible=on;
- toggle('glass',on);status('glass',on?'已安装':'已移除');
+ toggle('glass',on);status('glass',on?tr('On','已安装'):tr('Off','已移除'));
+}
+function mechanismCopy(waiting){
+ let drawer=Math.round(ease((drawerP-.12)/.73)*224)+' mm';
+ if(drawerP===0)drawer=tr('Seated','已收回');
+ else if(drawerP===1)drawer=tr('Extended','已抽出');
+ else if(drawerP<.12)drawer=state.drawer?tr('Releasing','解锁中'):tr('Locking','锁定中');
+ status('drawer',drawer);
+ let doorText=Math.round(-door.rotation.y/rad)+'°';
+ if(waiting)doorText=tr('Turning','对准中');
+ else if(doorP===0)doorText=tr('Locked','已锁定');
+ else if(doorP<.24)doorText=tr('Latch ','快锁 ')+Math.round(ease(doorP/.24)*90)+'°';
+ status('door',doorText);
+ status('lock',lockP===0?tr('Locked','锁定 · 正向'):lockP===1?tr('Released','解锁 · 转位'):tr('Moving','联动中'));
 }
 function setLabels(on){
  state.labels=on;
  $('annotate').setAttribute('aria-pressed',String(on));
  $('pins').hidden=!on;decorDirty=true;
 }
-function reset(){
+function reset(returning=false){
  for(const id of ['drawer','door','lock']){
   state[id]=false;toggle(id,false);
  }
- if(doorP===0)status('door','已锁定');
+ mechanismCopy(false);
  motor(0);lastRpm=1380;
  setGlass(false);setLabels(true);
  drive.motion.value=0;state.play=!noMotion;screen(0);
- range('power',85);day(0);
- aim(0);
+ range('power',85);brightness();
+ if(!returning)light(...times[0]);
+ if(tour&&state.b)product(false);
+ else aim(0);
 }
+// All cues run on the same clock as the physical joints and orbit camera.
+const chapters=[
+ ['4×4 front service','4×4 前维护模组'],
+ ['Quick-release locks','侧边拼接快锁'],
+ ['115° IP65 rear door','IP65 检修门开启 115°'],
+ ['Dual cooling fans','双散热风扇'],
+ ['C-Trans · 12 louvers','C-Trans · 12 根灯条'],
+ ['Golden hour · 12 shadows','黄金时刻 · 12 道投影']
+];
+const cues=[
+ [0,0,reset],
+ [1.25,0,()=>command('drawer',true)],
+ [4.3,1,()=>{state.drawer=false;toggle('drawer',false);aim(7,1.2)}],
+ [5.35,1,()=>{state.lock=true;toggle('lock',true);buildPins()}],
+ [6.85,2,()=>aim(2,1.3)],
+ [8.25,2,()=>command('door',true)],
+ [10.95,2,()=>command('door',false)],
+ [12.75,3,()=>{motor(1380);aim(8,1.2)}],
+ [15.4,3,()=>{motor(0);state.lock=false;toggle('lock',false);aim(0,1.8)}],
+ [17.25,4,()=>product(true)],
+ [19.8,5,()=>aim(10,1.75)],
+ [25.5,5,()=>light(...times[1])],
+ [26.5,5,()=>reset(true)]
+];
+let tour=null;
+function tourCopy(){
+ const active=Boolean(tour);
+ stage.classList.toggle('touring',active);
+ $('tour').setAttribute('aria-pressed',String(active));
+ $('tour').innerHTML=active?icon('stop')+tr('Stop tour','停止导览'):icon('play')+tr('Auto Tour','自动导览');
+ $('cue').hidden=!active;
+ if(!active)return;
+ $('step').textContent=(tour.chapter+1)+' / '+chapters.length;
+ $('chapter').textContent=tr(...chapters[tour.chapter]);
+}
+function stopTour(){
+ if(!tour)return;
+ tour=null;flight=null;
+ tourCopy();
+ decorDirty=true;
+}
+function advanceTour(dt){
+ tour.time+=dt;
+ const t=tour.time;
+ if(t>=27.7){light(...times[0]);stopTour();return}
+ if(tour.next<cues.length&&t>=cues[tour.next][0]){
+  const [,chapter,action]=cues[tour.next++];
+  if(chapter!==tour.chapter){tour.chapter=chapter;tourCopy()}
+  action();
+ }
+ if(t>=19.8&&t<21.55){
+  const u=ease((t-19.8)/1.75);
+  light(mix(times[0][0],34,u),mix(times[0][1],times[1][1],u));
+ }else if(t>=21.55&&t<25.5){
+  light(mix(34,times[1][0],ease((t-21.55)/3.95)),times[1][1]);
+ }else if(t>=26.5){
+  const u=ease((t-26.5)/1.15);
+  light(mix(times[1][0],times[0][0],u),mix(times[1][1],times[0][1],u));
+ }
+ $('cue').style.setProperty('--progress',Math.min(1,t/26.5));
+}
+$('tour').onclick=()=>{
+ if(tour){stopTour();return}
+ tour={time:0,chapter:-1,next:0};
+ advanceTour(0);
+};
+document.addEventListener('click',e=>{
+ if(e.target.closest('aside,#models,#views,#home,#pins,#annotate'))stopTour();
+},true);
+document.addEventListener('input',stopTour,true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stopTour()});
+canvas.addEventListener('pointerdown',stopTour,true);
 function selectView(i){
  if(i===5&&!state.b){
   state.door=true;toggle('door',true);
@@ -1314,7 +1556,8 @@ bindSet('views',selectView);
 bindSet('models',i=>product(Boolean(i)));
 bindSet('presets',day);
 bindSet('screens',screen);
-for(const id of ['azimuth','elevation','power'])$(id).oninput=light;
+for(const id of ['azimuth','elevation'])$(id).oninput=()=>light($('elevation').valueAsNumber,$('azimuth').valueAsNumber);
+$('power').oninput=brightness;
 for(const id of ['drawer','door','lock'])$(id).onclick=()=>command(id,!state[id]);
 $('glass').onclick=()=>setGlass(!state.glass);
 $('shadowView').onclick=()=>aim(view===10?0:10,1.3);
@@ -1330,14 +1573,26 @@ $('speed').oninput=()=>{
  motor($('speed').valueAsNumber);
 };
 $('annotate').onclick=()=>setLabels(!state.labels);
-$('reset').onclick=reset;
+$('reset').onclick=()=>reset();
 $('home').onclick=canvas.ondblclick=()=>aim(0);
 $('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-document.onfullscreenchange=()=>{
+function fullscreenCopy(){
  const full=Boolean(document.fullscreenElement);
- $('full').innerHTML=icon(full?'shrink':'expand')+`<span>${full?'退出全屏':'全屏'}</span>`;
-};
+ $('full').innerHTML=icon(full?'shrink':'expand');
+ $('full').title=full?tr('Exit full screen','退出全屏'):tr('Full screen','全屏');
+}
+document.onfullscreenchange=fullscreenCopy;
+bindSet('languages',i=>{
+ chinese=Boolean(i);
+ if(chinese)pageURL.searchParams.set('lang','zh');
+ else pageURL.searchParams.delete('lang');
+ if(location.protocol!=='file:')history.replaceState(history.state,'',pageURL);
+ localize();
+ productCopy();mechanismCopy(false);setGlass(state.glass);screen(state.art);
+ fullscreenCopy();tourCopy();buildPins();decorDirty=true;
+});
 controls.addEventListener('start',()=>{
+ stopTour();
  flight=null;view=-1;pressed('views',-1);buildPins();
  $('shadowView').setAttribute('aria-pressed','false');
 });
@@ -1348,20 +1603,15 @@ function advance(val,on,dt,duration){
 function updateMechanics(dt){
  const waiting=state.door&&doorP===0&&flight&&(view===2||view===5)&&camera.position.z>0;
  const p=advance(drawerP,state.drawer,dt,1.48),q=advance(doorP,state.door,waiting?0:dt,1.7),s=advance(lockP,state.lock,dt,1.05);
- if(waiting)status('door','对准中');
- 
+ const changing=p!==drawerP||q!==doorP||s!==lockP;
  if(p!==drawerP){
   drawerP=p;extend(p);
-  status('drawer',p===0?'已收回':p<.12?(state.drawer?'解锁中':'锁定中'):p===1?'已抽出':Math.round(ease((p-.12)/.73)*224)+' mm');
-  shadowDirty();
  }
  if(q!==doorP){
   doorP=q;
   const turn=ease(q/.24),swing=115*ease((q-.24)/.76);
   handles.forEach(h=>spin(h,-turn*PI*.5));
   door.rotation.y=-swing*rad;
-  status('door',q===0?'已锁定':q<.24?'快锁 '+Math.round(turn*90)+'°':Math.round(swing)+'°');
-  shadowDirty();
  }
  if(s!==lockP){
   lockP=s;
@@ -1369,19 +1619,24 @@ function updateMechanics(dt){
   cams.forEach(o=>spin(o,t*PI*.48));
   pins.forEach(o=>o.position.y=o.userData.home-t*25);
   eyes.forEach((o,i)=>o.rotation.y=t*(i?1:-1)*1.25);
-  status('lock',s===0?'锁定 · 正向':s===1?'解锁 · 转位':'联动中');
-  shadowDirty();
  }
+ if(changing||waiting)mechanismCopy(waiting);
+ if(changing&&solid.visible)shadowDirty();
  if(speed!==state.rpm){
   speed+=clamp(state.rpm-speed,-dt*1850,dt*1850);
   status('fan',Math.round(speed)+' RPM');
  }
- if(speed>0){
+ if(speed>0&&solid.visible){
   angle=(angle+speed*dt*PI/30)%(2*PI);
   rotors.forEach(r=>spin(r,angle));
  }
  const b=advance(morph,state.b,dt,1.04);
  if(b===morph)return;
+ // Tighten the same shadow map over the smaller facade once the cabinet has left.
+ if(b===1||morph===1){
+  sun.shadow.camera.zoom=b===1?1.5:1;
+  sun.shadow.camera.updateProjectionMatrix();
+ }
  morph=b;
  const t=ease(b),width=stage.clientWidth/stage.clientHeight;
  const offset=Math.max(1810,1090*width);
@@ -1416,22 +1671,22 @@ function buildPins(){
   marks.push({el,button,p:V(x,y,z),side,dy,path:el.querySelector('path')});
  };
  if(view===7){
-  add(state.lock?'吊环已转位':'吊环正向',323,537,-7,1,-18,()=>aim(4));
-  add(state.lock?'定位销退出':'定位销咬合',498,333,-10,1,24,()=>command('lock',!state.lock));
+  add(state.lock?tr('Eyebolt rotated','吊环已转位'):tr('Eyebolt aligned','吊环正向'),323,537,-7,1,-18,()=>aim(4));
+  add(state.lock?tr('Pin retracted','定位销退出'):tr('Pin engaged','定位销咬合'),498,333,-10,1,24,()=>command('lock',!state.lock));
   return;
  }
  if(state.b){
-  add('30 mm 铝侧轨',-482,127,38,-1,-38,()=>aim(3));
-  add('独立光学透镜',343,140,31,1,-50,()=>aim(5));
-  add('20 mm 透光缝',369,-121,26,1,49,()=>aim(1));
+  add(tr('30 mm rail','30 mm 铝侧轨'),-482,127,38,-1,-38,()=>aim(3));
+  add(tr('LED lenses','独立光学透镜'),343,140,31,1,-50,()=>aim(5));
+  add(tr('20 mm air gap','20 mm 透光缝'),369,-120,26,1,49,()=>aim(1));
  }else if(view===0){
-  add('M12 吊环螺栓',323,528,-7,1,-28,()=>aim(4));
-  add('4×4 前维护模组',-349,121,65,-1,-39,()=>command('drawer',!state.drawer));
-  if(!state.door)add('拼接快锁',509,-285,-9,1,35,()=>command('lock',!state.lock));
+  add(tr('M12 eyebolt','M12 吊环螺栓'),323,528,-7,1,-28,()=>aim(4));
+  add(tr('4×4 front-service modules','4×4 前维护模组'),-349,121,65,-1,-39,()=>command('drawer',!state.drawer));
+  if(!state.door)add(tr('Quick-release lock','拼接快锁'),509,-285,-9,1,35,()=>command('lock',!state.lock));
  }else if(!state.door){
-  add('防水散热风扇',214,154,-94,-1,-64,()=>aim(8));
-  add('IP65 检修门',-363,-202,-95,1,31,()=>command('door',true));
-  add('航空插座',-203,-439,-85,1,12,()=>aim(9));
+  add(tr('Dual cooling fans','防水散热风扇'),214,154,-94,-1,-64,()=>aim(8));
+  add(tr('IP65 service door','IP65 检修门'),-363,-202,-95,1,31,()=>command('door',true));
+  add(tr('Power &amp; data ports','航空插座'),-203,-439,-85,1,12,()=>aim(9));
  }
 }
 function projectPins(){
@@ -1472,6 +1727,7 @@ controls.addEventListener('change',()=>decorDirty=true);
 function render(now){
  const dt=clamp((now-prev)*.001,0,.065);
  prev=now;
+ if(tour)advanceTour(dt);
  if(flight){
   const f=flight;
   f.time+=dt;
@@ -1483,7 +1739,8 @@ function render(now){
  if(state.play&&state.art<2)drive.motion.value+=dt;
  inside.visible=drawerP>0||doorP>0;
  const distance=camera.position.distanceTo(controls.target);
- shade.opacity=mix(.77,.37,ease((distance-1100)/1400));
+ if(solid.visible&&decorDirty)shade.opacity=mix(.77,.37,ease((distance-1100)/1400));
+ if(facade.visible&&decorDirty)renderer.transmissionResolutionScale=distance<1200?.65:.45;
  if(view<0)stage.classList.toggle('close',distance<2100);
  renderer.render(scene,camera);
  if(decorDirty||morph>0&&morph<1){
@@ -1496,9 +1753,9 @@ function render(now){
   if(frames>3)$('fps').textContent=Math.round(fps)+' FPS';
   // Only change the 3D drawing buffer. Text, labels and controls stay at native resolution.
   const scale=renderer.getPixelRatio();
-  headroom=fps>52?headroom+1:0;
-  if(fps<34&&frames>12&&scale>pixelLimit*.76){
-   renderer.setPixelRatio(Math.max(pixelLimit*.76,scale*.87));
+  headroom=fps>56?headroom+1:0;
+  if(fps<45&&frames>8&&scale>pixelLimit*.76&&!flight){
+   renderer.setPixelRatio(Math.max(pixelLimit*.76,scale*.9));
   }else if(headroom>=3&&scale<pixelLimit){
    renderer.setPixelRatio(Math.min(pixelLimit,scale*1.15));
    headroom=0;
@@ -1508,14 +1765,17 @@ function render(now){
  requestAnimationFrame(render);
 }
 window.addEventListener('resize',onResize);
-onResize();screen(0);motor(0);light();
-// Precompile both the linear transmission pass and the sRGB display pass.
-const linearTarget=new T.WebGLRenderTarget(1,1,{type:T.HalfFloatType});
-renderer.setRenderTarget(linearTarget);
-renderer.compileAsync(scene,camera);
-renderer.setRenderTarget(null);
-linearTarget.dispose();
-renderer.compileAsync(scene,camera);
+onResize();productCopy();mechanismCopy(false);setGlass(false);screen(0);motor(0);
+fullscreenCopy();tourCopy();brightness();light(...times[0]);
+// Warm the actual lens transmission, glass, shadow and interior shaders together.
+// A one-pixel scissor keeps the preparation pass out of the visible scene.
+facade.visible=glazing.visible=true;
+renderer.setScissor(0,0,1,1);
+renderer.setScissorTest(true);
+renderer.render(scene,camera);
+renderer.setScissorTest(false);
+facade.visible=glazing.visible=false;
+shadowDirty();
 requestAnimationFrame(render);
 </script>
 </body>

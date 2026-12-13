@@ -3,12 +3,30 @@ import { mkdir, writeFile, readFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
 import { resolve } from 'node:path'
 import assert from 'node:assert/strict'
+import {checkExperience} from './experience.mjs'
 
 const args=process.argv.slice(2)
 const file=resolve('Chipshow_CMAX_Lumiere.html')
 const html=await readFile(file,'utf8')
-assert(html.includes('C-MAX-A'))
-assert(!/<script[^>]*src=|<link[^>]*stylesheet/.test(html))
+assert.equal(html,await readFile('dist/index.html','utf8'),'Root HTML differs from the build')
+assert(!/<script[^>]*src=|<link[^>]*stylesheet|url\(\s*['"]?https?:/.test(html))
+assert.match(html,/<html lang="en">/)
+const title='Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase'
+const description='Inspect the Chipshow C-MAX-A COB 640×480×70 mm indoor fine-pitch LED cabinet in real-time 3D: die-cast magnesium honeycomb chassis, vacuum front-service module extraction, exploded thermal-optical layers, 4×3 executive wall, and anti-glare comparison.'
+const canonical='https://www.chipshow.com/3d-lab/c-max-a-cob/'
+assert(html.includes('<title>'+title+'</title>'))
+assert(html.includes('<meta name="description" content="'+description+'">'))
+assert(html.includes('<link rel="canonical" href="'+canonical+'">'))
+for(const [key,value] of Object.entries({title,description,type:'website',url:canonical}))
+  assert(html.includes('<meta property="og:'+key+'" content="'+value+'">'),key)
+const app=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1])
+assert.equal(app['@type'],'WebApplication')
+assert.equal(app.about['@type'],'3DModel')
+const cabinet=app.about.about
+assert.equal(cabinet.brand.name,'Chipshow')
+assert.equal(cabinet.model,'C-MAX-A COB')
+assert.deepEqual([cabinet.width.value,cabinet.height.value,cabinet.depth.value],[640,480,70])
+assert.deepEqual(cabinet.additionalProperty.map(p=>p.value),['4:3','2560 × 1440 mm (16:9)'])
 if(args.includes('--skip-browser-in-sandbox')) {
   console.log('Standalone structure OK. Browser checks skipped.')
   process.exit(0)
@@ -27,9 +45,10 @@ page.on('console',m=>{
 page.on('pageerror',e=>{console.log(e.message);errors.push(e.message)})
 page.on('requestfailed',r=>errors.push(r.url()))
 page.on('request',r=>{
-  if(base.startsWith('file:') && !r.url().startsWith('data:') && r.url()!==base) errors.push('External request '+r.url())
+  if(base.startsWith('file:') && !r.url().startsWith('data:') && r.url().split('?')[0]!==base)
+    errors.push('External request '+r.url())
 })
-const stats={url:base,version:browser.version(),viewport:page.viewportSize(),fps:{},screenshots:[],errors,warnings}
+const stats={url:base,channel:'chrome',version:browser.version(),viewport:page.viewportSize(),fps:{},screenshots:[],errors,warnings}
 const click=selector=>page.locator(selector).click({timeout:4000})
 const mode=m=>click('[data-mode='+m+']')
 const menu=m=>click('[data-menu='+m+']')
@@ -37,6 +56,11 @@ const view=async v=>{await menu('views');await click('[data-view='+v+']')}
 const shot=async(name,wait=1300)=>{
   await page.waitForTimeout(wait)
   assert.deepEqual(errors,[])
+  const layout=await page.evaluate(()=>({
+    overflow:document.documentElement.scrollWidth-innerWidth,
+    enHanzi:document.documentElement.lang==='en' && /[\u4e00-\u9fff]/.test(document.body.innerText)
+  }))
+  assert.deepEqual(layout,{overflow:0,enHanzi:false},name)
   await page.screenshot({path:out+'/'+name+'.png',timeout:12000})
   stats.screenshots.push(name)
   console.log(name)
@@ -170,6 +194,11 @@ try {
     await click('#fullscreen')
     await page.setViewportSize({width:390,height:844})
     await shot('14-mobile',2300)
+    stats.experience=[]
+    for(const viewport of [{width:390,height:844},{width:1440,height:900}]) {
+      await page.setViewportSize(viewport)
+      stats.experience.push(await checkExperience(page,base,shot))
+    }
   }
   assert.deepEqual(errors,[])
   await writeFile(out+'/chrome.json',JSON.stringify(stats,null,2))

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED 전광판 3D 설계 및 캐비닛·포트 수 계산 | Chipshow</title>
+<meta name="description" content="Chipshow LED 전광판을 3D로 설계하세요. 실내외 설치 공간에 맞는 캐비닛 수와 실제 해상도, 컨트롤러 출력 포트별 부하를 계산하고 전면 유지보수 과정과 투명 LED 파사드의 그림자 변화를 확인할 수 있습니다.">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="x-default" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="en" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="ar" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="de" href="https://www.chipshow.com/3d-lab/de/">
+<link rel="alternate" hreflang="es" href="https://www.chipshow.com/3d-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="ja" href="https://www.chipshow.com/3d-lab/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.chipshow.com/3d-lab/pt-br/">
+<link rel="alternate" hreflang="vi" href="https://www.chipshow.com/3d-lab/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="nl" href="https://www.chipshow.com/3d-lab/nl/">
+<link rel="alternate" hreflang="it" href="https://www.chipshow.com/3d-lab/it/">
+<link rel="alternate" hreflang="ru" href="https://www.chipshow.com/3d-lab/ru/">
+<link rel="alternate" hreflang="tr" href="https://www.chipshow.com/3d-lab/tr/">
+<meta property="og:title" content="LED 전광판 3D 설계 및 캐비닛·포트 수 계산 | Chipshow">
+<meta property="og:description" content="Chipshow LED 전광판을 3D로 설계하세요. 실내외 설치 공간에 맞는 캐비닛 수와 실제 해상도, 컨트롤러 출력 포트별 부하를 계산하고 전면 유지보수 과정과 투명 LED 파사드의 그림자 변화를 확인할 수 있습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/ko/">
+<link rel="icon" href="../favicon.ico">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "LED 전광판 3D 설계 및 캐비닛·포트 수 계산 | Chipshow", "description": "Chipshow LED 전광판을 3D로 설계하세요. 실내외 설치 공간에 맞는 캐비닛 수와 실제 해상도, 컨트롤러 출력 포트별 부하를 계산하고 전면 유지보수 과정과 투명 LED 파사드의 그림자 변화를 확인할 수 있습니다.", "url": "https://www.chipshow.com/3d-lab/ko/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Chipshow", "url": "https://www.chipshow.com/"}, "hasPart": [{"@type": "WebApplication", "name": "Chipshow C-MAX-A COB 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/"}, {"@type": "WebApplication", "name": "Chipshow C-Shine-Plus 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-shine-plus/"}, {"@type": "WebApplication", "name": "Chipshow C-Fit-Easy & C-Trans 12-Louver 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"}, {"@type": "WebApplication", "name": "Chipshow 3D LED Wall Configurator", "url": "https://www.chipshow.com/3d-lab/wall-configurator/"}, {"@type": "WebApplication", "name": "Chipshow Integer LED Wall & Port Calculator", "url": "https://www.chipshow.com/3d-lab/port-calculator/"}]}</script>
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --brand: #00613a;
+    --brand-hover: #004c2d;
+    --brand-soft: #e6f4ee;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .nav-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--brand);
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: .04em;
+  }
+  .brand-mark {
+    width: 14px;
+    height: 18px;
+    border-left: 4px solid var(--brand);
+    border-right: 4px solid var(--brand);
+    transform: skewX(-12deg);
+    display: inline-block;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13.5px;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  nav a:hover { color: var(--brand); }
+  nav a.quote-link {
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-strip {
+    background: #f1f5f9;
+    border-bottom: 1px solid var(--line);
+  }
+  .lang-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .lang-label { color: var(--muted); font-weight: 700; margin-inline-end: 6px; }
+  .lang-pill {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+  }
+  .lang-pill:hover { color: var(--brand); background: #fff; border-color: var(--line); }
+  .lang-pill.active { background: var(--brand); color: #fff; }
+  main { max-width: 1220px; margin: 0 auto; padding: 30px 24px 60px; }
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 34px 30px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 26px;
+    align-items: center;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    letter-spacing: .04em;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 12px; font-size: clamp(25px, 2.9vw, 36px); line-height: 1.2; letter-spacing: -.02em; }
+  .hero p { margin: 0 0 20px; color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13.8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-hover); }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+  .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 15px; }
+  .metric strong { display: block; font-size: 20px; color: var(--ink); line-height: 1.2; }
+  .metric span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 32px 0 16px;
+    flex-wrap: wrap;
+  }
+  .section-head h2 { margin: 0; font-size: 20px; }
+  .section-head p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { border-color: #cbd5e1; box-shadow: 0 14px 32px rgba(15, 23, 42, .07); transform: translateY(-2px); }
+  .thumb { aspect-ratio: 16 / 10; background: #eef2f6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 17.5px; line-height: 1.3; }
+  .card p { margin: 0 0 16px; font-size: 13.6px; color: var(--muted); flex: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  footer {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 18px 24px 36px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding: 22px; }
+    .grid, .grid-two { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span><bdi>CHIPSHOW 3D LAB</bdi></a>
+    <nav aria-label="Primary">
+      <a href="../tools/led-wall-configurator/">3D 설계</a>
+      <a href="../tools/">전체 도구</a>
+      <a href="../showcases/Chipshow_CMAX_Lumiere.html">C-MAX-A COB</a>
+      <a href="../showcases/Chipshow_CShine_Plus_ArcStage.html">C-Shine-Plus</a>
+      <a href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html">C-Fit-Easy × C-Trans</a>
+      <a href="../calculator/index.html">포트 수 계산</a>
+      <a class="quote-link" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">견적 요청</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lang-strip" aria-label="Language switcher">
+  <div class="lang-inner">
+    <span class="lang-label">언어 선택(15개 언어):</span>
+      <a href="../" class="lang-pill">English</a>
+      <a href="../ar/" class="lang-pill">العربية</a>
+      <a href="../de/" class="lang-pill">Deutsch</a>
+      <a href="../es/" class="lang-pill">Español</a>
+      <a href="../fr/" class="lang-pill">Français</a>
+      <a href="../ja/" class="lang-pill">日本語</a>
+      <a href="../ko/" aria-current="page" class="lang-pill active">한국어</a>
+      <a href="../pt-br/" class="lang-pill">Português</a>
+      <a href="../vi/" class="lang-pill">Tiếng Việt</a>
+      <a href="../zh-cn/" class="lang-pill">简体中文</a>
+      <a href="../zh-tw/" class="lang-pill">繁體中文</a>
+      <a href="../nl/" class="lang-pill">Nederlands</a>
+      <a href="../it/" class="lang-pill">Italiano</a>
+      <a href="../ru/" class="lang-pill">Русский</a>
+      <a href="../tr/" class="lang-pill">Türkçe</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="pill">Chipshow 3D 엔지니어링 랩</span>
+      <h1>LED 전광판을 3D로 설계하세요</h1>
+      <p>캐비닛 내부를 살펴보고 투어용 패널의 연결 각도를 조절해 보세요. 투명 LED 파사드가 드리우는 그림자도 확인할 수 있습니다. 화면 배열을 정하면 필요한 출력 포트 수를 계산할 수 있습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../tools/led-wall-configurator/">전광판 설계하기</a>
+        <a class="btn btn-secondary" href="../showcases/Chipshow_CMAX_Lumiere.html">C-MAX-A COB 살펴보기</a>
+        <a class="btn btn-secondary" href="../calculator/index.html">캐비닛·포트 수 계산하기</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric"><strong>3</strong><span>인터랙티브 3D 데모</span></div>
+      <div class="metric"><strong>6</strong><span>설계 도구 및 기술 가이드</span></div>
+      <div class="metric"><strong>60 FPS</strong><span>데스크톱에서 측정한 C-Shine-Plus 정면 뷰 성능</span></div>
+      <div class="metric"><strong>로그인 불필요</strong><span>브라우저에서 바로 실행</span></div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>제품별 인터랙티브 3D 데모</h2>
+    <p>드래그해 모델을 회전하고 마우스 휠로 확대하거나 축소하세요. 조작 패널에서 각 부품을 움직여 볼 수 있습니다.</p>
+  </div>
+  <section class="grid">
+    <article class="card">
+      <div class="thumb"><img src="../previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">실내용 COB · 640×480 mm</span>
+        <h3>C-MAX-A COB · Lumiere</h3>
+        <p>마그네슘 다이캐스팅 후면판의 벌집 구조를 살펴보세요. 전면 유지보수용 진공 흡착기로 모듈을 분리하고 분해도에서 각 층의 구성을 확인할 수 있습니다. 임원 회의실에 캐비닛을 4×3으로 배치한 화면에서 유광 표면과 눈부심 방지 표면의 빛 반사를 비교해 보세요.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CMAX_Lumiere.html">분해도 보기</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">투어·공연 렌털용 · 500×500 mm</span>
+        <h3>C-Shine-Plus · ArcStage</h3>
+        <p>6가지 장치를 직접 조작해 보세요. 곡률 잠금장치로 연결 각도를 -10°에서 +10°까지 조절하고 후면 중앙 프레임의 전원 박스와 자석 고정식 모듈을 분리하세요. 모서리 보호대를 펼치고 리깅 바의 잠금장치를 체결한 뒤 냉각 팬을 돌려 보세요.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CShine_Plus_ArcStage.html">장치 조작하기</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 12-louver 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">옥외 고정 설치 및 미디어 파사드</span>
+        <h3>C-Fit-Easy × C-Trans · Solaris</h3>
+        <p>옥외 고정형 C-Fit-Easy 캐비닛(960×960 mm)의 IP65 등급 후면 도어를 열어 냉각 팬 2개를 확인하세요. 투명형 C-Trans 파사드로 전환해 태양의 위치를 바꾸면 LED 루버 12개가 바닥에 드리우는 그림자가 실시간으로 달라집니다.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html">두 제품 비교하기</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-head">
+    <h2>LED 전광판 설계 및 정밀 계산 도구</h2>
+    <p>화면의 기본 해상도와 4K UHD 영상이 표시되는 영역을 확인하고 컨트롤러 출력별 부하를 계산하세요.</p>
+  </div>
+  <section class="grid grid-two">
+    <article class="card">
+      <div class="thumb"><img src="../previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">3D 설계 및 엔지니어링 도구</span>
+        <h3>Chipshow Studio LED 전광판 설계 도구</h3>
+        <p>실내용 또는 옥외용 캐비닛을 선택하고 행과 열의 수를 설정하세요. 전면 유지보수 시 모듈이 앞으로 70 mm 이동하는 과정을 볼 수 있습니다. 견적 요청 시 URL 매개변수 ?studio_cfg= 를 통해 설계 내용이 전달됩니다.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../tools/led-wall-configurator/">3D 설계 도구 열기</a>
+          <a class="btn btn-secondary" href="../tools/">전체 엔지니어링 도구 보기</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/integer_calculator.webp" alt="Chipshow Integer LED Wall Calculator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">캐비닛 단위 계산</span>
+        <h3>캐비닛 수·컨트롤러 포트 수·루버 개구율 계산기</h3>
+        <p>설치 공간의 유효 치수에 맞춰 캐비닛이 몇 대 들어가는지 계산하세요. 캐비닛 한 대를 여러 출력에 나누지 않고 1G / 5G 포트별 부하를 확인할 수 있습니다. 루버 간격에 따른 파사드 개구율도 계산할 수 있습니다.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../calculator/index.html">계산기 열기</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <span>Chipshow 3D 엔지니어링 랩</span>
+  <span>인터랙티브 3D 모델은 제품의 설계 구조를 재현한 것입니다. 최종 기계 및 전기 사양은 서명된 공장 도면과 대조해 확인하세요.</span>
+</footer>
+</body>
+</html>

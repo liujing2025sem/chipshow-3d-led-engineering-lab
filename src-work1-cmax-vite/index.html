@@ -1,15 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#eef1f4">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23008658' width='32' height='32' rx='8'/%3E%3Cpath d='M24 9H12Q4 16 12 23H24' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
-    <title>Chipshow C-MAX-A COB · 光境</title>
+    <title>Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase</title>
+    <meta name="description" content="Inspect the Chipshow C-MAX-A COB 640×480×70 mm indoor fine-pitch LED cabinet in real-time 3D: die-cast magnesium honeycomb chassis, vacuum front-service module extraction, exploded thermal-optical layers, 4×3 executive wall, and anti-glare comparison.">
+    <link rel="canonical" href="https://www.chipshow.com/3d-lab/c-max-a-cob/">
+    <meta property="og:title" content="Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase">
+    <meta property="og:description" content="Inspect the Chipshow C-MAX-A COB 640×480×70 mm indoor fine-pitch LED cabinet in real-time 3D: die-cast magnesium honeycomb chassis, vacuum front-service module extraction, exploded thermal-optical layers, 4×3 executive wall, and anti-glare comparison.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.chipshow.com/3d-lab/c-max-a-cob/">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase",
+        "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/",
+        "inLanguage": ["en", "zh-CN"],
+        "browserRequirements": "WebGL 2",
+        "about": {
+          "@type": "3DModel",
+          "name": "Chipshow C-MAX-A COB",
+          "description": "One 640 × 480 × 70 mm cabinet has a 4:3 face. A 4×3 array of 12 cabinets forms a 2560 × 1440 mm wall with a 16:9 aspect ratio.",
+          "about": {
+            "@type": "Product",
+            "name": "Chipshow C-MAX-A COB indoor fine-pitch LED cabinet",
+            "brand": {"@type": "Brand", "name": "Chipshow"},
+            "model": "C-MAX-A COB",
+            "width": {"@type": "QuantitativeValue", "value": 640, "unitText": "mm"},
+            "height": {"@type": "QuantitativeValue", "value": 480, "unitText": "mm"},
+            "depth": {"@type": "QuantitativeValue", "value": 70, "unitText": "mm"},
+            "additionalProperty": [
+              {"@type": "PropertyValue", "name": "Cabinet aspect ratio", "value": "4:3"},
+              {"@type": "PropertyValue", "name": "4×3 video wall", "value": "2560 × 1440 mm (16:9)"}
+            ]
+          }
+        }
+      }
+    </script>
   </head>
   <body>
     <main id="studio">
-      <canvas id="scene" tabindex="0" aria-label="C-MAX-A 三维交互展示，可拖动旋转，滚轮缩放，双击复位"></canvas>
+      <canvas id="scene" tabindex="0" aria-label="C-MAX-A 3D view. Drag to rotate, scroll or pinch to zoom, double-click to reset."></canvas>
       <div class="shade"></div>
       <header>
         <div class="wordmark" aria-label="Chipshow">
@@ -20,74 +54,87 @@
           </svg>
           <span>Chipshow</span>
         </div>
-        <nav class="modes glass" aria-label="展示模式">
-          <button data-mode="pair" data-icon="pair" aria-pressed="true">双面展示</button>
-          <button data-mode="single" data-icon="cabinet">单箱精检</button>
-          <button data-mode="wall" data-icon="wall">4×3 整墙</button>
+        <nav class="modes glass" aria-label="Display mode">
+          <button data-mode="pair" data-icon="pair" aria-pressed="true"><span data-i18n>Front &amp; back</span></button>
+          <button data-mode="single" data-icon="cabinet"><span data-i18n>Cabinet</span></button>
+          <button data-mode="wall" data-icon="wall"><span data-i18n>4×3 wall</span></button>
         </nav>
         <div class="utilities">
-          <button class="glass" id="environment" data-menu="env" data-icon="studio"><span id="place">摄影棚</span><i data-icon="down"></i></button>
-          <button class="glass circle" id="fullscreen" aria-label="全屏" title="全屏" data-icon="expand"></button>
+          <button class="glass" id="environment" data-menu="env" data-icon="studio"><span id="place">Studio</span><i data-icon="down"></i></button>
+          <button class="glass circle" id="fullscreen" data-icon="expand" aria-label="Full screen"></button>
+          <div class="languages glass" role="group" aria-label="Language">
+            <button data-lang="en" aria-pressed="true" title="English">EN</button>
+            <span aria-hidden="true">/</span>
+            <button data-lang="zh" aria-pressed="false" title="Chinese">CN</button>
+          </div>
         </div>
       </header>
       <section class="identity">
         <h1>C-MAX-A <span>COB</span></h1>
-        <p><span>户内微间距 LED 显示屏</span><b id="dimensions">640 × 480 × 70 mm</b></p>
+        <p><span data-i18n>Indoor fine-pitch LED</span><b id="dimensions">640 × 480 × 70 mm · 4:3</b></p>
       </section>
-      <aside class="tools" aria-label="相机控制">
+      <aside class="tools" aria-label="Camera controls">
         <div class="glass">
-          <button id="zoomIn" data-icon="plus" title="放大" aria-label="放大"></button>
-          <button id="zoomOut" data-icon="minus" title="缩小" aria-label="缩小"></button>
+          <button id="zoomIn" data-icon="plus" aria-label="Zoom in"></button>
+          <button id="zoomOut" data-icon="minus" aria-label="Zoom out"></button>
         </div>
         <div class="glass">
-          <button id="spin" data-icon="orbit" title="自动旋转" aria-label="自动旋转" aria-pressed="false"></button>
-          <button id="reset" data-icon="reset" title="复位" aria-label="复位"></button>
+          <button id="spin" data-icon="orbit" aria-label="Auto-rotate" aria-pressed="false"></button>
+          <button id="reset" data-icon="reset" aria-label="Reset view"></button>
         </div>
       </aside>
-      <div id="labels" aria-hidden="true"></div>
+      <div id="labels" hidden></div>
       <div class="foot">
+        <a class="lab" href="../" data-icon="left"><span data-i18n>3D Lab</span></a>
         <div class="dock glass">
-          <button data-menu="views" data-icon="cube"><span>观察视角</span><i data-icon="up"></i></button>
-          <button id="maintain" data-icon="lift" aria-pressed="false"><span>前维护</span></button>
-          <button data-menu="layers" data-icon="layers"><span>爆炸剖视</span></button>
-          <button data-menu="content"><b id="swatch"></b><span>屏幕内容</span><i data-icon="up"></i></button>
-          <button data-menu="light" data-icon="light"><span>光学对比</span></button>
+          <button id="tour" data-icon="play" aria-pressed="false"><span>Auto Tour</span><b aria-hidden="true"></b></button>
+          <button data-menu="views" data-icon="cube"><span data-i18n>Views</span><i data-icon="up"></i></button>
+          <button id="maintain" data-icon="lift" aria-pressed="false"><span>Front service</span></button>
+          <button data-menu="layers" data-icon="layers"><span data-i18n>Layers</span></button>
+          <button data-menu="content"><b id="swatch"></b><span data-i18n>Content</span><i data-icon="up"></i></button>
+          <button data-menu="light" data-icon="light"><span data-i18n>Optics</span></button>
         </div>
-        <div class="hint"><i data-icon="mouse"></i> 拖动旋转 <em></em> 滚轮缩放 <em></em> 双击复位</div>
+        <a class="quote" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener" data-icon="external"><span data-i18n>Request Quote</span></a>
+        <div class="hint">
+          <i data-icon="mouse"></i><span data-i18n>Drag to rotate</span><em></em>
+          <span class="desktop" data-i18n>Scroll to zoom</span><span class="touch" data-i18n>Pinch to zoom</span><em></em>
+          <span class="desktop" data-i18n>Double-click to reset</span><span class="touch" data-i18n>Double-tap to reset</span>
+        </div>
+        <div id="cue" role="status" hidden><span></span><output></output></div>
       </div>
-      <section class="popover glass" id="views" aria-label="观察视角" hidden>
-        <button data-view="front" data-icon="front">正前</button>
-        <button data-view="back" data-icon="hex">蜂窝背壳</button>
-        <button data-view="side" data-icon="side">正侧</button>
-        <button data-view="top" data-icon="top">俯视</button>
-        <button data-view="service" data-icon="lift">前维微距</button>
-        <button data-view="cut" data-icon="layers">爆炸剖视</button>
+      <section class="popover glass" id="views" aria-label="Views" hidden>
+        <button data-view="front" data-icon="front"><span data-i18n>Front</span></button>
+        <button data-view="back" data-icon="hex"><span data-i18n>Honeycomb rear</span></button>
+        <button data-view="side" data-icon="side"><span data-i18n>Side</span></button>
+        <button data-view="top" data-icon="top"><span data-i18n>Top</span></button>
+        <button data-view="service" data-icon="lift"><span data-i18n>Service close-up</span></button>
+        <button data-view="cut" data-icon="layers"><span data-i18n>Exploded view</span></button>
       </section>
-      <section class="popover glass" id="layers" aria-label="爆炸剖视" hidden>
-        <h2>分层展开 <output id="percent">0%</output></h2>
-        <input type="range" id="spread" min="0" max="100" value="0" aria-label="分层展开">
-        <div class="endpoints"><button id="pack">合拢</button><button id="unpack">完全展开</button></div>
+      <section class="popover glass" id="layers" aria-label="Exploded view" hidden>
+        <h2><label for="spread" data-i18n>Layer spacing</label><output id="percent" for="spread">0%</output></h2>
+        <input type="range" id="spread" min="0" max="100" value="0">
+        <div class="endpoints"><button id="pack" data-i18n>Reassemble</button><button id="unpack" data-i18n>Expand fully</button></div>
       </section>
-      <section class="popover glass" id="content" aria-label="屏幕内容" hidden>
-        <button data-content="0" aria-pressed="true"><b class="thumb wave"></b>建筑光波</button>
-        <button data-content="1"><b class="thumb test"></b>RGB 检测网格</button>
-        <button data-content="2"><b class="thumb specs"></b>工业参数</button>
-        <button data-content="3"><b class="thumb black"></b>熄屏</button>
+      <section class="popover glass" id="content" aria-label="Screen content" hidden>
+        <button data-content="0" aria-pressed="true"><b class="thumb wave"></b><span data-i18n>Light waves</span></button>
+        <button data-content="1"><b class="thumb test"></b><span data-i18n>RGB test grid</span></button>
+        <button data-content="2"><b class="thumb specs"></b><span data-i18n>Display data</span></button>
+        <button data-content="3"><b class="thumb black"></b><span data-i18n>Screen off</span></button>
       </section>
-      <section class="popover glass" id="light" aria-label="光学对比" hidden>
-        <h2>环境照度 <output id="reading">220 lx</output></h2>
-        <input type="range" id="lux" min="50" max="500" step="5" value="220" aria-label="环境照度">
+      <section class="popover glass" id="light" aria-label="Glare comparison" hidden>
+        <h2><label for="lux" data-i18n>Ambient light</label><output id="reading" for="lux">220 lx</output></h2>
+        <input type="range" id="lux" min="50" max="500" step="5" value="220">
         <div class="endpoints"><span>50 lx</span><span>500 lx</span></div>
         <div class="choices">
-          <button data-ag="0" aria-pressed="true">防眩光</button><button data-ag="1">亮面</button><button data-ag="2">左右对比</button>
+          <button data-ag="0" aria-pressed="true" data-i18n>Anti-glare</button><button data-ag="1" data-i18n>Glossy</button><button data-ag="2" data-i18n>Split view</button>
         </div>
-        <footer>照度与反射为光学模拟</footer>
+        <footer class="eng-spec-note" data-i18n>Simulated lighting and reflections</footer>
       </section>
-      <section class="popover glass" id="env" aria-label="环境" hidden>
-        <button data-room="0" data-icon="studio" aria-pressed="true">摄影棚</button>
-        <button data-room="1" data-icon="room">高管会议室</button>
+      <section class="popover glass" id="env" aria-label="Environment" hidden>
+        <button data-room="0" data-icon="studio" aria-pressed="true"><span data-i18n>Studio</span></button>
+        <button data-room="1" data-icon="room"><span data-i18n>Executive boardroom</span></button>
       </section>
-      <div id="optics" hidden><span>亮面</span><span>防眩光</span></div>
+      <div id="optics" hidden><span data-i18n>Glossy</span><span data-i18n>Anti-glare</span></div>
     </main>
     <script type="module" src="/src/main.ts"></script>
   </body>

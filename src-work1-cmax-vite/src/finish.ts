@@ -15,18 +15,22 @@ export function surface(metal:number,rough:number) {
     vertexShader:`
       varying vec3 norm,eye,base;
       varying vec2 mm;
+      varying float bevel;
       void main(){
         vec4 mv=modelViewMatrix*vec4(position,1.);
         norm=normalMatrix*normal;
         eye=-mv.xyz;
         base=color;
         mm=position.xy;
+        float nz2=normal.z*normal.z;
+        bevel=4.*nz2*(1.-nz2);
         gl_Position=projectionMatrix*mv;
       }
     `,
     fragmentShader:`
       varying vec3 norm,eye,base;
       varying vec2 mm;
+      varying float bevel;
       uniform float metal,rough,light,warmth;
       float strip(float p,float w) {
         return 1.-smoothstep(w*.1,w,abs(p));
@@ -47,6 +51,9 @@ export function surface(metal:number,rough:number) {
         reflected+=vec3(.87,.91,.95)*strip(R.x-.63,.04+rough*.41)*.73;
         reflected+=vec3(1.7,1.62,1.52)*strip(R.y-.58,.03+rough*.27);
         reflected*=.265+.87*key;
+        // A slim softbox grazes chamfered edges without whitening the flat faces.
+        float rim=strip(R.y-.36*R.x-.61+.16*p.x,.16+rough*.32);
+        reflected+=vec3(.83,.93,1.)*bevel*metal*(.36+1.34*rim)*(.55+.45*key);
         vec3 albedo=base*diff*(1.-metal*.64);
         vec3 spec=mix(vec3(.009),base,metal)*reflected;
         vec3 result=albedo+spec+fresnel*.034*reflected;

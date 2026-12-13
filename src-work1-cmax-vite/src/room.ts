@@ -85,10 +85,25 @@ function tableGrain() {
   return texture(c)
 }
 
-export function boardroom() {
+export function boardroom(scene:T.Scene) {
   const room=new T.Scene(), lens=new T.PerspectiveCamera(47,1,50,26000)
   const backdrop=new T.WebGLRenderTarget(1,1,{samples:4})
   backdrop.texture.colorSpace=T.SRGBColorSpace
+  // Fade the room at the far plane, behind the cabinet and its contact shadows.
+  const background=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({
+    transparent:true,depthWrite:false,
+    uniforms:{room:{value:backdrop.texture},opacity:{value:0}},
+    vertexShader:`varying vec2 v;
+      void main(){v=uv;gl_Position=vec4(position.xy,1.,1.);}`,
+    fragmentShader:`varying vec2 v;uniform sampler2D room;uniform float opacity;
+      void main(){
+        gl_FragColor=vec4(texture2D(room,v).rgb,opacity);
+        #include <colorspace_fragment>
+      }`
+  }))
+  background.frustumCulled=false
+  background.renderOrder=-10
+  scene.add(background)
   const warm=new T.DirectionalLight(0xffdeb2,1.84)
   warm.position.set(2,5,1)
   const cool=new T.DirectionalLight(0xe2ecff,2.13)
@@ -165,7 +180,7 @@ export function boardroom() {
     block(black,s*237,-608,z-28,8,150,8).rotation.x=-.44
     block(black,s*237,-536,z-61,22,50,22,10).rotation.x=-.44
   }
-  return (renderer:T.WebGLRenderer,aspect:number,light:number)=>{
+  function render(renderer:T.WebGLRenderer,aspect:number,light:number) {
     const w=Math.min(renderer.domElement.width,1920)
     backdrop.setSize(w,Math.round(w/aspect))
     lens.aspect=aspect
@@ -178,6 +193,6 @@ export function boardroom() {
     renderer.clear()
     renderer.render(room,lens)
     renderer.setRenderTarget(null)
-    return backdrop.texture
   }
+  return {render,background}
 }

@@ -1,6 +1,7 @@
 import './style.css'
 import * as T from 'three'
 import {addIcons,icon} from './icons'
+import {language,localize,t,Label,Language} from './locale'
 import {buildModel,Mode,View} from './model'
 import {studio} from './stage'
 import {boardroom} from './room'
@@ -21,16 +22,18 @@ const scene=new T.Scene(), camera=new T.PerspectiveCamera(22,1,1,36000)
 const illuminate=studio(scene)
 const {screen,update,main}=buildModel(scene)
 renderer.autoClear=false
-const meeting=boardroom()
+const meeting=boardroom(scene)
 const {clamp,lerp,smoothstep}=T.MathUtils
-const labels=layerNames.map(name=>{
+const labels=layerNames.map(()=>{
   const span=document.createElement('span')
-  span.textContent=name
   el('labels').append(span)
   return span
 })
 const [gloss,matte]=el('optics').querySelectorAll('span')
 const spread=el<HTMLInputElement>('spread'),lux=el<HTMLInputElement>('lux')
+const tour=el<HTMLButtonElement>('tour'),cue=el('cue'),progress=tour.querySelector('b')!
+const layersButton=document.querySelector<HTMLButtonElement>('[data-menu="layers"]')!
+const maintain=el('maintain'),environment=el('environment')
 const reduced=matchMedia('(prefers-reduced-motion:reduce)')
 const target={yaw:0,pitch:.165,zoom:1,x:0,y:0,z:0,pair:1,wall:0,cut:0,service:0,room:0}
 const live={...target}
@@ -39,12 +42,18 @@ const poses:Record<View,number[]>={
   home:[-.54,.19],front:[0,0],back:[Math.PI,0],side:[Math.PI/2,0],top:[0,Math.PI/2],
   service:[.73,.205],cut:[1.13,.24]
 }
-function stopSpin(){
-  spin=false
-  el('spin').setAttribute('aria-pressed','false')
+function describe(id:string,key:Label) {
+  const button=el(id)
+  button.title=t(key)
+  button.setAttribute('aria-label',button.title)
+}
+function setSpin(on:boolean){
+  spin=on
+  el('spin').setAttribute('aria-pressed',String(on))
+  describe('spin',on?'Stop rotation':'Auto-rotate')
 }
 function focus(next:View) {
-  stopSpin()
+  setSpin(false)
   view=next
   const [yaw,pitch]=poses[view]
   const home=next==='home'
@@ -55,6 +64,13 @@ function focus(next:View) {
   target.x=target.y=target.z=0
   mark('view',view)
 }
+function setSpread(fraction:number) {
+  target.cut=fraction
+  const percent=String(Math.round(fraction*100))
+  spread.value=percent
+  el('percent').textContent=percent+'%'
+  layersButton.classList.toggle('selected',fraction>0)
+}
 function change(next:Mode,angle:View='home',fraction=0) {
   mode=next
   el('studio').classList.toggle('compact',next!=='pair')
@@ -62,15 +78,12 @@ function change(next:Mode,angle:View='home',fraction=0) {
   target.pair=Number(next==='pair')
   target.wall=Number(next==='wall')
   target.service=Number(angle==='service')
-  target.cut=fraction
+  setSpread(fraction)
   focus(angle)
   mark('mode',mode)
-  spread.value=String(Math.round(fraction*100))
-  el('percent').textContent=spread.value+'%'
-  el('dimensions').textContent=mode==='wall'?'2560 × 1440 mm   ·   16:9':'640 × 480 × 70 mm'
-  el('maintain').setAttribute('aria-pressed',String(angle==='service'))
-  el('maintain').querySelector('span')!.textContent=angle==='service'?'装回模组':'前维护'
-  document.querySelector('[data-menu="layers"]')!.classList.toggle('selected',fraction>0)
+  el('dimensions').textContent=mode==='wall'?'2560 × 1440 mm · 16:9':'640 × 480 × 70 mm · 4:3'
+  maintain.setAttribute('aria-pressed',String(angle==='service'))
+  maintain.querySelector('span')!.textContent=t(target.service?'Reinstall':'Front service')
 }
 function locate() {
   if(!menu) return
@@ -93,9 +106,8 @@ function resize() {
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.85,Math.sqrt(2900000/(width*height))))
   renderer.setSize(width,height,false)
   camera.aspect=width/height
-  if(target.room) scene.background=meeting(renderer,camera.aspect,lux.valueAsNumber)
-  const shift=width<=760 && height>570?.038:.009
-  camera.setViewOffset(width,height,0,-height*shift,width,height)
+  if(target.room) meeting.render(renderer,camera.aspect,lux.valueAsNumber)
+  camera.setViewOffset(width,height,0,0,width,height)
   locate()
 }
 function inspect(angle:View) {
@@ -110,7 +122,133 @@ function reset() {
 function zoom(s:number) {
   target.zoom=clamp(target.zoom*s,.53,4.7)
 }
+function setEnvironment(room:boolean) {
+  target.room=Number(room)
+  mark('room',String(target.room))
+  el('studio').classList.toggle('room',room)
+  el('place').textContent=t(room?'Executive boardroom':'Studio')
+  environment.title=el('place').textContent
+  environment.querySelector('svg')!.outerHTML=icon(room?'room':'studio')
+  if(room) meeting.render(renderer,camera.aspect,lux.valueAsNumber)
+}
+function setContent(index:number) {
+  mark('content',String(index))
+  el('swatch').className=['wave','test','specs','black'][index]
+  screen.u.content.value=index
+}
+function setOptical(index:number) {
+  screen.u.optical.value=index
+  mark('ag',String(index))
+}
+function setLight(value:number) {
+  lux.valueAsNumber=value
+  screen.u.illumination.value=value
+  if(target.room) meeting.render(renderer,camera.aspect,value)
+  el('reading').textContent=value+' lx'
+  if(touring) cue.querySelector('output')!.textContent=value+' lx'
+}
+
+// Relative times in seconds. Each chapter uses the same camera and mechanism
+// targets as the manual controls. No queued actions survive interruption.
+function hero() {
+  setEnvironment(false)
+  setContent(0)
+  setOptical(0)
+  setLight(220)
+  change('pair')
+}
+const chapters=[
+  {at:0, label:'Die-cast magnesium honeycomb',enter:hero},
+  {at:3.5, label:'Vacuum-assisted front service',enter:()=>change('single','service')},
+  {at:10, label:'Five layers, from resin to chassis',enter:()=>change('single','cut')},
+  {at:16.5, label:'4×3 wall in the executive boardroom',enter:()=>change('wall','front')},
+  {at:21.5, label:'Glossy vs. anti-glare',enter:()=>{
+    setEnvironment(false)
+    setOptical(2)
+    setLight(50)
+  }},
+  {at:27.5, label:'Front & back',enter:hero}
+] as const
+const tourDuration=30
+let touring=false,chapter=0,elapsed=0
+function tourText() {
+  tour.querySelector('span')!.textContent=t(touring?'Stop Tour':'Auto Tour')
+  cue.querySelector('span')!.textContent=t(chapters[chapter].label)
+  cue.querySelector('output')!.textContent=chapter===4?lux.value+' lx':''
+}
+function setTour(on:boolean) {
+  touring=on
+  cue.hidden=!on
+  tour.setAttribute('aria-pressed',String(on))
+  tour.querySelector('svg')!.outerHTML=icon(on?'stop':'play')
+  el('studio').classList.toggle('touring',on)
+  if(on) {
+    open()
+    elapsed=chapter=0
+    hero()
+  } else {
+    // Preserve the current camera pose, including a partially completed move.
+    for(const k of ['yaw','pitch','zoom','x','y','z'] as const) target[k]=live[k]
+    if(view==='cut') setSpread(live.cut)
+  }
+  tourText()
+}
+function interrupt() {
+  if(touring) setTour(false)
+}
+function advanceTour(dt:number) {
+  elapsed+=dt
+  if(elapsed>=tourDuration) return setTour(false)
+  progress.style.transform='scaleX('+elapsed/tourDuration+')'
+  if(chapter+1<chapters.length && elapsed>=chapters[chapter+1].at) {
+    chapters[++chapter].enter()
+    tourText()
+  }
+  const s=elapsed-chapters[chapter].at
+  const motion=!reduced.matches
+  if(chapter===0 && motion) target.yaw=-.105*smoothstep(s,0,3.5)
+  if(chapter===1) {
+    if(motion) target.yaw=.73+.14*smoothstep(s,1.3,4.3)
+    if(s>=4.4 && target.service) change('single','front')
+  }
+  if(chapter===2) {
+    const fraction=smoothstep(s,.45,2.85)-smoothstep(s,4.55,6.25)
+    setSpread(fraction)
+    if(motion) target.yaw=1.13-.16*smoothstep(s,2.5,4.7)
+  }
+  if(chapter===3 && s>=1.45 && !target.room) setEnvironment(true)
+  if(chapter===4) {
+    const value=50+5*Math.round(90*smoothstep(s,1.1,4.8))
+    if(value!==lux.valueAsNumber) setLight(value)
+  }
+}
+function translate(next:Language) {
+  localize(next)
+  labels.forEach((tag,i)=>tag.textContent=t(layerNames[i]))
+  el('place').textContent=t(target.room?'Executive boardroom':'Studio')
+  environment.title=el('place').textContent
+  maintain.querySelector('span')!.textContent=t(target.service?'Reinstall':'Front service')
+  describe('fullscreen',document.fullscreenElement?'Exit full screen':'Full screen')
+  describe('spin',spin?'Stop rotation':'Auto-rotate')
+  tourText()
+  locate()
+}
 addIcons()
+translate(language)
+for(const btn of buttons('lang')) {
+  const next=btn.dataset.lang
+  if(next!=='en' && next!=='zh') throw Error('Invalid language option '+next)
+  btn.onclick=()=>{
+    translate(next)
+    const url=new URL(location.href)
+    url.searchParams.set('lang',next)
+    history.replaceState(history.state,'',url)
+  }
+}
+tour.onclick=()=>setTour(!touring)
+document.addEventListener('click',e=>{
+  if(e.target instanceof Element && e.target.closest('button:not(#tour,[data-lang],#fullscreen)')) interrupt()
+},true)
 for(const btn of buttons('mode')) btn.onclick=()=>{change(btn.dataset.mode as Mode);open()}
 for(const btn of buttons('view')) btn.onclick=()=>inspect(btn.dataset.view as View)
 for(const btn of buttons('menu')) btn.onclick=()=>{
@@ -122,51 +260,30 @@ for(const btn of buttons('menu')) btn.onclick=()=>{
   open(id)
 }
 for(const btn of buttons('room')) btn.onclick=()=>{
-  const key=btn.dataset.room!
-  mark('room',key)
-  target.room=Number(key)
-  el('studio').classList.toggle('room',!!target.room)
-  el('place').textContent=btn.textContent
-  el('environment').querySelector('svg')!.outerHTML=icon(key==='0'?'studio':'room')
-  scene.background=target.room?meeting(renderer,camera.aspect,lux.valueAsNumber):null
+  setEnvironment(btn.dataset.room==='1')
   if(target.room) change('wall','front')
   open()
 }
 for(const btn of buttons('content')) btn.onclick=()=>{
-  const index=btn.dataset.content!
-  mark('content',index)
-  el('swatch').className=['wave','test','specs','black'][Number(index)]
-  screen.u.content.value=Number(index)
+  setContent(Number(btn.dataset.content))
   open()
 }
 for(const btn of buttons('ag')) btn.onclick=()=>{
-  const optical=btn.dataset.ag!
-  screen.u.optical.value=Number(optical)
-  mark('ag',optical)
+  setOptical(Number(btn.dataset.ag))
   if(mode==='pair'||view!=='front'||spin||target.yaw!==0||target.pitch!==0) change(mode==='wall'?'wall':'single','front')
 }
-el('maintain').onclick=()=>{
+maintain.onclick=()=>{
   change('single',target.service?'home':'service')
   open()
 }
 spread.oninput=()=>{
-  const fraction=spread.valueAsNumber/100
-  target.cut=fraction
+  setSpread(spread.valueAsNumber/100)
   if(view!=='cut') focus('cut')
-  el('percent').textContent=spread.value+'%'
-  document.querySelector('[data-menu="layers"]')!.classList.toggle('selected',fraction>0)
 }
 el('pack').onclick=()=>{change('single');open()}
 el('unpack').onclick=()=>change('single','cut',1)
-lux.oninput=()=>{
-  screen.u.illumination.value=lux.valueAsNumber
-  if(target.room) scene.background=meeting(renderer,camera.aspect,lux.valueAsNumber)
-  el('reading').textContent=lux.value+' lx'
-}
-el('spin').onclick=()=>{
-  spin=!spin
-  el('spin').setAttribute('aria-pressed',String(spin))
-}
+lux.oninput=()=>setLight(lux.valueAsNumber)
+el('spin').onclick=()=>setSpin(!spin)
 el('zoomIn').onclick=()=>zoom(1.22)
 el('zoomOut').onclick=()=>zoom(1/1.22)
 el('reset').onclick=reset
@@ -177,10 +294,10 @@ el('fullscreen').onclick=async()=>{
 document.onfullscreenchange=()=>{
   const fs=!!document.fullscreenElement
   el('fullscreen').innerHTML=icon(fs?'compact':'expand')
-  el('fullscreen').title=fs?'退出全屏':'全屏'
-  el('fullscreen').setAttribute('aria-label',el('fullscreen').title)
+  describe('fullscreen',fs?'Exit full screen':'Full screen')
 }
 window.addEventListener('keydown',e=>{
+  if(['Escape','0','Home','+','=','-','ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)) interrupt()
   if(e.key==='Escape') open()
   if(e.target instanceof HTMLInputElement) return
   if(e.key==='0'||e.key==='Home') reset()
@@ -192,15 +309,16 @@ window.addEventListener('keydown',e=>{
   if(e.key==='ArrowDown') target.pitch=clamp(target.pitch-.12,-1.57,1.57)
 })
 document.addEventListener('pointerdown',e=>{
-  if(e.target instanceof Element && !e.target.closest('.popover,[data-menu]')) open()
+  if(e.target instanceof Element && !e.target.closest('.popover,[data-menu],[data-lang]')) open()
 })
 const pointers=new Map<number,T.Vector2>()
 let size=1
 canvas.oncontextmenu=e=>e.preventDefault()
 canvas.ondblclick=reset
-canvas.onwheel=e=>{e.preventDefault();zoom(Math.exp(-clamp(e.deltaY,-200,200)*.0011))}
+canvas.onwheel=e=>{e.preventDefault();interrupt();zoom(Math.exp(-clamp(e.deltaY,-200,200)*.0011))}
 canvas.onpointerdown=e=>{
-  stopSpin()
+  interrupt()
+  setSpin(false)
   canvas.setPointerCapture(e.pointerId)
   pointers.set(e.pointerId,new T.Vector2(e.clientX,e.clientY))
 }
@@ -252,18 +370,21 @@ function frame(now:number) {
   const dt=clamp((now-last)*.001,0,.1)
   last=now
   if(!reduced.matches) seconds+=dt
+  if(touring) advanceTour(dt)
   if(spin) target.yaw+=dt*.31
   for(const k of Object.keys(live) as (keyof typeof live)[]) {
     if(!reduced.matches && target[k]>0) {
       if(k==='service' && (live.cut>.004 || live.wall>.15)) continue
       if((k==='cut'||k==='wall'||k==='pair') && live.service>.2) continue
     }
-    const rate=k==='wall'?4.5:k==='pair'?5.2:9
+    const rate=touring?(k==='wall'?2.6:4.4):k==='wall'?4.5:k==='pair'?5.2:9
     const delta=target[k]-live[k]
     if(k==='service'&&!reduced.matches) live[k]+=clamp(delta,-dt*.72,dt*.72)
     else live[k]=reduced.matches || Math.abs(delta)<.0003?target[k]:T.MathUtils.damp(live[k],target[k],rate,dt)
   }
   const {yaw,pitch,pair,wall,room,service,cut}=live
+  meeting.background.visible=room>0
+  meeting.background.material.uniforms.opacity.value=room
   const aspect=width/height,portrait=1-smoothstep(aspect,.5,1.03)
   const side=Math.abs(Math.sin(yaw))
   const edgeOn=side*(1-cut)
@@ -271,10 +392,11 @@ function frame(now:number) {
   const base=lerp(829+edgeOn*85+cut*283,lerp(962,956,portrait),pair)*Math.max(1,Math.min(1.17,730/height))
   const wide=lerp(980+545*cut,lerp(1515,1000,portrait),pair)
   const dist=lerp(Math.max(base+arc,wide/aspect),Math.max(442,735/aspect),smoothstep(service,.05,1))
-  const whole=Math.max(2425+side*255+Math.abs(Math.sin(pitch))*520,3180/aspect)*(1+room*.385)
+  const whole=Math.max(2425+side*255+Math.abs(Math.sin(pitch))*520,3180/aspect)*(1+room*lerp(.385,.22,portrait))
   size=lerp(dist,whole,wall)/live.zoom
   const radius=size*.5/Math.tan(T.MathUtils.degToRad(camera.fov*.5))
   camera.near=Math.max(8,.044*radius)
+  camera.view!.offsetY=-height*lerp(width<=760 && height>570?.038:.009,.005,room*portrait)
   camera.updateProjectionMatrix()
   center.set(live.x+service*112,live.y-32*cut,live.z+service*123)
   camera.position.setFromSphericalCoords(radius,Math.PI/2-pitch,yaw).add(center)

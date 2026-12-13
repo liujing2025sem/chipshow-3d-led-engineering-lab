@@ -1,11 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chipshow 3D LED Engineering Lab &amp; Configurator Hub</title>
-<meta name="description" content="Interactive 3D LED wall configurator, real-time Three.js product showcases (C-MAX-A COB, C-Shine-Plus, C-Fit-Easy &amp; C-Trans), and exact integer cabinet &amp; controller port calculator by Chipshow.">
+<title>3D LED Wall Configurator &amp; Cabinet Calculator | Chipshow</title>
+<meta name="description" content="Explore Chipshow LED cabinets in 3D, plan indoor and outdoor video walls, and calculate cabinet counts, controller port loads and louver open area.">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="x-default" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="en" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="ar" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="de" href="https://www.chipshow.com/3d-lab/de/">
+<link rel="alternate" hreflang="es" href="https://www.chipshow.com/3d-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="ja" href="https://www.chipshow.com/3d-lab/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.chipshow.com/3d-lab/pt-br/">
+<link rel="alternate" hreflang="vi" href="https://www.chipshow.com/3d-lab/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="nl" href="https://www.chipshow.com/3d-lab/nl/">
+<link rel="alternate" hreflang="it" href="https://www.chipshow.com/3d-lab/it/">
+<link rel="alternate" hreflang="ru" href="https://www.chipshow.com/3d-lab/ru/">
+<link rel="alternate" hreflang="tr" href="https://www.chipshow.com/3d-lab/tr/">
+<meta property="og:title" content="3D LED Wall Configurator &amp; Cabinet Calculator | Chipshow">
+<meta property="og:description" content="Explore Chipshow LED cabinets in 3D, plan indoor and outdoor video walls, and calculate cabinet counts, controller port loads and louver open area.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/">
 <link rel="icon" href="./favicon.ico">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "3D LED Wall Configurator & Cabinet Calculator | Chipshow", "description": "Explore Chipshow LED cabinets in 3D, plan indoor and outdoor video walls, and calculate cabinet counts, controller port loads and louver open area.", "url": "https://www.chipshow.com/3d-lab/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Chipshow", "url": "https://www.chipshow.com/"}, "hasPart": [{"@type": "WebApplication", "name": "Chipshow C-MAX-A COB 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/"}, {"@type": "WebApplication", "name": "Chipshow C-Shine-Plus 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-shine-plus/"}, {"@type": "WebApplication", "name": "Chipshow C-Fit-Easy & C-Trans 12-Louver 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"}, {"@type": "WebApplication", "name": "Chipshow 3D LED Wall Configurator", "url": "https://www.chipshow.com/3d-lab/wall-configurator/"}, {"@type": "WebApplication", "name": "Chipshow Integer LED Wall & Port Calculator", "url": "https://www.chipshow.com/3d-lab/port-calculator/"}]}</script>
 <style>
   :root {
     --bg: #f7f9fb;
@@ -21,7 +43,7 @@
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", system-ui, -apple-system, sans-serif;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
     background: var(--bg);
     color: var(--ink);
     line-height: 1.55;
@@ -37,11 +59,11 @@
   .nav-inner {
     max-width: 1220px;
     margin: 0 auto;
-    padding: 14px 24px;
+    padding: 12px 24px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
+    gap: 14px;
     flex-wrap: wrap;
   }
   .brand {
@@ -65,30 +87,53 @@
   nav {
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 16px;
     flex-wrap: wrap;
-    font-size: 14px;
+    font-size: 13.5px;
   }
-  nav a {
-    color: var(--muted);
-    text-decoration: none;
-    font-weight: 600;
-  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
   nav a:hover { color: var(--brand); }
-  main {
+  nav a.quote-link {
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-strip {
+    background: #f1f5f9;
+    border-bottom: 1px solid var(--line);
+  }
+  .lang-inner {
     max-width: 1220px;
     margin: 0 auto;
-    padding: 36px 24px 64px;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
   }
+  .lang-label { color: var(--muted); font-weight: 700; margin-inline-end: 6px; }
+  .lang-pill {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+  }
+  .lang-pill:hover { color: var(--brand); background: #fff; border-color: var(--line); }
+  .lang-pill.active { background: var(--brand); color: #fff; }
+  main { max-width: 1220px; margin: 0 auto; padding: 30px 24px 60px; }
   .hero {
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 20px;
-    padding: 36px 36px 32px;
-    margin-bottom: 32px;
+    padding: 34px 34px 30px;
+    margin-bottom: 30px;
     display: grid;
     grid-template-columns: 1.35fr 1fr;
-    gap: 28px;
+    gap: 26px;
     align-items: center;
   }
   .pill {
@@ -100,90 +145,43 @@
     padding: 5px 12px;
     border-radius: 999px;
     letter-spacing: .04em;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
-  h1 {
-    margin: 0 0 12px;
-    font-size: clamp(26px, 3vw, 38px);
-    line-height: 1.18;
-    letter-spacing: -.02em;
-  }
-  .hero p {
-    margin: 0 0 22px;
-    color: var(--muted);
-    font-size: 15.5px;
-    max-width: 58ch;
-  }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
+  h1 { margin: 0 0 12px; font-size: clamp(25px, 2.9vw, 36px); line-height: 1.2; letter-spacing: -.02em; }
+  .hero p { margin: 0 0 20px; color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
   .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    padding: 11px 18px;
+    padding: 10px 16px;
     border-radius: 10px;
-    font-size: 14px;
+    font-size: 13.8px;
     font-weight: 700;
     text-decoration: none;
-    transition: background .15s ease, border-color .15s ease, transform .15s ease;
+    transition: background .15s ease, border-color .15s ease;
   }
   .btn-primary { background: var(--brand); color: #fff; }
   .btn-primary:hover { background: var(--brand-hover); }
   .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
   .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
-  .hero-metrics {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-  .metric {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 16px;
-  }
-  .metric strong {
-    display: block;
-    font-size: 22px;
-    color: var(--ink);
-    line-height: 1.2;
-  }
-  .metric span {
-    display: block;
-    font-size: 12.5px;
-    color: var(--muted);
-    margin-top: 4px;
-  }
+  .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 15px; }
+  .metric strong { display: block; font-size: 20px; color: var(--ink); line-height: 1.2; }
+  .metric span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
   .section-head {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
     gap: 12px;
-    margin: 34px 0 16px;
+    margin: 32px 0 16px;
     flex-wrap: wrap;
   }
-  .section-head h2 {
-    margin: 0;
-    font-size: 21px;
-    letter-spacing: -.01em;
-  }
-  .section-head p {
-    margin: 0;
-    font-size: 13.5px;
-    color: var(--muted);
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-  }
-  .grid-two {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .section-head h2 { margin: 0; font-size: 20px; }
+  .section-head p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .card {
     background: var(--surface);
     border: 1px solid var(--line);
@@ -193,29 +191,10 @@
     flex-direction: column;
     transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
   }
-  .card:hover {
-    border-color: #cbd5e1;
-    box-shadow: 0 14px 32px rgba(15, 23, 42, .07);
-    transform: translateY(-2px);
-  }
-  .thumb {
-    aspect-ratio: 16 / 10;
-    background: #eef2f6;
-    overflow: hidden;
-    border-bottom: 1px solid var(--line);
-  }
-  .thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-  .card-body {
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-  }
+  .card:hover { border-color: #cbd5e1; box-shadow: 0 14px 32px rgba(15, 23, 42, .07); transform: translateY(-2px); }
+  .thumb { aspect-ratio: 16 / 10; background: #eef2f6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
   .tag {
     display: inline-block;
     align-self: flex-start;
@@ -227,38 +206,23 @@
     border-radius: 999px;
     margin-bottom: 10px;
   }
-  .card h3 {
-    margin: 0 0 8px;
-    font-size: 18px;
-    line-height: 1.3;
-  }
-  .card p {
-    margin: 0 0 16px;
-    font-size: 13.8px;
-    color: var(--muted);
-    flex: 1;
-  }
-  .card-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: auto;
-  }
+  .card h3 { margin: 0 0 8px; font-size: 17.5px; line-height: 1.3; }
+  .card p { margin: 0 0 16px; font-size: 13.6px; color: var(--muted); flex: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
   footer {
     max-width: 1220px;
     margin: 0 auto;
-    padding: 0 24px 40px;
+    padding: 18px 24px 36px;
     font-size: 12.5px;
     color: var(--muted);
     border-top: 1px solid var(--line);
-    padding-top: 20px;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 12px;
   }
   @media (max-width: 960px) {
-    .hero { grid-template-columns: 1fr; padding: 24px; }
+    .hero { grid-template-columns: 1fr; padding: 22px; }
     .grid, .grid-two { grid-template-columns: 1fr; }
   }
 </style>
@@ -266,106 +230,128 @@
 <body>
 <header>
   <div class="nav-inner">
-    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>CHIPSHOW 3D LAB</a>
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span><bdi>CHIPSHOW 3D LAB</bdi></a>
     <nav aria-label="Primary">
-      <a href="./tools/led-wall-configurator/">3D Wall Configurator</a>
-      <a href="./tools/">All 6 Tools</a>
+      <a href="./tools/led-wall-configurator/">Wall configurator</a>
+      <a href="./tools/">All tools</a>
       <a href="./showcases/Chipshow_CMAX_Lumiere.html">C-MAX-A COB</a>
       <a href="./showcases/Chipshow_CShine_Plus_ArcStage.html">C-Shine-Plus</a>
-      <a href="./showcases/Chipshow_Solaris_CFitEasy_CTrans.html">C-Fit-Easy &amp; C-Trans</a>
-      <a href="./calculator/index.html">Port Calculator</a>
+      <a href="./showcases/Chipshow_Solaris_CFitEasy_CTrans.html">C-Fit-Easy × C-Trans</a>
+      <a href="./calculator/index.html">Port calculator</a>
+      <a class="quote-link" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">Request a quote</a>
     </nav>
   </div>
 </header>
 
+<div class="lang-strip" aria-label="Language switcher">
+  <div class="lang-inner">
+    <span class="lang-label">Languages (15):</span>
+      <a href="./" aria-current="page" class="lang-pill active">English</a>
+      <a href="./ar/" class="lang-pill">Arabic (AR)</a>
+      <a href="./de/" class="lang-pill">Deutsch</a>
+      <a href="./es/" class="lang-pill">Espanol</a>
+      <a href="./fr/" class="lang-pill">Francais</a>
+      <a href="./ja/" class="lang-pill">Japanese (JA)</a>
+      <a href="./ko/" class="lang-pill">Korean (KO)</a>
+      <a href="./pt-br/" class="lang-pill">Portugues (BR)</a>
+      <a href="./vi/" class="lang-pill">Tieng Viet</a>
+      <a href="./zh-cn/" class="lang-pill">Chinese (CN)</a>
+      <a href="./zh-tw/" class="lang-pill">Chinese (TW)</a>
+      <a href="./nl/" class="lang-pill">Nederlands</a>
+      <a href="./it/" class="lang-pill">Italiano</a>
+      <a href="./ru/" class="lang-pill">Russian (RU)</a>
+      <a href="./tr/" class="lang-pill">Turkce</a>
+  </div>
+</div>
+
 <main>
   <section class="hero">
     <div>
-      <span class="pill">CHIPSHOW INTERACTIVE 3D &amp; ENGINEERING SUITE</span>
-      <h1>Real-Time 3D LED Showcases &amp; Wall Planning Tools</h1>
-      <p>Inspect Chipshow cabinets from every angle in WebGL, operate front-service modules, curved rental locks, and transparent facade louvers live in the browser, or plan exact cabinet grids and controller ports without sign-up gates.</p>
+      <span class="pill">Chipshow 3D Engineering Lab</span>
+      <h1>Plan your LED wall in 3D</h1>
+      <p>Look inside a cabinet, try the touring rig’s curve locks and see how a transparent LED façade casts shadows. Set the wall size and check the port count for your design.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="./tools/led-wall-configurator/">Open 3D Wall Configurator &rarr;</a>
-        <a class="btn btn-secondary" href="./showcases/Chipshow_CMAX_Lumiere.html">Inspect C-MAX-A COB 3D</a>
-        <a class="btn btn-secondary" href="./calculator/index.html">Open Integer Calculator</a>
+        <a class="btn btn-primary" href="./tools/led-wall-configurator/">Configure a wall</a>
+        <a class="btn btn-secondary" href="./showcases/Chipshow_CMAX_Lumiere.html">Explore C-MAX-A COB</a>
+        <a class="btn btn-secondary" href="./calculator/index.html">Calculate cabinets and ports</a>
       </div>
     </div>
     <div class="hero-metrics">
-      <div class="metric"><strong>3 Showcases</strong><span>Real-time Three.js 3D products</span></div>
-      <div class="metric"><strong>6 Tools</strong><span>3D wall planner + engineering guides</span></div>
-      <div class="metric"><strong>60 FPS</strong><span>Verified desktop WebGL playback</span></div>
-      <div class="metric"><strong>Zero Gate</strong><span>Direct browser preview, no login</span></div>
+      <div class="metric"><strong>3</strong><span>Interactive 3D showcases</span></div>
+      <div class="metric"><strong>6</strong><span>Design tools and guides</span></div>
+      <div class="metric"><strong>60 FPS</strong><span>C-Shine-Plus front view in a desktop test</span></div>
+      <div class="metric"><strong>No sign-in</strong><span>Open directly in your browser</span></div>
     </div>
   </section>
 
   <div class="section-head">
-    <h2>Interactive 3D Product Showcases</h2>
-    <p>Drag to orbit, scroll to zoom, and operate every mechanical assembly live.</p>
+    <h2>Interactive 3D product showcases</h2>
+    <p>Drag to rotate, scroll to zoom and use the controls to move individual parts.</p>
   </div>
   <section class="grid">
     <article class="card">
-      <div class="thumb"><img src="./previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase preview" loading="lazy"></div>
+      <div class="thumb"><img src="./previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase" loading="lazy"></div>
       <div class="card-body">
-        <span class="tag">INDOOR COB · 640×480 mm</span>
+        <span class="tag">Indoor COB · 640×480 mm</span>
         <h3>C-MAX-A COB · Lumiere</h3>
-        <p>Die-cast honeycomb magnesium rear chassis, vacuum suction front-service module extraction, continuous exploded layer view, 4×3 executive room wall, and gloss vs. anti-glare optical comparison. Works 100% offline.</p>
+        <p>Inspect the honeycomb ribs on the die-cast magnesium backplate. Lift a module from the front with a vacuum tool, separate the layers in the exploded view and compare glossy and anti-glare finishes on a 4×3 cabinet wall in an executive boardroom.</p>
         <div class="card-links">
-          <a class="btn btn-primary" href="./showcases/Chipshow_CMAX_Lumiere.html">Launch 3D Showcase &rarr;</a>
+          <a class="btn btn-primary" href="./showcases/Chipshow_CMAX_Lumiere.html">Explore the cabinet layers</a>
         </div>
       </div>
     </article>
 
     <article class="card">
-      <div class="thumb"><img src="./previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase preview" loading="lazy"></div>
+      <div class="thumb"><img src="./previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase" loading="lazy"></div>
       <div class="card-body">
-        <span class="tag">RENTAL STAGE · 500×500 mm</span>
+        <span class="tag">Touring rental · 500×500 mm</span>
         <h3>C-Shine-Plus · ArcStage</h3>
-        <p>3×2 curved touring array with 6 articulated mechanisms: -10&deg; to +10&deg; curve dials, quick-release spine power box, magnetic modules, corner protectors, rigging bar locks, and independent cooling fan impeller.</p>
+        <p>Try all 6 mechanisms. Set the curve locks from -10° to +10°, release the power box on the center spine and lift off a magnetic module. Extend the corner guards, engage the rigging bar locks and start the cooling fan.</p>
         <div class="card-links">
-          <a class="btn btn-primary" href="./showcases/Chipshow_CShine_Plus_ArcStage.html">Launch 3D Showcase &rarr;</a>
+          <a class="btn btn-primary" href="./showcases/Chipshow_CShine_Plus_ArcStage.html">Try the rigging controls</a>
         </div>
       </div>
     </article>
 
     <article class="card">
-      <div class="thumb"><img src="./previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 3D showcase preview" loading="lazy"></div>
+      <div class="thumb"><img src="./previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 12-louver 3D showcase" loading="lazy"></div>
       <div class="card-body">
-        <span class="tag">OUTDOOR &amp; FACADE · DUAL MODE</span>
-        <h3>C-Fit-Easy &times; C-Trans · Solaris</h3>
-        <p>Switch live between 960×960 mm C-Fit-Easy outdoor fixed cabinet (4×4 front modules, IP65 rear door, dual fans, quick locks) and C-Trans Facade (11 parallel transparent louvers casting real sunlight shadows).</p>
+        <span class="tag">Fixed outdoor displays and façades</span>
+        <h3>C-Fit-Easy × C-Trans · Solaris</h3>
+        <p>Open the IP65 rear door of the 960×960 mm C-Fit-Easy fixed outdoor cabinet to see both cooling fans. Switch to the transparent C-Trans façade and move the sun to see its 12 LED louvers cast shadows in real time.</p>
         <div class="card-links">
-          <a class="btn btn-primary" href="./showcases/Chipshow_Solaris_CFitEasy_CTrans.html">Launch 3D Showcase &rarr;</a>
+          <a class="btn btn-primary" href="./showcases/Chipshow_Solaris_CFitEasy_CTrans.html">Compare the two systems</a>
         </div>
       </div>
     </article>
   </section>
 
   <div class="section-head">
-    <h2>Wall Configurator &amp; Exact Engineering Calculators</h2>
-    <p>Whole-cabinet dimensions, 4K UHD fit, 70 mm front-service inspection, and controller port loading.</p>
+    <h2>Wall configurator and precision calculators</h2>
+    <p>Check the wall’s native resolution, see how a 4K UHD source fits and size the controller outputs.</p>
   </div>
   <section class="grid grid-two">
     <article class="card">
-      <div class="thumb"><img src="./previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator preview" loading="lazy"></div>
+      <div class="thumb"><img src="./previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator" loading="lazy"></div>
       <div class="card-body">
-        <span class="tag">3D WALL CONFIGURATOR + 6 TOOLS</span>
-        <h3>Chipshow Studio LED Wall Configurator</h3>
-        <p>Switch between Indoor COB (640×480 mm) and Outdoor Alloy cabinets, adjust columns and rows, inspect the wall in 3D (Front / Rear / 70 mm Service), and carry your exact layout via <code>?studio_cfg=</code> inquiry handoff.</p>
+        <span class="tag">3D configurator and engineering tools</span>
+        <h3>Chipshow Studio LED wall configurator</h3>
+        <p>Switch between indoor and outdoor cabinets, set rows and columns, and watch a module travel 70 mm forward for front service. The ?studio_cfg= parameter carries your layout into your quote request.</p>
         <div class="card-links">
-          <a class="btn btn-primary" href="./tools/led-wall-configurator/">Open 3D Configurator &rarr;</a>
-          <a class="btn btn-secondary" href="./tools/">All 6 Engineering Tools</a>
+          <a class="btn btn-primary" href="./tools/led-wall-configurator/">Open the 3D configurator</a>
+          <a class="btn btn-secondary" href="./tools/">Browse all engineering tools</a>
         </div>
       </div>
     </article>
 
     <article class="card">
-      <div class="thumb"><img src="./previews/integer_calculator.webp" alt="Chipshow Integer LED Wall &amp; Port Calculator preview" loading="lazy"></div>
+      <div class="thumb"><img src="./previews/integer_calculator.webp" alt="Chipshow Integer LED Wall Calculator" loading="lazy"></div>
       <div class="card-body">
-        <span class="tag">INTEGER MATH · MIT OPEN SOURCE</span>
-        <h3>Cabinet Grid, Controller Port &amp; Louver Calculator</h3>
-        <p>Fit whole cabinets into clear architectural openings, verify 1G / 5G controller port limits without rounding traps, and calculate transparent louver open-area ratios with copyable engineering summaries.</p>
+        <span class="tag">Whole-cabinet calculations</span>
+        <h3>Cabinet, controller port and louver calculator</h3>
+        <p>Find how many whole cabinets fit the clear opening. Check 1G / 5G controller port loads without splitting cabinets across outputs, then calculate the façade’s open-area ratio from the louver spacing.</p>
         <div class="card-links">
-          <a class="btn btn-primary" href="./calculator/index.html">Open Calculator &rarr;</a>
+          <a class="btn btn-primary" href="./calculator/index.html">Open the calculator</a>
         </div>
       </div>
     </article>
@@ -373,8 +359,8 @@
 </main>
 
 <footer>
-  <span>Chipshow Engineering Preview Hub &middot; Offline &amp; GitHub Pages Ready</span>
-  <span>Visual 3D showcases are interactive engineering reconstructions; confirm final mechanical &amp; electrical specs against signed factory drawings.</span>
+  <span>Chipshow 3D Engineering Lab</span>
+  <span>These 3D models are interactive engineering reconstructions. Verify final mechanical and electrical specifications against the signed factory drawings.</span>
 </footer>
 </body>
 </html>

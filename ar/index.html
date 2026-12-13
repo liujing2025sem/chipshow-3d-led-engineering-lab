@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تصميم شاشات LED ثلاثية الأبعاد | Chipshow</title>
+<meta name="description" content="استكشف خزائن شاشات LED من Chipshow بعرض ثلاثي الأبعاد، وحدد عدد الخزائن واحسب حمل كل منفذ ونسبة الفتحات في الواجهة الشفافة.">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="x-default" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="en" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="ar" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="de" href="https://www.chipshow.com/3d-lab/de/">
+<link rel="alternate" hreflang="es" href="https://www.chipshow.com/3d-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="ja" href="https://www.chipshow.com/3d-lab/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.chipshow.com/3d-lab/pt-br/">
+<link rel="alternate" hreflang="vi" href="https://www.chipshow.com/3d-lab/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="nl" href="https://www.chipshow.com/3d-lab/nl/">
+<link rel="alternate" hreflang="it" href="https://www.chipshow.com/3d-lab/it/">
+<link rel="alternate" hreflang="ru" href="https://www.chipshow.com/3d-lab/ru/">
+<link rel="alternate" hreflang="tr" href="https://www.chipshow.com/3d-lab/tr/">
+<meta property="og:title" content="تصميم شاشات LED ثلاثية الأبعاد | Chipshow">
+<meta property="og:description" content="استكشف خزائن شاشات LED من Chipshow بعرض ثلاثي الأبعاد، وحدد عدد الخزائن واحسب حمل كل منفذ ونسبة الفتحات في الواجهة الشفافة.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/ar/">
+<link rel="icon" href="../favicon.ico">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "تصميم شاشات LED ثلاثية الأبعاد | Chipshow", "description": "استكشف خزائن شاشات LED من Chipshow بعرض ثلاثي الأبعاد، وحدد عدد الخزائن واحسب حمل كل منفذ ونسبة الفتحات في الواجهة الشفافة.", "url": "https://www.chipshow.com/3d-lab/ar/", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": "Chipshow", "url": "https://www.chipshow.com/"}, "hasPart": [{"@type": "WebApplication", "name": "Chipshow C-MAX-A COB 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/"}, {"@type": "WebApplication", "name": "Chipshow C-Shine-Plus 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-shine-plus/"}, {"@type": "WebApplication", "name": "Chipshow C-Fit-Easy & C-Trans 12-Louver 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"}, {"@type": "WebApplication", "name": "Chipshow 3D LED Wall Configurator", "url": "https://www.chipshow.com/3d-lab/wall-configurator/"}, {"@type": "WebApplication", "name": "Chipshow Integer LED Wall & Port Calculator", "url": "https://www.chipshow.com/3d-lab/port-calculator/"}]}</script>
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --brand: #00613a;
+    --brand-hover: #004c2d;
+    --brand-soft: #e6f4ee;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .nav-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--brand);
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: .04em;
+  }
+  .brand-mark {
+    width: 14px;
+    height: 18px;
+    border-left: 4px solid var(--brand);
+    border-right: 4px solid var(--brand);
+    transform: skewX(-12deg);
+    display: inline-block;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13.5px;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  nav a:hover { color: var(--brand); }
+  nav a.quote-link {
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-strip {
+    background: #f1f5f9;
+    border-bottom: 1px solid var(--line);
+  }
+  .lang-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .lang-label { color: var(--muted); font-weight: 700; margin-inline-end: 6px; }
+  .lang-pill {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+  }
+  .lang-pill:hover { color: var(--brand); background: #fff; border-color: var(--line); }
+  .lang-pill.active { background: var(--brand); color: #fff; }
+  main { max-width: 1220px; margin: 0 auto; padding: 30px 24px 60px; }
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 34px 30px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 26px;
+    align-items: center;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    letter-spacing: .04em;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 12px; font-size: clamp(25px, 2.9vw, 36px); line-height: 1.2; letter-spacing: -.02em; }
+  .hero p { margin: 0 0 20px; color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13.8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-hover); }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+  .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 15px; }
+  .metric strong { display: block; font-size: 20px; color: var(--ink); line-height: 1.2; }
+  .metric span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 32px 0 16px;
+    flex-wrap: wrap;
+  }
+  .section-head h2 { margin: 0; font-size: 20px; }
+  .section-head p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { border-color: #cbd5e1; box-shadow: 0 14px 32px rgba(15, 23, 42, .07); transform: translateY(-2px); }
+  .thumb { aspect-ratio: 16 / 10; background: #eef2f6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 17.5px; line-height: 1.3; }
+  .card p { margin: 0 0 16px; font-size: 13.6px; color: var(--muted); flex: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  footer {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 18px 24px 36px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding: 22px; }
+    .grid, .grid-two { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span><bdi>CHIPSHOW 3D LAB</bdi></a>
+    <nav aria-label="Primary">
+      <a href="../tools/led-wall-configurator/">تصميم الشاشة</a>
+      <a href="../tools/">جميع الأدوات</a>
+      <a href="../showcases/Chipshow_CMAX_Lumiere.html"><bdi>C-MAX-A COB</bdi></a>
+      <a href="../showcases/Chipshow_CShine_Plus_ArcStage.html"><bdi>C-Shine-Plus</bdi></a>
+      <a href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html"><bdi>C-Fit-Easy</bdi> × <bdi>C-Trans</bdi></a>
+      <a href="../calculator/index.html">حاسبة المنافذ</a>
+      <a class="quote-link" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">اطلب عرض سعر</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lang-strip" aria-label="Language switcher">
+  <div class="lang-inner">
+    <span class="lang-label">اللغات (<bdi>15</bdi>):</span>
+      <a href="../" class="lang-pill">English</a>
+      <a href="../ar/" aria-current="page" class="lang-pill active">العربية</a>
+      <a href="../de/" class="lang-pill">Deutsch</a>
+      <a href="../es/" class="lang-pill">Español</a>
+      <a href="../fr/" class="lang-pill">Français</a>
+      <a href="../ja/" class="lang-pill">日本語</a>
+      <a href="../ko/" class="lang-pill">한국어</a>
+      <a href="../pt-br/" class="lang-pill">Português</a>
+      <a href="../vi/" class="lang-pill">Tiếng Việt</a>
+      <a href="../zh-cn/" class="lang-pill">简体中文</a>
+      <a href="../zh-tw/" class="lang-pill">繁體中文</a>
+      <a href="../nl/" class="lang-pill">Nederlands</a>
+      <a href="../it/" class="lang-pill">Italiano</a>
+      <a href="../ru/" class="lang-pill">Русский</a>
+      <a href="../tr/" class="lang-pill">Türkçe</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="pill">مختبر <bdi>Chipshow</bdi> للهندسة ثلاثية الأبعاد</span>
+      <h1>صمّم شاشة <bdi>LED</bdi> بعرض ثلاثي الأبعاد</h1>
+      <p>استكشف الخزانة من الداخل، وجرّب أقفال ضبط الانحناء لشاشات الجولات الفنية، وراقب ظلال شرائح الواجهة الشفافة. حدّد أبعاد الشاشة وتحقّق من عدد المنافذ المطلوبة.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../tools/led-wall-configurator/">صمّم شاشتك</a>
+        <a class="btn btn-secondary" href="../showcases/Chipshow_CMAX_Lumiere.html">استكشف <bdi>C-MAX-A COB</bdi></a>
+        <a class="btn btn-secondary" href="../calculator/index.html">احسب عدد الخزائن والمنافذ</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric"><strong><bdi>3</bdi></strong><span>عروض تفاعلية ثلاثية الأبعاد</span></div>
+      <div class="metric"><strong><bdi>6</bdi></strong><span>أدوات وأدلة للتصميم</span></div>
+      <div class="metric"><strong><bdi>60 FPS</bdi></strong><span>اختبار العرض الأمامي لطراز <bdi>C-Shine-Plus</bdi> على حاسوب مكتبي</span></div>
+      <div class="metric"><strong>دون تسجيل دخول</strong><span>افتح الأدوات مباشرة في المتصفح</span></div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>عروض تفاعلية للمنتجات بتقنية ثلاثية الأبعاد</h2>
+    <p>اسحب لتدوير النموذج، واستخدم عجلة الفأرة لتغيير مستوى التكبير، ثم حرّك كل جزء من لوحة التحكم.</p>
+  </div>
+  <section class="grid">
+    <article class="card">
+      <div class="thumb"><img src="../previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">شاشات <bdi>COB</bdi> داخلية · <bdi>640×480 mm</bdi></span>
+        <h3><bdi>C-MAX-A COB</bdi> · <bdi>Lumiere</bdi></h3>
+        <p>تفقّد بنية خلايا النحل في اللوح الخلفي المصبوب من المغنيسيوم تحت الضغط. اسحب الوحدة من الأمام بأداة شفط تفريغي للصيانة، واعرض الطبقات منفصلة. قارن بين السطح اللامع والمضاد للوهج على شاشة تضم <bdi>4×3</bdi> خزائن في قاعة اجتماعات مجلس الإدارة.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CMAX_Lumiere.html">استكشف طبقات الخزانة</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">شاشات للإيجار في الجولات الفنية · <bdi>500×500 mm</bdi></span>
+        <h3><bdi>C-Shine-Plus</bdi> · <bdi>ArcStage</bdi></h3>
+        <p>جرّب الآليات الست. اضبط أقفال الانحناء من <bdi>-10°</bdi> إلى <bdi>+10°</bdi>، وافصل صندوق التغذية عن الدعامة الوسطى، وانزع الوحدات المثبّتة مغناطيسيًا. افتح واقيات الزوايا، وأحكم أقفال عارضة التعليق، وشغّل مروحة التبريد.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CShine_Plus_ArcStage.html">جرّب آليات التعليق والانحناء</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 12-louver 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">التركيبات الخارجية الثابتة والواجهات</span>
+        <h3><bdi>C-Fit-Easy</bdi> × <bdi>C-Trans</bdi> · <bdi>Solaris</bdi></h3>
+        <p>افتح الباب الخلفي المصنّف <bdi>IP65</bdi> لخزانة <bdi>C-Fit-Easy</bdi> الخارجية الثابتة بمقاس <bdi>960×960 mm</bdi> لتشاهد مروحتي التبريد. انتقل إلى واجهة <bdi>C-Trans</bdi> الشفافة وغيّر زاوية الشمس لترى كيف تتحرك ظلال شرائح الإضاءة البالغ عددها <bdi>12</bdi> لحظيًا.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html">قارن بين النظامين</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-head">
+    <h2>أداة تصميم الشاشات والحاسبات الهندسية الدقيقة</h2>
+    <p>تحقّق من الدقة الأصلية للشاشة، وعاين طريقة عرض محتوى <bdi>4K UHD</bdi>، وحدّد عدد مخارج وحدة التحكم.</p>
+  </div>
+  <section class="grid grid-two">
+    <article class="card">
+      <div class="thumb"><img src="../previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">التصميم ثلاثي الأبعاد والأدوات الهندسية</span>
+        <h3>تصميم شاشات <bdi>LED</bdi> في <bdi>Chipshow Studio</bdi></h3>
+        <p>بدّل بين الخزائن الداخلية والخارجية وحدّد عدد الصفوف والأعمدة. شاهد الوحدة تتحرك مسافة <bdi>70 mm</bdi> إلى الأمام للصيانة. ينقل المَعلم <bdi>?studio_cfg=</bdi> إعدادات الشاشة إلى طلب عرض السعر.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../tools/led-wall-configurator/">افتح أداة التصميم ثلاثي الأبعاد</a>
+          <a class="btn btn-secondary" href="../tools/">تصفّح جميع الأدوات الهندسية</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/integer_calculator.webp" alt="Chipshow Integer LED Wall Calculator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">الحساب بخزائن كاملة</span>
+        <h3>حاسبة الخزائن ومنافذ وحدة التحكم وشرائح الواجهة</h3>
+        <p>احسب عدد الخزائن الكاملة التي تتّسع لها فتحة التركيب الصافية. تحقّق من حمل منافذ <bdi>1G / 5G</bdi> دون توزيع الخزانة الواحدة على أكثر من مخرج، واحسب نسبة المساحة المفتوحة بين شرائح الواجهة.</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../calculator/index.html">افتح الحاسبة</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <span>مختبر <bdi>Chipshow</bdi> للهندسة ثلاثية الأبعاد</span>
+  <span>تعيد النماذج التفاعلية ثلاثية الأبعاد تمثيل البنية الهندسية للمنتجات. طابق المواصفات الميكانيكية والكهربائية النهائية مع رسومات المصنع الموقّعة.</span>
+</footer>
+</body>
+</html>

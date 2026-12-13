@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED 電視牆 3D 規劃與箱體、控制器輸出埠試算｜Chipshow 工程實驗室</title>
+<meta name="description" content="在 Chipshow 3D 工程實驗室，依照現場可用尺寸規劃室內外 LED 電視牆，試算箱體數量、原生解析度及控制器各輸出埠的像素負載。您可以操作真空吸盤，體驗從正面拆卸模組的過程，也能調整巡演用面板的拼接角度，觀察透明 LED 帷幕在日照下的投影。">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="en" href="https://www.chipshow.com/3d-lab/">
+<link rel="alternate" hreflang="ar" href="https://www.chipshow.com/3d-lab/ar/">
+<link rel="alternate" hreflang="de" href="https://www.chipshow.com/3d-lab/de/">
+<link rel="alternate" hreflang="es" href="https://www.chipshow.com/3d-lab/es/">
+<link rel="alternate" hreflang="fr" href="https://www.chipshow.com/3d-lab/fr/">
+<link rel="alternate" hreflang="ja" href="https://www.chipshow.com/3d-lab/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.chipshow.com/3d-lab/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.chipshow.com/3d-lab/pt-br/">
+<link rel="alternate" hreflang="vi" href="https://www.chipshow.com/3d-lab/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.chipshow.com/3d-lab/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="alternate" hreflang="nl" href="https://www.chipshow.com/3d-lab/nl/">
+<link rel="alternate" hreflang="it" href="https://www.chipshow.com/3d-lab/it/">
+<link rel="alternate" hreflang="ru" href="https://www.chipshow.com/3d-lab/ru/">
+<link rel="alternate" hreflang="tr" href="https://www.chipshow.com/3d-lab/tr/">
+<meta property="og:title" content="LED 電視牆 3D 規劃與箱體、控制器輸出埠試算｜Chipshow 工程實驗室">
+<meta property="og:description" content="在 Chipshow 3D 工程實驗室，依照現場可用尺寸規劃室內外 LED 電視牆，試算箱體數量、原生解析度及控制器各輸出埠的像素負載。您可以操作真空吸盤，體驗從正面拆卸模組的過程，也能調整巡演用面板的拼接角度，觀察透明 LED 帷幕在日照下的投影。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/zh-tw/">
+<link rel="icon" href="../favicon.ico">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "LED 電視牆 3D 規劃與箱體、控制器輸出埠試算｜Chipshow 工程實驗室", "description": "在 Chipshow 3D 工程實驗室，依照現場可用尺寸規劃室內外 LED 電視牆，試算箱體數量、原生解析度及控制器各輸出埠的像素負載。您可以操作真空吸盤，體驗從正面拆卸模組的過程，也能調整巡演用面板的拼接角度，觀察透明 LED 帷幕在日照下的投影。", "url": "https://www.chipshow.com/3d-lab/zh-tw/", "inLanguage": "zh-TW", "publisher": {"@type": "Organization", "name": "Chipshow", "url": "https://www.chipshow.com/"}, "hasPart": [{"@type": "WebApplication", "name": "Chipshow C-MAX-A COB 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/"}, {"@type": "WebApplication", "name": "Chipshow C-Shine-Plus 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-shine-plus/"}, {"@type": "WebApplication", "name": "Chipshow C-Fit-Easy & C-Trans 12-Louver 3D Showcase", "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"}, {"@type": "WebApplication", "name": "Chipshow 3D LED Wall Configurator", "url": "https://www.chipshow.com/3d-lab/wall-configurator/"}, {"@type": "WebApplication", "name": "Chipshow Integer LED Wall & Port Calculator", "url": "https://www.chipshow.com/3d-lab/port-calculator/"}]}</script>
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --brand: #00613a;
+    --brand-hover: #004c2d;
+    --brand-soft: #e6f4ee;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .nav-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--brand);
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: .04em;
+  }
+  .brand-mark {
+    width: 14px;
+    height: 18px;
+    border-left: 4px solid var(--brand);
+    border-right: 4px solid var(--brand);
+    transform: skewX(-12deg);
+    display: inline-block;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13.5px;
+  }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  nav a:hover { color: var(--brand); }
+  nav a.quote-link {
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .lang-strip {
+    background: #f1f5f9;
+    border-bottom: 1px solid var(--line);
+  }
+  .lang-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .lang-label { color: var(--muted); font-weight: 700; margin-inline-end: 6px; }
+  .lang-pill {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-weight: 600;
+  }
+  .lang-pill:hover { color: var(--brand); background: #fff; border-color: var(--line); }
+  .lang-pill.active { background: var(--brand); color: #fff; }
+  main { max-width: 1220px; margin: 0 auto; padding: 30px 24px 60px; }
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 34px 30px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 26px;
+    align-items: center;
+  }
+  .pill {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    letter-spacing: .04em;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 12px; font-size: clamp(25px, 2.9vw, 36px); line-height: 1.2; letter-spacing: -.02em; }
+  .hero p { margin: 0 0 20px; color: var(--muted); font-size: 15px; max-width: 58ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13.8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-hover); }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+  .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 15px; }
+  .metric strong { display: block; font-size: 20px; color: var(--ink); line-height: 1.2; }
+  .metric span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 32px 0 16px;
+    flex-wrap: wrap;
+  }
+  .section-head h2 { margin: 0; font-size: 20px; }
+  .section-head p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { border-color: #cbd5e1; box-shadow: 0 14px 32px rgba(15, 23, 42, .07); transform: translateY(-2px); }
+  .thumb { aspect-ratio: 16 / 10; background: #eef2f6; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 17.5px; line-height: 1.3; }
+  .card p { margin: 0 0 16px; font-size: 13.6px; color: var(--muted); flex: 1; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  footer {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 18px 24px 36px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding: 22px; }
+    .grid, .grid-two { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span><bdi>CHIPSHOW 3D LAB</bdi></a>
+    <nav aria-label="Primary">
+      <a href="../tools/led-wall-configurator/">3D 電視牆規劃</a>
+      <a href="../tools/">所有工具</a>
+      <a href="../showcases/Chipshow_CMAX_Lumiere.html?lang=zh">C-MAX-A COB</a>
+      <a href="../showcases/Chipshow_CShine_Plus_ArcStage.html?lang=zh">C-Shine-Plus</a>
+      <a href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html?lang=zh">C-Fit-Easy × C-Trans</a>
+      <a href="../calculator/index.html">輸出埠試算</a>
+      <a class="quote-link" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener">索取報價</a>
+    </nav>
+  </div>
+</header>
+
+<div class="lang-strip" aria-label="Language switcher">
+  <div class="lang-inner">
+    <span class="lang-label">選擇語言（15 種）:</span>
+      <a href="../" class="lang-pill">English</a>
+      <a href="../ar/" class="lang-pill">العربية</a>
+      <a href="../de/" class="lang-pill">Deutsch</a>
+      <a href="../es/" class="lang-pill">Español</a>
+      <a href="../fr/" class="lang-pill">Français</a>
+      <a href="../ja/" class="lang-pill">日本語</a>
+      <a href="../ko/" class="lang-pill">한국어</a>
+      <a href="../pt-br/" class="lang-pill">Português</a>
+      <a href="../vi/" class="lang-pill">Tiếng Việt</a>
+      <a href="../zh-cn/" class="lang-pill">简体中文</a>
+      <a href="../zh-tw/" aria-current="page" class="lang-pill active">繁體中文</a>
+      <a href="../nl/" class="lang-pill">Nederlands</a>
+      <a href="../it/" class="lang-pill">Italiano</a>
+      <a href="../ru/" class="lang-pill">Русский</a>
+      <a href="../tr/" class="lang-pill">Türkçe</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div>
+      <span class="pill">Chipshow 3D 工程實驗室</span>
+      <h1>用 3D 規劃 LED 電視牆</h1>
+      <p>從不同角度檢視箱體內部，試調巡演用面板的弧度鎖，看看陽光穿過透明 LED 帷幕時的光影變化。排好箱體後，即可確認整面牆的尺寸與所需的輸出埠數量。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../tools/led-wall-configurator/">開始規劃</a>
+        <a class="btn btn-secondary" href="../showcases/Chipshow_CMAX_Lumiere.html?lang=zh">檢視 C-MAX-A COB</a>
+        <a class="btn btn-secondary" href="../calculator/index.html">試算箱體與輸出埠數量</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric"><strong>3</strong><span>組互動式 3D 展示</span></div>
+      <div class="metric"><strong>6</strong><span>項設計工具與技術指南</span></div>
+      <div class="metric"><strong>60 FPS</strong><span>桌上型電腦實測 · C-Shine-Plus 正面視角</span></div>
+      <div class="metric"><strong>免登入</strong><span>直接在瀏覽器開啟</span></div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>互動式 3D 產品展示</h2>
+    <p>拖曳旋轉模型，捲動滑鼠滾輪縮放，再從控制面板操作各個機構。</p>
+  </div>
+  <section class="grid">
+    <article class="card">
+      <div class="thumb"><img src="../previews/cmax_cob_lumiere.webp" alt="Chipshow C-MAX-A COB 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">室內型 COB · 640×480 mm</span>
+        <h3>C-MAX-A COB · Lumiere</h3>
+        <p>轉到背面，檢視壓鑄鎂合金背板的蜂巢狀補強肋。使用真空吸盤從正面取下模組，體驗前維護流程，再透過分解圖逐層檢視構造。切換至董事會議室，在由 4×3 個箱體組成的電視牆上，比較亮面與防眩光表面的反射效果。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CMAX_Lumiere.html?lang=zh">檢視箱體分解圖</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cshine_plus_arcstage.webp" alt="Chipshow C-Shine-Plus 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">巡演租賃 · 500×500 mm</span>
+        <h3>C-Shine-Plus · ArcStage</h3>
+        <p>實際操作 6 組機構。將弧度鎖的角度從 -10° 調到 +10°，卸下中央支架上的快拆電源盒與磁吸式模組，再展開防撞護角、扣上吊掛橫梁的快鎖，啟動散熱風扇。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_CShine_Plus_ArcStage.html?lang=zh">操作各項機構</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/cfiteasy_ctrans_solaris.webp" alt="Chipshow C-Fit-Easy and C-Trans 12-louver 3D showcase" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">戶外固定安裝與透明帷幕</span>
+        <h3>C-Fit-Easy × C-Trans · Solaris</h3>
+        <p>打開 C-Fit-Easy 戶外固定式箱體（960×960 mm）的 IP65 防護後門，查看兩具散熱風扇。切換至 C-Trans 透明帷幕，調整日照角度，即時觀察 12 支 LED 格柵燈條在地面投下的陰影。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../showcases/Chipshow_Solaris_CFitEasy_CTrans.html?lang=zh">比較兩款產品</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-head">
+    <h2>LED 電視牆規劃與精密工程試算</h2>
+    <p>核對原生解析度，預覽 4K UHD 訊號在電視牆上的顯示範圍，並確認控制器各輸出埠的像素負載。</p>
+  </div>
+  <section class="grid grid-two">
+    <article class="card">
+      <div class="thumb"><img src="../previews/studio_configurator.webp" alt="Chipshow 3D LED Wall Configurator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">3D 規劃與工程工具</span>
+        <h3>Chipshow Studio LED 電視牆規劃工具</h3>
+        <p>切換室內型或戶外型箱體，設定橫向與縱向的箱體數量。從前維護視角查看模組向前移動 70 mm 的行程。索取報價時，系統會透過網址參數 ?studio_cfg= 將目前的配置帶入詢價單。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../tools/led-wall-configurator/">開啟 3D 規劃工具</a>
+          <a class="btn btn-secondary" href="../tools/">查看所有工程工具</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="../previews/integer_calculator.webp" alt="Chipshow Integer LED Wall Calculator" loading="lazy"></div>
+      <div class="card-body">
+        <span class="tag">以完整箱體為單位</span>
+        <h3>箱體配置、控制器輸出埠與格柵開口率試算</h3>
+        <p>依安裝開口的淨尺寸，算出能裝下多少個完整箱體。每個箱體由單一輸出埠驅動，據此核算 1G / 5G 輸出埠的負載與數量，並依燈條間距計算帷幕正投影的開口率。</p>
+        <div class="card-links">
+          <a class="btn btn-primary" href="../calculator/index.html">開啟試算工具</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <span>Chipshow 3D 工程實驗室</span>
+  <span>互動式 3D 模型依產品的工程結構重建。請對照原廠簽署的圖面，確認最終機械與電氣規格。</span>
+</footer>
+</body>
+</html>

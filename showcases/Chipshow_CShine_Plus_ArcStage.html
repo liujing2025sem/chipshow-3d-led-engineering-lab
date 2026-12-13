@@ -1,21 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Chipshow C-Shine-Plus · ArcStage 巡演吊装系统</title>
+<title>Chipshow C-Shine-Plus 500×500 mm — Interactive 3D Rental LED Showcase</title>
+<meta name="description" content="Explore the Chipshow C-Shine-Plus 500×500×81 mm touring rental LED display in real-time 3D with 6 articulated mechanisms: -10° to +10° curve locks, quick-release spine power box, magnetic front modules, folding corner guards, truss rigging locks, and cooling fan.">
+<link rel="canonical" href="https://www.chipshow.com/3d-lab/c-shine-plus/">
+<meta property="og:title" content="Chipshow C-Shine-Plus 500×500 mm — Interactive 3D Rental LED Showcase">
+<meta property="og:description" content="Explore the Chipshow C-Shine-Plus 500×500×81 mm touring rental LED display in real-time 3D with 6 articulated mechanisms: -10° to +10° curve locks, quick-release spine power box, magnetic front modules, folding corner guards, truss rigging locks, and cooling fan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.chipshow.com/3d-lab/c-shine-plus/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Chipshow C-Shine-Plus 500×500 mm — Interactive 3D Rental LED Showcase",
+  "url":"https://www.chipshow.com/3d-lab/c-shine-plus/",
+  "inLanguage":["en","zh-CN"],
+  "applicationCategory":"MultimediaApplication",
+  "browserRequirements":"JavaScript and WebGL 2",
+  "about":{
+    "@type":"3DModel",
+    "name":"Chipshow C-Shine-Plus 500×500×81 mm",
+    "description":"Interactive 3 × 2 rental LED wall with articulated cabinets and aluminum box truss.",
+    "about":{
+      "@type":"Product",
+      "name":"Chipshow C-Shine-Plus touring rental LED display",
+      "brand":{"@type":"Brand","name":"Chipshow"},
+      "model":"C-Shine-Plus 500×500×81 mm"
+    }
+  }
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23f45a25'/%3E%3Cpath d='M32 9H13L5 31H26L28 25H14L18 15H30' fill='white'/%3E%3C/svg%3E">
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}
 </script>
 <style>
-:root{--ink:#1b232b;--muted:#67717b;--edge:#dfe3e6;--accent:#f4541d;--light:#f2f4f6;--panel:clamp(305px,22.2vw,378px);--pad:clamp(22px,1.83vw,36px);font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);font-synthesis:none}
+:root{--ink:#1b232b;--muted:#586572;--edge:#dfe3e6;--accent:#f4541d;--panel:clamp(318px,24vw,388px);--pad:clamp(21px,1.83vw,36px);font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);font-synthesis:none}
 *{box-sizing:border-box}
 body,h1,h2,p{margin:0}
 body{display:grid;grid-template-columns:minmax(0,1fr) var(--panel);height:100dvh;overflow:hidden;background:#e0e5e9;-webkit-font-smoothing:antialiased}
 button,input{font:inherit;color:inherit}
 button{background:none;padding:0;border:0;cursor:pointer;touch-action:manipulation}
-button:focus-visible,input:focus-visible{outline:3px solid #fb784d;outline-offset:3px}
+:focus-visible{outline:3px solid #fb784d;outline-offset:3px}
 button:active{transform:translateY(1px)}
 svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 #stage{position:relative;min-width:0;isolation:isolate;background:radial-gradient(ellipse at 47% 43%,#fff 0%,#f1f3f5 34%,#dbe0e5 83%,#c9d0d6)}
@@ -24,14 +52,24 @@ svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;st
 #stage.live{color:#f7f9ff}
 #world{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:0}
 #world:active{cursor:grabbing}
-#top{position:absolute;top:clamp(20px,3.45vh,42px);left:3%;right:3%;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+#top{position:absolute;top:clamp(20px,3.45vh,42px);left:3%;right:3%;display:flex;align-items:center;gap:12px;pointer-events:none}
 #brand,.chip,.mode,.floating,.tool,.tools,.view,.views,.line,.bar,.screen-head,.brand-info,.status,.row,.foot,.tips,.tips span,h2{display:flex;align-items:center}
 .chip{font:italic 900 clamp(24px,2.1vw,38px)/1 Arial,sans-serif;letter-spacing:-1.65px}
 .chip svg{width:1.36em;height:1.12em;margin-right:6px;color:var(--accent)}
 .brand-info{border-left:1px solid #909aa566;margin-left:clamp(15px,1.5vw,28px);padding-left:clamp(15px,1.5vw,28px);flex-direction:column;align-items:start;gap:3px}
 h1{font:650 clamp(19px,1.62vw,28px)/1.1 "Segoe UI",Arial,sans-serif;letter-spacing:-.7px}
-.brand-info span{font-size:12px;letter-spacing:1.15px;opacity:.72}
-.tools{gap:10px;pointer-events:auto}
+.brand-info span{font-size:12px;letter-spacing:.3px;opacity:.8}
+.languages{order:3;display:flex;align-items:center;pointer-events:auto;background:#fffffff0;box-shadow:0 2px 8px #222d400e;color:#8995a0;border-radius:20px;padding:3px;font-size:12px}
+.languages button{height:30px;width:34px;font-weight:650;border-radius:18px;color:#596673}
+.languages button[aria-pressed=true]{background:var(--ink);color:white}
+.languages button[aria-pressed=false]:hover{color:#bc370c}
+.languages span{padding:0 2px}
+.tools{gap:10px;margin-left:auto;pointer-events:auto}
+#tour{height:46px;min-width:114px;display:flex;align-items:center;justify-content:center;gap:7px;font-size:14px;font-weight:600;color:white;background:#c7400d;border-radius:13px;box-shadow:0 4px 13px #ae370e26}
+#tour:hover{background:#ad3405}
+#tour .ic{width:16px;height:16px;fill:currentColor}
+#tour[aria-pressed=true]{background:#283441;box-shadow:inset 0 0 0 1px #ffffff85}
+#tour[aria-pressed=true] .ic{color:#ff8a55}
 .floating{box-shadow:0 2px 4px #252e3908,0 6px 22px #222d4010,inset 0 0 0 1px #ffffffe6;background:#ffffffea;border-radius:13px;color:#34404c}
 .mode,.views{padding:5px;gap:2px}
 .mode button,.view,.tool{height:36px;justify-content:center;font-size:13px;font-weight:500;gap:7px;white-space:nowrap;display:flex;align-items:center;padding:0 14px;border-radius:9px;transition:background .18s,color .18s}
@@ -46,9 +84,11 @@ h1{font:650 clamp(19px,1.62vw,28px)/1.1 "Segoe UI",Arial,sans-serif;letter-spaci
 .tips{font-size:12px;gap:20px;opacity:.75;white-space:nowrap}
 .tips span{gap:6px}
 .tips .ic{width:15px;height:15px}
-#detail{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:550;padding:6px 13px;color:#fff;background:#222b35;box-shadow:0 2px 8px #12192330;border-radius:20px;margin:-6px 0}
-#detail .ic{color:#ff8557;width:17px;height:17px}
-#detail[hidden],#detail:not([hidden])+.tips{display:none}
+#detail,#tourStatus{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:550;padding:6px 13px;color:#fff;background:#222b35;box-shadow:0 2px 8px #12192330;border-radius:20px;margin:-6px 0}
+#detail .ic,#tourStatus b{color:#ff9566}
+#detail .ic{width:17px;height:17px}
+#tourStatus b{font-variant-numeric:tabular-nums}
+#detail[hidden],#tourStatus[hidden],#tourStatus:not([hidden])~*,#detail:not([hidden])+.tips{display:none}
 #detail:hover{background:#404954}
 #stage.tight #brand,#stage.tight .tips{background:rgba(248,250,252,.97);border-radius:12px;color:#19232d;box-shadow:0 3px 14px #141a2415}
 #stage.tight #brand{padding:9px 14px;margin:-9px -14px}
@@ -60,17 +100,23 @@ h1{font:650 clamp(19px,1.62vw,28px)/1.1 "Segoe UI",Arial,sans-serif;letter-spaci
 #loading div{background:#fffffff2;padding:16px 24px;border-radius:12px;max-width:80%;box-shadow:0 5px 30px #1111;color:var(--ink)}
 #loading i{display:inline-block;width:10px;height:10px;background:var(--accent);border-radius:50%;margin-right:9px;animation:pulse 1s infinite alternate}
 @keyframes pulse{to{opacity:.2}}
-aside{background:#fcfdfd;box-shadow:-4px 0 24px #25334908;position:relative;display:flex;flex-direction:column;overflow:auto;scrollbar-width:thin}
-.content{padding:clamp(26px,4.2vh,54px) var(--pad) 0}
+aside{background:#fcfdfd;box-shadow:-4px 0 24px #25334908;position:relative;display:flex;flex-direction:column;min-width:0;overflow:auto;scrollbar-width:thin}
+.links{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--edge);padding:0 var(--pad);min-height:clamp(58px,8.5vh,86px)}
+.links a{display:flex;align-items:center;gap:7px;color:#44505d;text-decoration:none;font-size:13px;font-weight:600;min-height:36px}
+.links .ic{width:16px;height:16px;stroke-width:2}
+.links .quote{color:#b63709;background:#fff0e9;border-radius:9px;padding:0 12px;flex-direction:row-reverse}
+.links a:hover{color:#ce410e}
+.links .quote:hover{background:#ffe1d1}
+.content{padding:clamp(19px,2.8vh,38px) var(--pad) 0}
 .bar,.screen-head,.row,.line,.foot{justify-content:space-between}
 h2{gap:9px;font-size:clamp(17px,1.17vw,22px);line-height:1.4;font-weight:650;letter-spacing:.2px}
 h2 .ic{width:21px;height:21px}
 #reset{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);border:1px solid #d8dde2;padding:6px 10px;border-radius:8px;background:#fff}
 #reset .ic{width:15px;height:15px}
 #reset:hover,.row:hover,.zero:hover{color:var(--accent)}
-#bend{margin:clamp(24px,4.15vh,54px) 0 0;padding-bottom:clamp(19px,2.55vh,32px);border-bottom:1px solid var(--edge)}
+#bend{margin:clamp(20px,3vh,44px) 0 0;padding-bottom:clamp(16px,2.2vh,32px);border-bottom:1px solid var(--edge)}
 .line,.row,.screen-head{gap:10px}
-.row{width:100%;height:clamp(51px,7.45vh,86px);border-bottom:1px solid var(--edge);text-align:left;transition:color .15s}
+.row{width:100%;height:clamp(50px,6.8vh,84px);border-bottom:1px solid var(--edge);text-align:left;transition:color .15s}
 .name{display:flex;align-items:center;gap:clamp(9px,.87vw,18px);font-size:clamp(14px,.97vw,17px);font-weight:550;white-space:nowrap}
 .name .ic{width:21px;height:21px}
 .state{font-size:12px;color:var(--muted);margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -84,103 +130,178 @@ input[type=range]::-moz-range-thumb{width:10px;height:10px;border-radius:50%;bac
 .switch:before{content:"";width:16px;height:16px;background:white;box-shadow:0 1px 3px #0002;border-radius:50%;transition:transform .22s}
 [aria-checked=true] .switch{background:var(--accent)}
 [aria-checked=true] .switch:before{transform:translateX(16px)}
-.screen-head{margin:clamp(21px,3.2vh,46px) 0 15px}
-#shows{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.screen-head{margin:clamp(20px,2.9vh,41px) 0 15px}
+#shows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
 .show{font-size:12px;color:#56616c;white-space:nowrap;position:relative}
 .show canvas{display:block;width:100%;height:auto;aspect-ratio:1.6;border-radius:7px;margin-bottom:9px;background:#142438}
 .show[aria-pressed=true]{color:#d6430f;font-weight:600}
 .show[aria-pressed=true] canvas{outline:2px solid var(--accent);outline-offset:2px}
 .show[aria-pressed=true]:after{content:"✓";color:white;background:var(--accent);font-weight:bold;font-size:11px;line-height:17px;width:17px;border-radius:50%;position:absolute;right:4px;top:4px}
 .show:hover canvas{filter:brightness(1.15)}
-.spec{margin:auto var(--pad) 0;padding:clamp(23px,3.2vh,40px) 0;font-size:12px;color:var(--muted);display:grid;gap:9px}
+.spec{margin:auto var(--pad) 0;padding:clamp(18px,2.6vh,38px) 0;font-size:12px;color:var(--muted);display:grid;gap:9px}
 .spec b{font-weight:550;letter-spacing:.15px;color:#3d4650}
 .foot{padding:0 var(--pad);min-height:clamp(48px,6.6vh,72px);border-top:1px solid var(--edge);font-size:12px;color:#535e68}
 .status{gap:8px}.status i{width:7px;height:7px;border-radius:50%;background:#18ac7e;box-shadow:0 0 0 4px #15ad7e12}
 #fps{font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.3px}
-@media(max-width:1280px){.view{padding:0 10px;gap:5px}#axes{width:62px;height:62px;left:1.8%;bottom:2%}.brand-info{padding-left:14px;margin-left:14px}.mode button{padding:0 10px}}
-@media(max-height:820px){.content{padding-top:23px}#bend{margin-top:21px;padding-bottom:16px}.row{height:clamp(45px,7.38vh,62px)}.screen-head{margin:20px 0 13px}.spec{padding:18px 0;gap:7px}.foot{min-height:43px}.show canvas{aspect-ratio:1.85}#bottom{gap:10px;bottom:15px}.view{height:35px}#top{top:19px}}
-@media(max-width:1140px){#axes{display:none}.view{font-size:12px;padding:0 9px}.mode .ic{display:none}.tools{gap:6px}.chip{font-size:21px}.brand-info span{font-size:10px}.mode button{font-size:12px}h1{font-size:18px}}
-@media(min-width:901px) and (max-width:1020px){.view .ic{display:none}.mode button{padding:0 8px}.brand-info span{display:none}}
-@media(max-width:900px) and (orientation:portrait),(max-width:780px){
- body{grid-template-columns:100%;grid-template-rows:56dvh minmax(0,1fr)}
- #top{top:15px;left:4%;right:4%}.chip{font-size:19px;letter-spacing:-1px}.chip svg{margin-right:3px}.brand-info{padding-left:9px;margin-left:9px}.brand-info span,.tips,.view .ic{display:none}h1{font-size:16px}
- .tool{width:35px;height:35px}.tool .ic{width:17px;height:17px}.tools{gap:4px}.mode{padding:3px}.mode button{height:29px;padding:0 9px}.view{padding:0 6px;min-width:0;flex:1;height:33px;font-size:12px}.views{width:100%;padding:4px;gap:0}.view:first-child,.view:last-child{flex:1.36}
- #bottom{width:min(94%,580px);bottom:14px}.content{padding:16px 21px 0}.foot{padding:0 21px}.spec{margin:0 21px}.row{height:49px}#bend{margin-top:14px;padding-bottom:11px}.screen-head{margin:18px 0 12px}.show canvas{aspect-ratio:2.3}.bar h2{font-size:16px}
+@media(max-width:1340px){
+ .view{padding:0 10px;gap:5px}#axes{width:62px;height:62px;left:1.8%;bottom:2%}
+ .brand-info{padding-left:14px;margin-left:14px}.mode button{padding:0 10px}
+ .tools,#top{gap:8px}#tour{min-width:102px;font-size:13px}
 }
-@media(max-width:900px) and (orientation:landscape) and (min-width:781px){:root{--panel:271px;--pad:15px}.view .ic,.brand-info span{display:none}.view{padding:0 7px}.tips{display:none}.mode button{padding:0 6px}}
-@media(max-width:550px){.mode .ic{display:block;width:16px;height:16px}.mode button{font-size:0;gap:0}.view{font-size:11px;padding:0 1px}}
-@media(max-width:465px){#top{left:3%;right:3%}.chip{font-size:17px}.brand-info{padding-left:7px;margin-left:7px}h1{font-size:14px;white-space:nowrap}.tool{width:31px;height:34px}.mode button{padding:0 7px}.mode{padding:2px}#stage.tight #brand{padding:6px;margin:-6px}.row{height:46px}.spec{padding-top:14px}.content{padding:13px 17px 0}}
-@media(max-width:355px){.chip svg{display:none}.view{font-size:10px}}
+@media(max-height:820px){
+ .content{padding-top:18px}#bend{margin-top:16px;padding-bottom:14px}.row{height:clamp(45px,6.5vh,56px)}
+ .screen-head{margin:18px 0 13px}.spec{padding:17px 0;gap:7px}.foot{min-height:43px}.show canvas{aspect-ratio:1.85}
+ #bottom{gap:10px;bottom:15px}.view{height:35px}#top{top:19px}.links{min-height:58px}
+}
+@media(max-width:1200px){
+ #axes{display:none}.view{font-size:12px;padding:0 8px}.mode .ic{display:none}.tools,#top{gap:6px}
+ .chip{font-size:21px}.brand-info span{font-size:10px}.mode button{font-size:12px}h1{font-size:18px}
+ .tool{width:40px}#tour{min-width:96px}
+}
+@media(max-width:1090px){
+ .view .ic,.brand-info span{display:none}.mode button{padding:0 7px}.mode{padding:3px}
+ #tour,.tool{height:42px}.brand-info{padding-left:9px;margin-left:9px}
+ .languages button{width:30px}.tips{font-size:11px;gap:10px}
+}
+@media(min-width:781px) and (max-width:1020px){
+ :root{--panel:289px;--pad:14px}.row{gap:6px}.name{font-size:13px;gap:7px}.name .ic{width:18px}
+ .mode .ic{display:block}.mode button{font-size:0;gap:0;width:35px}.tool{width:35px}
+ .chip{font-size:18px}.chip svg{margin-right:2px}h1{font-size:15px}#tour{min-width:85px;font-size:12px;gap:3px}
+ .languages button{width:27px;font-size:11px}#top{left:2%;right:2%}
+}
+@media(max-width:900px) and (orientation:landscape) and (min-width:781px){
+ .chip svg,.tips{display:none}.view{padding:0 6px}.tool{width:31px}.tools,#top{gap:4px}
+}
+@media(max-width:900px) and (orientation:portrait),(max-width:780px){
+ :root{--pad:clamp(15px,4.4vw,23px)}
+ body{grid-template-columns:100%;grid-template-rows:56dvh minmax(0,1fr)}
+ #top{top:12px;left:4%;right:4%;flex-wrap:wrap;justify-content:space-between;row-gap:9px}
+ .chip{font-size:20px;letter-spacing:-1px}.chip svg{margin-right:4px}.tips,.view .ic{display:none}h1{font-size:17px;white-space:nowrap}
+ .languages{order:0;font-size:12px}.languages button{width:34px;height:29px}
+ .tools{width:100%;justify-content:space-between;gap:5px}.mode{flex:1;padding:3px;max-width:280px}.mode button{height:31px;flex:auto;font-size:12px;padding:0 6px}
+ .tool,#tour{height:37px;border-radius:11px}.tool{width:37px}.tool .ic{width:17px;height:17px}#tour{font-size:12px;min-width:91px;gap:4px}
+ .view{padding:0 4px;min-width:0;flex:1;height:34px;font-size:12px}.views{width:100%;padding:4px;gap:0}.view:first-child{flex:1.35}.view:last-child{flex:1.95}
+ #bottom{width:min(95%,580px);bottom:14px;gap:12px}.content{padding-top:14px}.spec{margin-top:0;padding:15px 0}
+ .links{min-height:49px}.links a{min-height:33px}.row{height:48px}#bend{margin-top:13px;padding-bottom:11px}.screen-head{margin:18px 0 12px}
+ .show canvas{aspect-ratio:2.3}.bar h2{font-size:16px}#stage.tight #brand{padding:6px;margin:-6px}
+}
+@media(max-width:475px){
+ #top{left:3%;right:3%}.chip{font-size:18px}.brand-info{padding-left:7px;margin-left:7px}h1{font-size:15px}
+ .view{font-size:11px;padding:0 1px}.row{height:46px}.mode button{padding:0 4px}
+}
+@media(max-width:475px){
+ :lang(zh-CN) .view{flex:1.15}
+ :lang(zh-CN) .view:nth-child(2){flex:.76}
+}
+@media(max-width:374px){
+ .chip svg{display:none}.view{font-size:10px}.name{font-size:13px;gap:6px}
+ .tool{width:32px}#tour{min-width:80px;font-size:11px}.mode button{font-size:11px;padding:0 2px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<main id="stage" aria-label="C-Shine-Plus 三维交互展示">
- <canvas id="world" aria-label="拖动旋转，滚轮缩放，右键拖动平移。双击复位视角"></canvas>
+<main id="stage" aria-label="C-Shine-Plus 3D viewer" data-zh-label="C-Shine-Plus 三维交互展示">
+ <canvas id="world" aria-label="Drag to orbit, scroll to zoom, right-drag to pan. Double-click to reset the view." data-zh-label="拖动旋转，滚轮缩放，右键拖动平移，双击复位视角。"></canvas>
  <header id="top">
   <div id="brand">
    <div class="chip"><svg viewBox="0 0 48 38" fill="currentColor" aria-hidden="true"><path d="M15 2h32l-3.6 8H11.5zM10 13h10L16 22H6zM23.5 13h15l-3.9 9h-15zM4.7 25h32.7L33 35H7C2 35 .8 33 3 28.5z"/></svg>Chipshow</div>
-   <div class="brand-info"><h1>C-Shine-Plus</h1><span>巡演租赁 LED 吊装系统</span></div>
+   <div class="brand-info"><h1>C-Shine-Plus</h1><span data-zh="巡演租赁 LED 吊装系统">Touring rental LED display</span></div>
+  </div>
+  <div class="languages" role="group" aria-label="Language" data-zh-label="语言">
+   <button id="en" aria-pressed="true" lang="en">EN</button><span aria-hidden="true">/</span><button id="cn" aria-pressed="false" lang="zh-CN">CN</button>
   </div>
   <div class="tools">
-   <div class="mode floating" aria-label="场景灯光"><button id="studio" aria-pressed="true" title="工业棚拍" data-ic="sun">工业棚拍</button><button id="concert" aria-pressed="false" title="演唱会舞台" data-ic="spot">演唱会</button></div>
-   <button id="home" class="tool floating" data-ic="home" aria-label="复位视角" title="复位视角 (R)"></button>
-   <button id="full" class="tool floating" data-ic="full" aria-label="全屏" title="全屏 (F)"></button>
+   <button id="tour" aria-pressed="false" disabled>Auto Tour</button>
+   <div class="mode floating" role="group" aria-label="Lighting" data-zh-label="场景灯光">
+    <button id="studio" aria-pressed="true" data-ic="sun"><span data-zh="工业棚拍">Studio</span></button>
+    <button id="concert" aria-pressed="false" data-ic="spot"><span data-zh="演唱会舞台">Concert Stage</span></button>
+   </div>
+   <button id="home" class="tool floating" data-ic="home" aria-label="Reset view (R)" data-zh-label="复位视角 (R)"></button>
+   <button id="full" class="tool floating" data-ic="full" aria-label="Full screen (F)"></button>
   </div>
  </header>
  <canvas id="axes" width="190" height="190" aria-hidden="true"></canvas>
  <div id="bottom">
-  <nav class="views floating" aria-label="预设视角">
-   <button class="view" data-ic="cube" aria-pressed="true">整机 3/4</button>
-   <button class="view" data-ic="front">正面</button>
-   <button class="view" data-ic="back">背面中脊</button>
-   <button class="view" data-ic="side">侧面弧度</button>
-   <button class="view" data-ic="truss">俯视桁架</button>
-   <button class="view" data-ic="zoom">快拆微距</button>
+  <nav class="views floating" aria-label="Camera presets" data-zh-label="预设视角">
+   <button class="view" data-ic="cube" aria-pressed="true"><span data-zh="整机 3/4">3/4 view</span></button>
+   <button class="view" data-ic="front"><span data-zh="正面">Front</span></button>
+   <button class="view" data-ic="back"><span data-zh="背面中脊">Rear</span></button>
+   <button class="view" data-ic="side"><span data-zh="侧面弧度">Side</span></button>
+   <button class="view" data-ic="truss"><span data-zh="俯视桁架">Truss</span></button>
+   <button class="view" data-ic="zoom"><span data-zh="快拆微距">Quick release</span></button>
   </nav>
+  <div id="tourStatus" role="status" hidden></div>
   <button id="detail" hidden></button>
-  <div class="tips"><span data-ic="orbit">拖动旋转</span><span data-ic="mouse">滚轮缩放</span><span data-ic="pan">右键平移</span><span data-ic="home">双击复位</span></div>
+  <div class="tips">
+   <span data-ic="orbit"><span data-zh="拖动旋转">Drag to orbit</span></span>
+   <span data-ic="mouse"><span data-zh="滚轮缩放">Scroll to zoom</span></span>
+   <span data-ic="pan"><span data-zh="右键平移">Right-drag to pan</span></span>
+   <span data-ic="home"><span data-zh="双击复位">Double-click to reset</span></span>
+  </div>
  </div>
- <div id="loading" role="status"><div><i></i>正在装配吊装系统</div></div>
+ <div id="loading" role="status"><div><i></i><span data-zh="正在装配吊装系统">Assembling the LED wall…</span></div></div>
 </main>
-<aside aria-label="交互控制台">
+<aside aria-label="Display controls" data-zh-label="交互控制台">
+ <nav class="links" aria-label="Chipshow" data-zh-label="齐普光电">
+  <a href="../" data-ic="backLink"><span data-zh="3D 实验室">3D Lab</span></a>
+  <a class="quote" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener" data-ic="out"><span data-zh="获取报价">Request Quote</span></a>
+ </nav>
  <div class="content">
-  <div class="bar"><h2 data-ic="settings">机构控制</h2><button id="reset" data-ic="reset">全部复位</button></div>
+  <div class="bar"><h2 data-ic="settings"><span data-zh="机构控制">Mechanisms</span></h2><button id="reset" data-ic="reset"><span data-zh="全部复位">Reset all</span></button></div>
   <div id="bend">
-   <div class="line"><label class="name" data-ic="bend" for="angle">拼接弧度</label><output for="angle" id="degree">+6°</output></div>
+   <div class="line"><label class="name" data-ic="bend" for="angle"><span data-zh="拼接弧度">Curve locks</span></label><output for="angle" id="degree">+6°</output></div>
    <input id="angle" min="-10" max="10" step="0.5" value="6" type="range">
-   <div class="stops"><button class="zero" data-value="-10">−10° 内弧</button><button class="zero" data-value="0">0° 平面</button><button class="zero" data-value="10">+10° 外弧</button></div>
+   <div class="stops"><button class="zero" data-value="-10" data-zh="−10° 内弧">−10° Concave</button><button class="zero" data-value="0" data-zh="0° 平面">0° Flat</button><button class="zero" data-value="10" data-zh="+10° 外弧">+10° Convex</button></div>
   </div>
   <div id="mechanisms"></div>
-  <div class="screen-head"><div class="name" data-ic="screen">屏幕画面</div><span class="state">切换至正面</span></div>
+  <div class="screen-head"><div class="name" data-ic="screen"><span data-zh="屏幕画面">Screen content</span></div><span class="state" data-zh="切换至正面">Opens front view</span></div>
   <div id="shows">
-   <button class="show" aria-pressed="true"><canvas></canvas>流光极光</button>
-   <button class="show" aria-pressed="false"><canvas></canvas>巡演几何</button>
-   <button class="show" aria-pressed="false"><canvas></canvas>像素标定</button>
+   <button class="show" aria-pressed="true"><canvas></canvas><span data-zh="流光极光">Aurora</span></button>
+   <button class="show" aria-pressed="false"><canvas></canvas><span data-zh="巡演几何">Geometric</span></button>
+   <button class="show" aria-pressed="false"><canvas></canvas><span data-zh="像素标定">Test pattern</span></button>
   </div>
  </div>
  <div class="spec">
-  <div class="line"><span>单箱尺寸</span><b>500 × 500 × 81 mm</b></div>
-  <div class="line"><span>拼接尺寸</span><b>1,500 × 1,000 mm</b></div>
+  <div class="line"><span data-zh="单箱尺寸">Cabinet size</span><b data-zh="500 × 500 × 81 毫米">500 × 500 × 81 mm</b></div>
+  <div class="line"><span data-zh="拼接尺寸">Wall size</span><b data-zh="1,500 × 1,000 毫米">1,500 × 1,000 mm</b></div>
  </div>
- <div class="foot"><span class="status"><i></i>3 × 2 阵列 · 6 箱体</span><span id="fps">— FPS</span></div>
+ <div class="foot"><span class="status"><i></i><span data-zh="3 × 2 阵列 · 6 箱体">3 × 2 array · 6 cabinets</span></span><span id="fps">— FPS</span></div>
 </aside>
 <script>
-const showFailure=message=>{
- const box=document.getElementById('loading');
+const $=id=>document.getElementById(id);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+let zh=new URLSearchParams(location.search).get('lang')==='zh';
+const t=(en,cn)=>zh?cn:en;
+const labels=all('[data-zh]').map(el=>[el,el.textContent]);
+const names=all('[data-zh-label]').map(el=>[el,el.getAttribute('aria-label')]);
+function translatePage(){
+ document.documentElement.lang=t('en','zh-CN');
+ for(const [el,en] of labels)el.textContent=t(en,el.dataset.zh);
+ for(const [el,en] of names)el.setAttribute('aria-label',t(en,el.dataset.zhLabel));
+ $('en').setAttribute('aria-pressed',!zh);
+ $('cn').setAttribute('aria-pressed',zh);
+ $('home').title=$('home').getAttribute('aria-label');
+ for(const el of all('.mode button,.view'))el.title=el.textContent;
+}
+translatePage();
+function showFailure(reason){
+ const box=$('loading');
  box.hidden=false;
- box.firstElementChild.textContent=message;
-};
-window.addEventListener('error',e=>showFailure('场景加载失败，请检查网络和 WebGL 2 支持。'+e.message));
-window.addEventListener('unhandledrejection',e=>showFailure('场景加载失败。'+e.reason));
+ box.firstElementChild.textContent=t('Unable to load the scene. Check your connection and WebGL 2 support. ','场景加载失败，请检查网络和 WebGL 2 支持。')+reason;
+}
+window.addEventListener('error',e=>showFailure(e.message));
+window.addEventListener('unhandledrejection',e=>showFailure(e.reason));
 </script>
 <script type="module">
 import * as T from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
-const $=id=>document.getElementById(id);
-const all=selector=>Array.from(document.querySelectorAll(selector));
 const icons={
+ play:'M6 4.5v15l13-7.5Z',
+ stop:'M5 5h14v14H5z',
+ backLink:'m10 5-7 7 7 7M3 12h18',
+ out:'M5 19 19 5M6 5h13v13',
  sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5 M16.5 12a4.5 4.5 0 1 0-9 0 4.5 4.5 0 0 0 9 0',
  spot:'m3 6 12-3 3 7-10 6zM7 5l2-2m1 12-1 5H4l1-7m13-8 3-1m-1 5 2 1m-6 4 2 3',
  home:'M9 3H5q-2 0-2 2v4m12-6h4q2 0 2 2v4M3 15v4q0 2 2 2h4m12-6v4q0 2-2 2h-4M16 12a4 4 0 1 0-8 0 4 4 0 0 0 8 0',
@@ -207,21 +328,27 @@ const icons={
 };
 const icon=key=>'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[key]+'"/></svg>';
 const actions=[
- ['power','中脊电源盒','已锁定','已拔出',false],
- ['panel','磁吸模组','已吸合','已抽出',false],
- ['guard','防撞护角','已收折','已展开',false],
- ['lock','吊梁快锁','已松开','已锁紧',true],
- ['fan','散热风扇','已停转','运转中',false]
+ // Name, two end states and two motion labels. Each pair is English / Chinese.
+ ['power',false,['Spine power box','中脊电源盒'],['Locked','已锁定'],['Released','已拔出'],['Refitting','回装中'],['Releasing','拔出中']],
+ ['panel',false,['Magnetic module','磁吸模组'],['Seated','已吸合'],['Removed','已抽出'],['Refitting','吸合中'],['Removing','抽出中']],
+ ['guard',false,['Corner guards','防撞护角'],['Folded','已收折'],['Extended','已展开'],['Folding','收折中'],['Extending','展开中']],
+ ['lock',true,['Rigging locks','吊梁快锁'],['Open','已松开'],['Locked','已锁紧'],['Opening','松开中'],['Locking','锁紧中']],
+ ['fan',false,['Cooling fan','散热风扇'],['Off','已停转'],['Running','运转中'],['Stopping','减速中'],['Starting','启动中']]
 ];
 const motion={};
-for(const [id,label,off,on,initial] of actions){
+for(const [id,initial,name,...states] of actions){
  const button=document.createElement('button');
  button.className='row';button.id=id;
  button.setAttribute('role','switch');
  button.setAttribute('aria-checked',initial);
- button.innerHTML='<span class="name" data-ic="'+id+'">'+label+'</span><span class="state">'+(initial?on:off)+'</span><span class="switch"></span>';
+ button.innerHTML='<span class="name" data-ic="'+id+'"><span></span></span><span class="state"></span><span class="switch"></span>';
  $('mechanisms').append(button);
- motion[id]={value:+initial,goal:+initial,button,read:button.querySelector('.state'),off,on};
+ motion[id]={value:+initial,goal:+initial,button,name,states,read:button.querySelector('.state')};
+}
+function readState(id,m){
+ let text=t(...m.states[m.goal+(m.value===m.goal?0:2)]);
+ if(id==='power'&&m.value!==m.goal&&m.value<.24)text=m.goal?t('Unlocking','解锁中'):t('Locking','锁定中');
+ if(m.read.textContent!==text)m.read.textContent=text;
 }
 all('[data-ic]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.ic)));
 
@@ -420,6 +547,7 @@ function updateInstances(){
    const {parent,matrix}=b.items[i];
    b.mesh.setMatrixAt(i,instanceMatrix.multiplyMatrices(parent.matrixWorld,matrix));
   }
+  b.mesh.instanceMatrix.clearUpdateRanges();
   b.mesh.instanceMatrix.needsUpdate=true;
  }
 }
@@ -955,25 +1083,60 @@ for(const col of [-1,0,1]){
  header(column,col);
 }
 compileBatches();
+// Index the moving branches once. A power-box release leaves the other five
+// cabinets, truss and stationary parts of the service cabinet untouched.
+const joints={
+ power:[cassette,...guides,...latches.map(l=>l.claw)],
+ panel:[moduleLift,...posts],
+ guard:guards.map(g=>g.pivot),
+ lock:[...shoes,...gateArms,...cams.map(c=>c.cam)],
+ fan:[impeller]
+};
+for(const [id,roots] of Object.entries(joints)){
+ const parts=new Set(),writes=[];
+ for(const root of roots)root.traverse(part=>parts.add(part));
+ for(const {mesh,items} of batches.values()){
+  const slots=[];
+  items.forEach(({parent,matrix},i)=>{if(parts.has(parent))slots.push({parent,matrix,i})});
+  if(slots.length)writes.push({mesh,slots});
+ }
+ motion[id].update=()=>{
+  for(const root of roots)root.updateMatrixWorld(true);
+  for(const {mesh,slots} of writes){
+   for(const {parent,matrix,i} of slots)mesh.setMatrixAt(i,instanceMatrix.multiplyMatrices(parent.matrixWorld,matrix));
+   const start=slots[0].i;
+   mesh.instanceMatrix.addUpdateRange(start*16,(slots.at(-1).i-start+1)*16);
+   mesh.instanceMatrix.needsUpdate=true;
+  }
+ };
+}
 const bearing=new V(),span=new V();
 let bend=6,bendGoal=6;
-function mechanics(){
- const angle=bend*rad;
- for(const {pivot,col} of wings)pivot.rotation.y=-col*angle;
- for(const dial of dials)dial.rotation.z=6.6*angle;
+motion.guard.pose=()=>{
  const protect=smooth(motion.guard.value);
  for(const {pivot,s} of guards)pivot.rotation.y=s*protect*PI*.5;
+};
+motion.lock.pose=()=>{
  const loose=1-smooth(motion.lock.value);
  for(const {cam,s} of cams)cam.rotation.z=s*loose*PI/2;
  for(const shoe of shoes)shoe.position.y=229-18*loose;
  for(const gate of gateArms)gate.rotation.x=loose*1.08;
+};
+motion.power.pose=()=>{
  const slide=phased(motion.power.value,.24,1)*172;
  const unlock=phased(motion.power.value,0,.24);
  for(const {claw,t} of latches)claw.rotation.z=t*unlock*PI*.51;
  cassette.position.z=slide;
  for(const rod of guides)rod.scale.z=3+slide;
+};
+motion.panel.pose=()=>{
  moduleLift.position.z=-167*smooth(motion.panel.value);
  for(const pin of posts)pin.position.z=-17*phased(motion.panel.value,.05,.45);
+};
+function flex(){
+ const angle=bend*rad;
+ for(const {pivot,col} of wings)pivot.rotation.y=-col*angle;
+ for(const dial of dials)dial.rotation.z=6.6*angle;
  for(const {a,b,link,slide,col} of couplings){
   b.getWorldPosition(bearing);
   link.position.lerpVectors(a.position,bearing,.5);
@@ -987,7 +1150,6 @@ function mechanics(){
   rod.scale.y=span.length();rod.quaternion.setFromUnitVectors(up,span.normalize());
  }
  updateInstances();
- renderer.shadowMap.needsUpdate=true;
 }
 // 柔光棚的地面接触阴影和舞台薄雾。
 const floorMap=texture(512,256,(c,w,h)=>{
@@ -1007,18 +1169,39 @@ const haloMap=texture(128,128,c=>{
 });
 for(const s of signs){
  const color=s<0?0x3980ff:0xff3b77;
+ // A tapered light volume. The view angle controls scattering across its rim.
  const haze=new T.ShaderMaterial({
-  vertexShader:'varying vec2 v; void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  fragmentShader:`varying vec2 v; uniform vec3 tint;uniform float clock;void main(){
-   float a=pow(max(0.,sin(v.x*3.141593)),2.6)*(.13+.34*v.y)*smoothstep(0.,.3,v.y);
-   float ray=.82+.1*sin(v.x*84.+clock)+.08*cos(v.x*34.-clock);
-   gl_FragColor=vec4(tint,a*ray);
-  }`,
-  uniforms:{tint:{value:new T.Color(color)},clock:{value:0}},transparent:true,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide
+  vertexShader:`
+   varying vec3 n,eye;
+   varying vec2 v;
+   void main(){
+    vec4 p=modelViewMatrix*vec4(position,1.);
+    n=normalMatrix*normal; eye=-p.xyz; v=uv;
+    gl_Position=projectionMatrix*p;
+   }`,
+  fragmentShader:`
+   varying vec3 n,eye;
+   varying vec2 v;
+   uniform vec3 tint;
+   uniform float clock;
+   void main(){
+    float depth=abs(dot(normalize(n),normalize(eye)));
+    float edge=smoothstep(0.,.3,depth);
+    float shaft=smoothstep(.0,.48,v.y)*(.11+.35*v.y*v.y);
+    float streaks=.85+.09*sin(v.x*106.814+clock)+.06*cos(v.x*50.265-clock);
+    float mist=.88+.12*sin(v.y*13.+v.x*18.85+clock*.55);
+    float rim=exp(-28.*abs(depth-.48));
+    vec3 light=tint*(depth*streaks*mist+.22*rim)+.09*rim;
+    gl_FragColor=vec4(light,edge*shaft);
+   }`,
+  uniforms:{tint:{value:new T.Color(color)},clock:{value:0}},
+  transparent:true,blending:T.AdditiveBlending,depthWrite:false,side:T.BackSide
  });
- const profile=plane.clone(),pos=profile.attributes.position;
- for(let j=0;j<pos.count;j++)pos.setXYZ(j,pos.getX(j)*(pos.getY(j)>.1?62:1280),(pos.getY(j)-.5)*1680,0);
- const cone=new T.Mesh(profile,haze);cone.position.set(848*s,582,-37);stageFX.add(cone);beams.push(cone);
+ const volume=new T.CylinderGeometry(25,438,1540,48,1,true).translate(0,-770,0);
+ const cone=new T.Mesh(volume,haze);
+ cone.position.set(848*s,582,-37);stageFX.add(cone);beams.push(cone);
+ const mist=new T.Sprite(new T.SpriteMaterial({map:haloMap,color,opacity:.24,transparent:true,depthWrite:false,blending:T.AdditiveBlending}));
+ mist.position.set(893*s,-170,0);mist.scale.set(1130,1640,1);stageFX.add(mist);
  const pool=new T.Mesh(new T.PlaneGeometry(2140,1800),basic(color,{map:haloMap,opacity:.36,transparent:true,blending:T.AdditiveBlending,depthWrite:false}));
  pool.rotation.x=-PI/2;pool.position.set(s*960,-625,0);stageFX.add(pool);
  const head=new T.Mesh(new T.CylinderGeometry(28,32,54,24),darkSteel);
@@ -1051,7 +1234,8 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const rigs=[
  [32,11,0,95,24],[180,0,0,152,24],[0,0,0,152,24],
  [74,25,0,65,29],[12,73,0,140,5],[43,6,0,250,131],[128,11,123,349,-74],
- [62,3,162,375,-151],[37,17,250,0,60],[46,12,99,563,39],[46,3,0,226,54]
+ [62,3,162,375,-151],[37,17,250,0,60],[46,12,99,563,39],[46,3,0,226,54],
+ [18,53,0,130,18],[198,8,0,132,20]
 ];
 const fitPoints=[];
 for(const s of signs)for(const b of signs){
@@ -1064,10 +1248,10 @@ function framing(index){
  const right=new V().crossVectors(up,dir).normalize(),vertical=new V().crossVectors(dir,right);
  const fov=index===7?83:32;
  const slope=Math.tan(fov*rad*.5),height=$('world').clientHeight;
- const space=clamp(1-($('world').clientWidth<600?147:214)/height,.55,.82);
+ const space=clamp(1-($('world').clientWidth<600?193:214)/height,.45,.82);
  const wx=slope*camera.aspect*.914,hy=slope*space;
  let distance=0;
- const points=index>=5?[]:fitPoints;
+ const points=index>=5&&index<=10?[]:fitPoints;
  for(const pt of points){
   const rel=pt.clone().sub(focus);
   const need=Math.max(Math.abs(rel.dot(right))/wx,Math.abs(rel.dot(vertical))/hy);
@@ -1089,7 +1273,8 @@ function inspect(){
  const wide=currentView===10;
  button.hidden=!(flip||front||watch||inside||wide);
  if(button.hidden)return;
- const text=flip?'查看模组背面':front?'返回模组正面':watch?'拔出电源盒查看风扇':inside?'查看风扇与接口':'返回快拆全景';
+ const text=flip?t('Inspect module back','查看模组背面'):front?t('View module front','返回模组正面'):
+  watch?t('Release power box to see fan','拔出电源盒查看风扇'):inside?t('Inspect fan and connectors','查看风扇与接口'):t('Back to power box','返回快拆全景');
  button.innerHTML=icon(flip||front?'orbit':'zoom')+text;
  button.onclick=()=>{
   if(!flip&&!front&&watch)toggle('power',true);
@@ -1116,7 +1301,8 @@ function toView(index,animate=true){
   camera.position.copy(end.focus).addScaledVector(end.dir,end.distance);
   controls.update();return;
  }
- travel={target,begin,dest,initialFOV:camera.fov,finalFOV:end.fov,focus:end.focus,start:performance.now(),duration:index===5?1130:870};
+ const duration=tour?clamp(Math.abs(dest.theta-begin.theta)*460,950,1500):index===5?1130:870;
+ travel={target,begin,dest,initialFOV:camera.fov,finalFOV:end.fov,focus:end.focus,start:performance.now(),duration};
 }
 function moveView(now){
  const {target,begin,dest,focus,start,duration}=travel;
@@ -1128,14 +1314,16 @@ function moveView(now){
  camera.position.setFromSphericalCoords(r,mix(begin.phi,dest.phi),mix(begin.theta,dest.theta)).add(controls.target);
  if(p===1)travel=null;
 }
-controls.addEventListener('start',()=>{travel=null;viewSelected(-1)});
+controls.addEventListener('start',()=>{stopTour();travel=null;viewSelected(-1)});
 viewButtons.forEach((b,i)=>b.onclick=()=>toView(i));
-let standardDPR=1,quality=1;
+let standardDPR=1,motionDPR=1;
 function fit(){
  const w=$('stage').clientWidth,h=$('stage').clientHeight;
- camera.aspect=w/h;camera.updateProjectionMatrix();
+ const twoRows=document.querySelector('.tools').offsetTop>$('brand').offsetHeight;
+ camera.setViewOffset(w,h,0,twoRows?-12:0,w,h);
  standardDPR=Math.min(devicePixelRatio,1.5,Math.sqrt(1340000/(w*h)));
- renderer.setPixelRatio(standardDPR*quality);
+ motionDPR=Math.min(standardDPR,Math.sqrt(435000/(w*h)));
+ renderer.setPixelRatio(standardDPR);
  renderer.setSize(w,h,false);
  if(currentView>=0)toView(currentView,false);
 }
@@ -1151,11 +1339,13 @@ function degreeText(){
  const d=Math.round(bend*10)/10;
  $('degree').textContent=(d>0?'+':'')+d+'°';
 }
-$('angle').oninput=e=>angleSet(e.target.valueAsNumber);
+$('angle').oninput=e=>{stopTour();angleSet(e.target.valueAsNumber)};
 all('.zero').forEach(b=>b.onclick=()=>angleSet(Number(b.dataset.value)));
 function toggle(id,active){
  const m=motion[id];m.goal=+active;
  m.button.setAttribute('aria-checked',active);
+ readState(id,m);
+ inspect();
 }
 for(const [id] of actions){
  const m=motion[id];
@@ -1168,10 +1358,8 @@ for(const [id] of actions){
   if(id==='lock'&&!m.goal&&currentView!==9)toView(9);
   if(id==='guard'&&m.goal&&currentView!==8)toView(8);
   if(id==='fan'&&m.goal&&motion.power.goal&&currentView!==10&&currentView!==5)toView(5);
-  inspect();
  };
 }
-$('fan').title='拔出中脊电源盒，可在快拆微距中观察叶轮';
 $('studio').onclick=()=>lighting(false);
 $('concert').onclick=()=>lighting(true);
 function show(id,preview){
@@ -1180,22 +1368,106 @@ function show(id,preview){
  if(preview&&currentView!==1)toView(1);
 }
 showButtons.forEach((b,i)=>b.onclick=()=>show(i,true));
-$('reset').onclick=()=>{
- for(const [id,,,,initial] of actions)toggle(id,initial);
- angleSet(6);show(0,false);lighting(false);toView(0);
-};
+function resetRig(){
+ for(const [id,initial] of actions)toggle(id,initial);
+ angleSet(6);show(0,false);lighting(false);
+}
+$('reset').onclick=()=>{resetRig();toView(0)};
 $('home').onclick=$('world').ondblclick=()=>toView(0);
 $('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-document.onfullscreenchange=()=>{
+function fullscreenLabel(){
  const open=!!document.fullscreenElement;
- $('full').innerHTML=icon(open?'exit':'full');$('full').title=open?'退出全屏 (F)':'全屏 (F)';
+ $('full').innerHTML=icon(open?'exit':'full');
+ $('full').title=open?t('Exit full screen (F)','退出全屏 (F)'):t('Full screen (F)','全屏 (F)');
+ $('full').setAttribute('aria-label',$('full').title);
+}
+document.onfullscreenchange=fullscreenLabel;
+
+// A single playback clock drives both the camera and the articulated parts.
+const chapters=[
+ ['Curve locks','拼接弧度'],motion.power.name,motion.panel.name,motion.guard.name,motion.lock.name,motion.fan.name,
+ ['Concert Stage','演唱会舞台'],['Reset all','全部复位']
+];
+const cues=[
+ // Chapter, seconds until the next cue, action.
+ [1,1.55,()=>{resetRig();toView(11)}],
+ [1,1.45,()=>angleSet(-10)],
+ [1,1.65,()=>angleSet(10)],
+ [2,1.10,()=>{angleSet(6);toView(5)}],
+ [2,2.12,()=>toggle('power',true)],
+ [3,1.15,()=>{toggle('power',false);toView(6)}],
+ [3,1.82,()=>toggle('panel',true)],
+ [4,1.12,()=>{toggle('panel',false);toView(8)}],
+ [4,1.02,()=>toggle('guard',true)],
+ [4,1.12,()=>toggle('guard',false)],
+ [5,1.03,()=>toView(9)],
+ [5,1.02,()=>toggle('lock',false)],
+ [5,1.15,()=>toggle('lock',true)],
+ [6,1.55,()=>{toView(5);toggle('power',true)}],
+ [6,.97,()=>toView(10)],
+ [6,2.36,()=>toggle('fan',true)],
+ [7,3.95,()=>{toggle('fan',false);toggle('power',false);lighting(true);toView(12)}],
+ [8,1.65,()=>{resetRig();toView(0)}]
+];
+let tour=null;
+function tourLabel(){
+ const playing=!!tour;
+ $('tour').setAttribute('aria-pressed',playing);
+ $('tour').innerHTML=playing?icon('stop')+t('Stop Tour','停止演示'):icon('play')+t('Auto Tour','自动演示');
+ $('tourStatus').hidden=!playing;
+ if(!playing)return;
+ const [chapter]=cues[tour.index];
+ const angle=chapter===1&&Math.abs(bendGoal)===10?(bendGoal<0?t(' · −10° concave',' · −10° 内弧'):t(' · +10° convex',' · +10° 外弧')):'';
+ $('tourStatus').innerHTML='<b>'+chapter+' / '+chapters.length+'</b>'+t(...chapters[chapter-1])+angle;
+}
+function stopTour(){
+ if(!tour)return;
+ tour=null;travel=null;
+ tourLabel();
+}
+function nextCue(){
+ tour.index++;
+ if(tour.index===cues.length){stopTour();return}
+ const [,seconds,run]=cues[tour.index];
+ tour.remaining+=seconds;
+ run();tourLabel();
+}
+$('tour').onclick=()=>{
+ if(tour){stopTour();return}
+ tour={index:-1,remaining:0};
+ nextCue();
 };
+document.addEventListener('click',e=>{
+ if(e.target.closest('.view,.zero,.row,.show,.mode button,#reset,#home,#detail'))stopTour();
+},true);
 addEventListener('keydown',e=>{
  if(e.ctrlKey||e.metaKey||e.altKey)return;
- if(e.key.toLowerCase()==='r')toView(0);
- if(e.key.toLowerCase()==='f')$('full').click();
- if(/^[1-6]$/.test(e.key))toView(Number(e.key)-1);
+ const key=e.key.toLowerCase();
+ if(key==='escape'||key==='r'||/^[1-6]$/.test(key))stopTour();
+ if(key==='r')toView(0);
+ if(key==='f')$('full').click();
+ if(/^[1-6]$/.test(key))toView(Number(key)-1);
 });
+function translateControls(){
+ for(const [id,m] of Object.entries(motion)){
+  m.button.querySelector('.name span').textContent=t(...m.name);
+  readState(id,m);
+ }
+ $('fan').title=t('Release the spine power box to see the impeller.','拔出中脊电源盒，可在快拆微距中观察叶轮。');
+ fullscreenLabel();tourLabel();inspect();
+}
+function language(chinese){
+ zh=chinese;
+ translatePage();translateControls();
+ if(location.protocol==='file:')return;
+ const url=new URL(location.href);
+ if(zh)url.searchParams.set('lang','zh');
+ else url.searchParams.delete('lang');
+ history.replaceState(history.state,'',url);
+}
+$('cn').onclick=()=>language(true);
+$('en').onclick=()=>language(false);
+translateControls();
 function drawAxes(){
  const c=$('axes').getContext('2d'),q=camera.quaternion.clone().invert();
  c.clearRect(0,0,190,190);
@@ -1212,7 +1484,6 @@ function drawAxes(){
  c.fillStyle=concert?'#f7fafc':'#33404e';c.beginPath();c.arc(95,95,6,0,PI*2);c.fill();
 }
 const times={power:1.42,panel:1.02,guard:.77,lock:.76,fan:1.38};
-const verbs={power:['回装中','拔出中'],panel:['吸合中','抽出中'],guard:['收折中','展开中'],lock:['松开中','锁紧中'],fan:['减速中','启动中']};
 // 前罩在不透光的模组背面始终不可见。远处使用灯芯本身，近观时显示折射棱镜。
 const optics=[],lenses=[],slats=[];
 for(const b of batches.values()){
@@ -1231,39 +1502,43 @@ function opticalLOD(){
  for(const m of lenses)m.visible=z>68&&dist<1850;
  $('stage').classList.toggle('tight',dist<2330);
 }
-const rotorGroups=Array.from(batches.values()).filter(b=>b.items.some(item=>item.parent===impeller));
+const mechanisms=Object.entries(motion);
+let shadowAge=0;
 function advance(dt){
- let moved=false;
- if(bend!==bendGoal){
+ const bending=bend!==bendGoal;
+ let moved=bending;
+ if(bending){
   bend=T.MathUtils.damp(bend,bendGoal,8.3,dt);
   if(Math.abs(bendGoal-bend)<.012)bend=bendGoal;
-  degreeText();moved=true;
+  degreeText();
  }
- for(const [id,m] of Object.entries(motion)){
+ for(const [id,m] of mechanisms){
   if(m.value===m.goal)continue;
   m.value=clamp(m.value+(m.goal?1:-1)*dt/times[id],0,1);
-  let title=verbs[id][m.goal];
-  if(id==='power'&&m.value<.24)title=m.goal?'解锁中':'锁定中';
-  if(m.value===m.goal)title=m.goal?m.on:m.off;
-  if(m.read.textContent!==title)m.read.textContent=title;
-  if(id!=='fan')moved=true;
+  readState(id,m);
+  if(id==='fan')continue;
+  m.pose();
+  if(!bending)m.update();
+  moved=true;
  }
  if(motion.fan.value>0){
   impeller.rotation.z=(impeller.rotation.z-8.6*dt*smooth(motion.fan.value))%(2*PI);
-  if(!moved){
-   impeller.updateMatrixWorld(true);
-   for(const b of rotorGroups){
-    b.items.forEach(({parent,matrix},i)=>{
-     if(parent===impeller)b.mesh.setMatrixAt(i,instanceMatrix.multiplyMatrices(impeller.matrixWorld,matrix));
-    });
-    b.mesh.instanceMatrix.needsUpdate=true;
-   }
-  }
+  if(!bending)motion.fan.update();
  }
- if(moved)mechanics();
+ if(bending)flex();
+ // The 2K shadow pass follows the hardware at 15 Hz and at every settled pose.
+ shadowAge+=dt;
+ if(moved&&(shadowAge>=1/15||bend===bendGoal&&mechanisms.every(([id,m])=>id==='fan'||m.value===m.goal))){
+  renderer.shadowMap.needsUpdate=true;
+  shadowAge=0;
+ }
+ return moved;
 }
-angleSet(6);mechanics();fit();
-let previous=0,period=0,frames=0,elapsed=0;
+angleSet(6);
+for(const [id,m] of mechanisms)if(id!=='fan')m.pose();
+flex();fit();
+renderer.shadowMap.needsUpdate=true;
+let previous=0,period=0,frames=0,elapsed=0,lastMove=-1;
 const depthOnly=new T.MeshBasicMaterial({colorWrite:false});
 // 展示首帧之前，用紧凑视口预热近景的深度、折射及舞台灯光着色器。
 renderer.setSize(96,64,false);
@@ -1275,9 +1550,9 @@ renderer.render(scene,camera);
 scene.overrideMaterial=null;
 renderer.render(opticalScene,camera);
 fit();
+renderer.render(opticalScene,camera);
 function renderRig(){
- const close=controls.getDistance()<2350;
- if(close){
+ if(camera.position.z>=0||renderer.shadowMap.needsUpdate){
   scene.overrideMaterial=depthOnly;
   stageFX.visible=false;shade.visible=false;
   renderer.render(scene,camera);
@@ -1299,27 +1574,31 @@ function renderRig(){
 function tick(now){
  const dt=previous?Math.min((now-previous)/1000,.18):0;
  previous=now;elapsed+=dt;
- advance(dt);
+ if(tour){
+  tour.remaining-=dt;
+  if(tour.remaining<=0)nextCue();
+ }
+ const moving=advance(dt);
  if(travel)moveView(now);
- controls.update();
+ const orbiting=controls.update();
+ if(moving||orbiting||travel)lastMove=elapsed;
+ const dpr=elapsed-lastMove<.25||motion.fan.value>0&&motion.power.value>0?motionDPR:standardDPR;
+ if(renderer.getPixelRatio()!==dpr)renderer.setPixelRatio(dpr);
  led.uniforms.seconds.value=elapsed;
  if(concert){
   beams.forEach((beam,i)=>{
-   beam.rotation.z=(i?1:-1)*(.035+.145*Math.sin(elapsed*.73+i));
+   beam.rotation.z=(i?1:-1)*(-.035+.123*Math.sin(elapsed*.73+i));
+   beam.rotation.x=.085*Math.cos(elapsed*.57+i);
    beam.material.uniforms.clock.value=elapsed;
   });
   fill.intensity=2.15+.55*Math.sin(elapsed*1.13);
  }
  opticalLOD();drawAxes();renderRig();
- if(!period){$('loading').hidden=true;period=performance.now()}
- frames++;
+ if(!period){$('loading').hidden=true;$('tour').disabled=false;period=now}
+ else frames++;
  if(now-period>=1000){
   const rate=frames*1000/(now-period);
   $('fps').textContent=Math.round(rate)+' FPS';
-  if(!travel&&!document.hidden&&now-period<1500){
-   const next=clamp(quality+(rate<24?-.13:rate<31?-.08:rate>47?.08:0),.71,1);
-   if(next!==quality){quality=next;renderer.setPixelRatio(standardDPR*quality)}
-  }
   frames=0;period=now;
  }
  requestAnimationFrame(tick);

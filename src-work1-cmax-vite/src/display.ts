@@ -1,5 +1,6 @@
 import * as T from 'three'
 import { canvas } from './solids'
+import {language,t} from './locale'
 
 import waveUrl from './Lightwaves.webp?inline'
 
@@ -26,7 +27,7 @@ function drawReport(c:CanvasRenderingContext2D,wall:boolean,lux:number,time:numb
   c.font='26px monospace'
   c.fillText(wall?'2560 × 1440 mm     4 × 3':'640 × 480 × 70 mm',68,163)
   c.fillText('CHIPSHOW',w-202,103)
-  const series=[['WIDTH',wall?'2560':'640','mm'],['HEIGHT',wall?'1440':'480','mm'],['AMBIENT',String(lux),'lx']]
+  const series=[[t('WIDTH'),wall?'2560':'640','mm'],[t('HEIGHT'),wall?'1440':'480','mm'],[t('AMBIENT'),String(lux),'lx']]
   series.forEach(([key,value,unit],i)=>{
     const x=70+i*(w-84)/3
     c.font='23px monospace'
@@ -52,7 +53,7 @@ function drawReport(c:CanvasRenderingContext2D,wall:boolean,lux:number,time:numb
   }
   c.fillStyle='#89b2cd'
   c.font='24px monospace'
-  c.fillText('DISPLAY RATIO   '+(wall?'16 : 9':'4 : 3'),66,h-44)
+  c.fillText(t('DISPLAY RATIO')+'   '+(wall?'16 : 9':'4 : 3'),66,h-44)
 }
 
 const vertex=`
@@ -154,11 +155,12 @@ export function display() {
     screen.renderOrder=-2
     return screen
   }
-  let last=-1,previousLux=-1,previousWall=false
+  let last=-1,previousLux=-1,previousWall=false,previousLanguage=language
   function update(t:number) {
     u.time.value=t
     const wall=u.wall.value>.5
-    if(u.content.value!==2 || (t-last<.083 && previousLux===u.illumination.value && previousWall===wall)) return
+    if(u.content.value!==2 || (t-last<.083 && previousLux===u.illumination.value && previousWall===wall && previousLanguage===language)) return
+    previousLanguage=language
     previousLux=u.illumination.value
     previousWall=wall
     drawReport(reportCtx,wall,u.illumination.value,t)

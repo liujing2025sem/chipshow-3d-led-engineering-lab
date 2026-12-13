@@ -1,4 +1,8 @@
 const drawings:Record<string,string>={
+  play:'<path d="M7 4.8a1 1 0 0 1 1.53-.85l11.4 7.2a1 1 0 0 1 0 1.7l-11.4 7.2A1 1 0 0 1 7 19.2z" fill="currentColor" stroke="none"/>',
+  stop:'<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/>',
+  left:'<path d="M20 12H4m7-7-7 7 7 7"/>',
+  external:'<path d="M5 19 19 5M6 5h13v13"/>',
   pair:'<path d="M13 5 3 3v15l10 2zM16 6l5-1v14l-5 1"/>',
   cabinet:'<path d="M4 4h14l3 2v14H6l-3-2V4Z M3 4l3 2h15M6 6v14"/>',
   wall:'<rect x="2" y="4" width="20" height="16" rx="1.5"/><path d="M7 4v16m5-16v16m5-16v16M2 9.33h20M2 14.66h20"/>',
