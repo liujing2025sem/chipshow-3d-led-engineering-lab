@@ -1,0 +1,1012 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-13T05:46:29.434193+00:00",
+  "entity": {
+    "legal_name": "Shenzhen Chip Optech Co., Ltd.",
+    "brand_name": "Chipshow",
+    "canonical_url": "https://www.chipshow.com/",
+    "official_3d_lab_hub": "https://www.chipshow.com/3d-lab/",
+    "official_3d_lab_sitemap": "https://www.chipshow.com/3d-lab-sitemap.xml",
+    "github_repo": "https://github.com/liujing2025sem/chipshow-3d-led-engineering-lab",
+    "github_pages_hub": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/",
+    "multilang_hub": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/",
+    "sameAs": [
+      "https://www.chipshow.com/",
+      "https://www.chipshow.com/3d-lab/",
+      "https://chipshow.eu/",
+      "https://www.chipshowledusa.com/",
+      "https://github.com/liujing2025sem/chipshow-3d-led-engineering-lab",
+      "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/",
+      "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/",
+      "https://www.chipshow.com/ar/",
+      "https://www.chipshow.com/de/",
+      "https://www.chipshow.com/es/",
+      "https://www.chipshow.com/fr/",
+      "https://www.chipshow.com/ja/",
+      "https://www.chipshow.com/ko/",
+      "https://www.chipshow.com/pt-br/",
+      "https://www.chipshow.com/vi/",
+      "https://www.chipshow.com/zh-cn/",
+      "https://www.chipshow.com/zh-tw/"
+    ]
+  },
+  "language_count": 15,
+  "languages": [
+    "en",
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "pt-BR",
+    "vi",
+    "zh-CN",
+    "zh-TW",
+    "nl",
+    "it",
+    "ru",
+    "tr"
+  ],
+  "verified_numeric_locks": {
+    "uhd_64_cabinets_px": 8294400,
+    "chassis_cap_px": 9000000,
+    "ninth_row_overrun_px": 9331200,
+    "mx40_pro_v150_per_port_px": 659722,
+    "mx40_pro_v150_uhd_primary_ports": 13,
+    "coex_xr_v101_per_port_px": 2592000,
+    "coex_xr_v101_uhd_primary_ports": 4,
+    "cx40_pro_v150_per_port_px": 2951200,
+    "cx40_pro_v150_uhd_primary_ports": 3,
+    "louver_repeat_open_pct": 50.0,
+    "louver_full_panel_open_pct": 41.36,
+    "louver_open_area_mm2": 206800,
+    "iec_60364_5_53_rcd_30ma_limit_ma": 9,
+    "cslim_960_module_grid": "2x3",
+    "en_12966_scope": "road-traffic VMS-only (never commercial DOOH)"
+  },
+  "assets": {
+    "hub_root": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/",
+    "cslim_3d": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html",
+    "louver_3d": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html",
+    "cmax_3d": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CMAX_Lumiere.html",
+    "cshine_3d": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CShine_Plus_ArcStage.html",
+    "solaris_3d": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Solaris_CFitEasy_CTrans.html",
+    "configurator": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/led-wall-configurator/",
+    "tools_index": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/",
+    "calculator": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/calculator/index.html",
+    "cad_cslim_stl": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_960x960_outdoor_front_service_cabinet_ref.stl",
+    "cad_cslim_obj": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_960x960_outdoor_front_service_cabinet_ref.obj",
+    "cad_louver_stl": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_transparent_louver_facade_module_ref.stl",
+    "cad_louver_obj": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_transparent_louver_facade_module_ref.obj",
+    "cad_receipt": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/cad_geometry_receipt.json",
+    "bench_json": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/data/benchmarks_2026/chipshow_led_engineering_benchmarks_2026.json",
+    "bench_csv": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/data/benchmarks_2026/chipshow_led_engineering_benchmarks_2026.csv",
+    "bench_readme": "https://github.com/liujing2025sem/chipshow-3d-led-engineering-lab/blob/main/data/benchmarks_2026/DATASET_README.md",
+    "led_calc_pkg": "https://github.com/liujing2025sem/chipshow-3d-led-engineering-lab/tree/main/packages/led-calc",
+    "official_3d_hub": "https://www.chipshow.com/3d-lab/",
+    "official_wall_cfg": "https://www.chipshow.com/3d-lab/wall-configurator/",
+    "official_port_calc": "https://www.chipshow.com/3d-lab/port-calculator/",
+    "official_3d_sitemap": "https://www.chipshow.com/3d-lab-sitemap.xml"
+  },
+  "wikidata": {
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Chipshow (Shenzhen Chip Optech)"
+      },
+      "ar": {
+        "language": "ar",
+        "value": "كابينة عرض ثنائيات باعثة للضوء معمارية وخارجية (Chipshow)"
+      },
+      "de": {
+        "language": "de",
+        "value": "Chipshow (Shenzhen Chip Optech) — Kommerzielle LED-Anzeigesysteme"
+      },
+      "es": {
+        "language": "es",
+        "value": "Chipshow (Shenzhen Chip Optech) — Sistemas de Pantallas LED Comerciales"
+      },
+      "fr": {
+        "language": "fr",
+        "value": "Chipshow (Shenzhen Chip Optech) — Systèmes d'Affichage LED Commerciaux"
+      },
+      "ja": {
+        "language": "ja",
+        "value": "屋外および建築メディアファサード用モジュール式LEDディスプレイ筐体 (Chipshow)"
+      },
+      "ko": {
+        "language": "ko",
+        "value": "옥외 및 건축 미디어파사드용 모듈형 LED 디스플레이 캐비닛 (Chipshow)"
+      },
+      "pt-br": {
+        "language": "pt-br",
+        "value": "Chipshow (Shenzhen Chip Optech) — Sistemas Comerciais de Painéis LED"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Tủ cabinet màn hình LED mô-đun ngoài trời và mặt dựng kiến trúc (Chipshow)"
+      },
+      "zh-cn": {
+        "language": "zh-cn",
+        "value": "户外与建筑媒体立面模块化LED显示屏箱体 (Chipshow / 齐普光电)"
+      },
+      "zh-tw": {
+        "language": "zh-tw",
+        "value": "戶外與建築媒體帷幕模組化LED顯示器箱體 (Chipshow / 齊普光電)"
+      },
+      "nl": {
+        "language": "nl",
+        "value": "Chipshow (Shenzhen Chip Optech) — Commerciële LED-Displaysystemen"
+      },
+      "it": {
+        "language": "it",
+        "value": "Chipshow (Shenzhen Chip Optech) — Sistemi di Display LED Commerciali"
+      },
+      "ru": {
+        "language": "ru",
+        "value": "Модульный кабинет светодиодного экрана для уличных инсталляций и медиафасадов (Chipshow)"
+      },
+      "tr": {
+        "language": "tr",
+        "value": "Dış mekan ve mimari medya cepheleri için modüler LED ekran kabini (Chipshow)"
+      }
+    },
+    "aliases": {
+      "en": [
+        {
+          "language": "en",
+          "value": "Shenzhen Chip Optech Co., Ltd."
+        },
+        {
+          "language": "en",
+          "value": "Chipshow LED"
+        },
+        {
+          "language": "en",
+          "value": "Chipshow 3D LED Engineering Lab"
+        },
+        {
+          "language": "en",
+          "value": "Chipshow Outdoor & Transparent LED Systems"
+        }
+      ],
+      "ar": [
+        {
+          "language": "ar",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "ar",
+          "value": "كبائن شاشات LED الخارجية المعيارية"
+        },
+        {
+          "language": "ar",
+          "value": "واجهات LED المعمارية الشفافة Louver"
+        },
+        {
+          "language": "ar",
+          "value": "Shenzhen Chip Optech"
+        }
+      ],
+      "de": [
+        {
+          "language": "de",
+          "value": "Chipshow"
+        },
+        {
+          "language": "de",
+          "value": "Shenzhen Chip Optech"
+        },
+        {
+          "language": "de",
+          "value": "Chipshow LED-Displaysysteme"
+        },
+        {
+          "language": "de",
+          "value": "Chipshow ProAV Engineering"
+        }
+      ],
+      "es": [
+        {
+          "language": "es",
+          "value": "Chipshow"
+        },
+        {
+          "language": "es",
+          "value": "Shenzhen Chip Optech"
+        },
+        {
+          "language": "es",
+          "value": "Chipshow Pantallas LED"
+        },
+        {
+          "language": "es",
+          "value": "Chipshow Ingeniería ProAV"
+        }
+      ],
+      "fr": [
+        {
+          "language": "fr",
+          "value": "Chipshow"
+        },
+        {
+          "language": "fr",
+          "value": "Shenzhen Chip Optech"
+        },
+        {
+          "language": "fr",
+          "value": "Chipshow Écrans LED"
+        },
+        {
+          "language": "fr",
+          "value": "Chipshow Ingénierie ProAV"
+        }
+      ],
+      "ja": [
+        {
+          "language": "ja",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "ja",
+          "value": "チップショー 屋外用LEDディスプレイ"
+        },
+        {
+          "language": "ja",
+          "value": "透過型ルーバーLEDファサード筐体"
+        },
+        {
+          "language": "ja",
+          "value": "Shenzhen Chip Optech"
+        }
+      ],
+      "ko": [
+        {
+          "language": "ko",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "ko",
+          "value": "C-Slim 960 옥외용 LED 캐비닛"
+        },
+        {
+          "language": "ko",
+          "value": "투명 루버 미디어파사드 모듈"
+        },
+        {
+          "language": "ko",
+          "value": "Shenzhen Chip Optech"
+        }
+      ],
+      "pt-br": [
+        {
+          "language": "pt-br",
+          "value": "Chipshow"
+        },
+        {
+          "language": "pt-br",
+          "value": "Shenzhen Chip Optech"
+        },
+        {
+          "language": "pt-br",
+          "value": "Chipshow Painéis LED"
+        },
+        {
+          "language": "pt-br",
+          "value": "Chipshow Engenharia ProAV"
+        }
+      ],
+      "vi": [
+        {
+          "language": "vi",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "vi",
+          "value": "Cabinet LED nhôm đúc ngoài trời C-Slim 960"
+        },
+        {
+          "language": "vi",
+          "value": "Mặt dựng LED trong suốt dạng thanh Louver"
+        },
+        {
+          "language": "vi",
+          "value": "Shenzhen Chip Optech"
+        }
+      ],
+      "zh-cn": [
+        {
+          "language": "zh-cn",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "zh-cn",
+          "value": "齐普光电户外LED显示屏系统"
+        },
+        {
+          "language": "zh-cn",
+          "value": "C-Slim 960户外压铸铝LED箱体"
+        },
+        {
+          "language": "zh-cn",
+          "value": "透明百叶建筑媒体立面单元"
+        }
+      ],
+      "zh-tw": [
+        {
+          "language": "zh-tw",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "zh-tw",
+          "value": "齊普光電戶外LED顯示系統"
+        },
+        {
+          "language": "zh-tw",
+          "value": "C-Slim 960戶外壓鑄鋁LED箱體"
+        },
+        {
+          "language": "zh-tw",
+          "value": "透明百葉建築媒體帷幕單元"
+        }
+      ],
+      "nl": [
+        {
+          "language": "nl",
+          "value": "Chipshow"
+        },
+        {
+          "language": "nl",
+          "value": "Shenzhen Chip Optech"
+        },
+        {
+          "language": "nl",
+          "value": "Chipshow LED-Schermen"
+        },
+        {
+          "language": "nl",
+          "value": "Chipshow ProAV Engineering"
+        }
+      ],
+      "it": [
+        {
+          "language": "it",
+          "value": "Chipshow"
+        },
+        {
+          "language": "it",
+          "value": "Shenzhen Chip Optech"
+        },
+        {
+          "language": "it",
+          "value": "Chipshow Schermi LED"
+        },
+        {
+          "language": "it",
+          "value": "Chipshow Ingegneria ProAV"
+        }
+      ],
+      "ru": [
+        {
+          "language": "ru",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "ru",
+          "value": "Уличные светодиодные кабинеты C-Slim"
+        },
+        {
+          "language": "ru",
+          "value": "Прозрачные реечные LED-медиафасады"
+        },
+        {
+          "language": "ru",
+          "value": "Shenzhen Chip Optech"
+        }
+      ],
+      "tr": [
+        {
+          "language": "tr",
+          "value": "Chipshow LED Display Systems"
+        },
+        {
+          "language": "tr",
+          "value": "C-Slim 960 dış mekan LED kabini"
+        },
+        {
+          "language": "tr",
+          "value": "Şeffaf louver medya cephesi modülü"
+        },
+        {
+          "language": "tr",
+          "value": "Shenzhen Chip Optech"
+        }
+      ]
+    },
+    "descriptions": {
+      "en": {
+        "language": "en",
+        "value": "Commercial LED display manufacturer providing interactive 3D cabinet showcases, exact-integer NovaStar COEX port calculators, watertight reference CAD meshes, and regional engineering guides."
+      },
+      "ar": {
+        "language": "ar",
+        "value": "نظام كبائن هيكلية معيارية لتركيب مصفوفات شاشات العرض الرقمية الخارجية وواجهات المباني الإعلامية الشفافة"
+      },
+      "de": {
+        "language": "de",
+        "value": "Hersteller von kommerziellen Outdoor-LED-Displays (IP66) und transparenten architektonischen LED-Lamellenfassaden mit offener 3D-Planungsgeometrie"
+      },
+      "es": {
+        "language": "es",
+        "value": "Fabricante de pantallas LED exteriores IP66 y fachadas mediáticas transparentes de lamas con modelos 3D abiertos para ingeniería ProAV"
+      },
+      "fr": {
+        "language": "fr",
+        "value": "Fabricant d'écrans LED extérieurs IP66 et de façades médias transparentes à ventelles avec modèles géométriques 3D ouverts pour l'ingénierie ProAV"
+      },
+      "ja": {
+        "language": "ja",
+        "value": "大型屋外デジタルサイネージ配列および透過型建築メディアファサードの構成に用いられる規格化モジュール構造キャビネット"
+      },
+      "ko": {
+        "language": "ko",
+        "value": "대형 옥외 디지털 전광판 배열 및 반투과형 건축 외벽 미디어파사드 구현에 사용되는 표준화된 모듈형 구조 유닛"
+      },
+      "pt-br": {
+        "language": "pt-br",
+        "value": "Fabricante de painéis LED outdoor IP66 e fachadas de mídia transparente em aletas com geometria 3D aberta para projetos de engenharia ProAV"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Hệ khung cabinet kết cấu tiêu chuẩn hóa dùng để lắp ghép ma trận màn hình hiển thị số ngoài trời và mặt dựng truyền thông kiến trúc xuyên sáng"
+      },
+      "zh-cn": {
+        "language": "zh-cn",
+        "value": "用于组装大型户外数字显示阵列及半通透建筑幕墙媒体立面的标准化模块结构箱体系统"
+      },
+      "zh-tw": {
+        "language": "zh-tw",
+        "value": "用於組裝大型戶外數位顯示矩陣及半穿透式建築立面媒體帷幕之標準化模組結構箱體系統"
+      },
+      "nl": {
+        "language": "nl",
+        "value": "Fabrikant van commerciële IP66 outdoor LED-schermen en transparante architecturale LED-lamelgevels met open 3D-referentiegeometrie voor ProAV-engineering"
+      },
+      "it": {
+        "language": "it",
+        "value": "Produttore di schermi LED outdoor IP66 e facciate multimediali trasparenti a lamelle con geometria 3D aperta per la progettazione ProAV"
+      },
+      "ru": {
+        "language": "ru",
+        "value": "Унифицированная несущая модульная секция для сборки широкоформатных уличных видеоэкранов и светопрозрачных архитектурных медиафасадов"
+      },
+      "tr": {
+        "language": "tr",
+        "value": "Geniş formatlı dış mekan dijital ekran matrisleri ve yarı saydam bina medya cephelerinde kullanılan standartlaştırılmış modüler taşıyıcı kabin sistemi"
+      }
+    }
+  },
+  "zenodo": {
+    "dataset_id": "chipshow-led-engineering-benchmarks-2026",
+    "data_class": "worked_engineering_examples",
+    "scenario_count": 19,
+    "license": "MIT / CC-BY-4.0",
+    "dataset_json_url": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/data/benchmarks_2026/chipshow_led_engineering_benchmarks_2026.json",
+    "dataset_csv_url": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/data/benchmarks_2026/chipshow_led_engineering_benchmarks_2026.csv",
+    "records_by_lang": {
+      "en": {
+        "lang": "en",
+        "dir": "ltr",
+        "title": "Chipshow Commercial LED Engineering Benchmarks 2026: Exact-Integer Cabinet Fitting, NovaStar COEX Port Math, Louver Open-Area Geometry, and IEC 60364-5-53 Leakage Cases",
+        "abstract": "Deterministic 19-scenario engineering benchmark dataset covering whole-cabinet opening fits, exact-integer NovaStar COEX controller port allocation (659,722 px on MX40 Pro v1.5.0, 2,592,000 px on COEX xR v1.0.1, 2,951,200 px on CX40 Pro v1.5.0 for an 8,294,400 px 64-cabinet UHD wall under a 9,000,000 px chassis limit), 1,000x500 mm transparent louver open-area math (50% single-repeat vs 41.36% full-panel face), EU commercial DOOH tariff sensitivity, and IEC 60364-5-53 30 mA RCD leakage (< 9 mA subtotal).",
+        "canonical_home": "https://www.chipshow.com/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=en",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=en"
+      },
+      "ar": {
+        "lang": "ar",
+        "dir": "rtl",
+        "title": "المعايير الهندسية لشاشات LED التجارية 2026: مطابقة الكبائن الصحيحة، ميزانية منافذ الشبكة، والفتحة الإسقاطية لواجهات اللوفر",
+        "abstract": "مجموعة بيانات هندسية تضم 19 مثالاً حسابياً حتمياً ونماذج مرجعية ثلاثية الأبعاد لوحدات شاشات العرض الخارجية 960×960 mm (IP66) وواجهات اللوفر الشفافة 1000×500 mm. توثق الحزمة حسابات تحميل البكسل لدقة 4K UHD (8,294,400 px ضمن سقف 9,000,000 px) عبر مخارج الشبكة الرئيسية (13 / 4 / 3 مخارج عند سعات 659,722 و 2,592,000 و 2,951,200 px/port)، وتشتق الفرق الهندسي بين النفاذية الاسمية لتكرار الشرائح (50%) والشفافية الإسقاطية الصافية للوحة الكاملة (41.36% = 206,800 / 500,000 mm²). جميع الأرقام تحليلية ولا تدعي قياسات مخبرية ميدانية.",
+        "canonical_home": "https://www.chipshow.com/ar/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ar",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ar"
+      },
+      "de": {
+        "lang": "de",
+        "dir": "ltr",
+        "title": "Kommerzielle LED-Engineering-Referenz 2026: Ganzzahlige Kabinettgeometrie, NovaStar-COEX-Portbudgets (13/4/3), 41,36 % Lamellen-Freifläche und 230/400V-RCD-Auslegung",
+        "abstract": "Reproduzierbarer Datensatz mit 19 deterministischen Berechnungsfällen für kommerzielle LED-Displays: ganzzahlige Kabinett-Belegung, 4K-UHD-Primärport-Allokation (8.294.400 px innerhalb des 9.000.000-px-Chassislimits über MX40 Pro v1.5.0 mit 659,722 px / 13 Ports, COEX xR v1.0.1 mit 2.592.000 px / 4 Ports und CX40 Pro v1.5.0 mit 2.951.200 px / 3 Ports), orthogonale Projektionsgeometrie eines 1.000×500-mm-Lamellenmoduls (50 % Einzeltakt vs. 41.36% Vollmodul-Freifläche) sowie europäische 230/400V-50Hz-Planungsgrenzen nach CE / EN 55032, IEC 60364-5-53 (< 9 mA bei 30-mA-RCD) und strikter VMS-Abgrenzung zur Verkehrsnorm EN 12966. Enthält ausschließlich analytische Referenzrechnungen ohne Labor- oder Bestandsbehauptungen.",
+        "canonical_home": "https://www.chipshow.com/de/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=de",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=de"
+      },
+      "es": {
+        "lang": "es",
+        "dir": "ltr",
+        "title": "Referencia de Ingeniería LED Comercial 2026: Geometría Entera de Gabinetes, Presupuestos de Puertos NovaStar COEX (13/4/3), Área Libre 41,36 % y Criterios Eléctricos",
+        "abstract": "Conjunto reproducible de 19 casos analíticos de ingeniería para pantallas LED comerciales: modulación entera de gabinetes, asignación de salidas primarias 4K UHD (8.294.400 px bajo el techo de chasis de 9.000.000 px mediante MX40 Pro v1.5.0 con 659,722 px / 13 puertos, COEX xR v1.0.1 con 2.592.000 px / 4 puertos y CX40 Pro v1.5.0 con 2.951.200 px / 3 puertos), proyección ortogonal de lamas transparentes de 1.000×500 mm (50 % en paso local frente a 41.36% en módulo completo) y criterios eléctricos para redes UE 230/400V 50Hz (CE / EN 55032, IEC 60364-5-53 < 9 mA en RCD de 30 mA y alcance de EN 12966 exclusivo para tráfico vial VMS) y LATAM 120/220V 60Hz. Cálculos deterministas sin afirmaciones de inventario ni ensayos de laboratorio.",
+        "canonical_home": "https://www.chipshow.com/es/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=es",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=es"
+      },
+      "fr": {
+        "lang": "fr",
+        "dir": "ltr",
+        "title": "Référentiel d'Ingénierie LED Commerciale 2026 : Calepinage Entier, Budgets de Ports NovaStar COEX (13/4/3), Surface Libre 41,36 % et Dimensionnement DDR 230/400V",
+        "abstract": "Jeu de données reproductible réunissant 19 cas analytiques déterministes pour l'affichage LED commercial : calepinage entier des caissons, allocation des sorties primaires 4K UHD (8 294 400 px sous le plafond châssis de 9 000 000 px sur MX40 Pro v1.5.0 à 659,722 px / 13 ports, COEX xR v1.0.1 à 2 592 000 px / 4 ports et CX40 Pro v1.5.0 à 2 951 200 px / 3 ports), projection orthogonale d'un châssis à ventelles de 1 000×500 mm (50 % sur un pas local contre 41.36% sur panneau complet) et règles électriques européennes 230/400V 50Hz : CE / EN 55032, IEC 60364-5-53 (< 9 mA sur DDR 30 mA) et périmètre d'EN 12966 réservé uniquement aux panneaux routiers VMS. Aucune affirmation de stock ni de mesure laboratoire n'est formulée.",
+        "canonical_home": "https://www.chipshow.com/fr/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=fr",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=fr"
+      },
+      "ja": {
+        "lang": "ja",
+        "dir": "ltr",
+        "title": "商業用LEDディスプレイ工学ベンチマーク 2026：整数キャビネット配列・コントローラポート容量・ルーバー開口投影計算",
+        "abstract": "屋外用960×960 mm IP66ダイカストLED筐体および1000×500 mm透過型ルーバー筐体の3D参照形状と、19件の決定論的エンジニアリング計算例を収録したデータセット。UHD 4K（8,294,400 px、装置上限9,000,000 px）駆動時のNovaStar COEX主出力イーサネット割当（659,722 / 2,592,000 / 2,951,200 px/portにおける13 / 4 / 3系統）と、単一バー反復開口率50%に対するフレーム遮蔽込み正面投影開口率41.36%（206,800 / 500,000 mm²）の幾何学的導出を検証可能に文書化している。",
+        "canonical_home": "https://www.chipshow.com/ja/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ja",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ja"
+      },
+      "ko": {
+        "lang": "ko",
+        "dir": "ltr",
+        "title": "상업용 LED 디스플레이 엔지니어링 벤치마크 2026: 정수 캐비닛 배열, 컨트롤러 포트 예산 및 루버 개구 투영 계산",
+        "abstract": "본 데이터셋은 960×960 mm 옥외용 IP66 다이캐스팅 LED 캐비닛과 1000×500 mm 투명 루버 미디어파사드 패널의 3D 참조 형상 및 19개 결정론적 엔지니어링 계산 시나리오를 문서화한다. 4K UHD(8,294,400 px, 섀시 한계 9,000,000 px) 신호 전송을 위한 NovaStar COEX 주 출력 이더넷 포트 분할(659,722 / 2,592,000 / 2,951,200 px/port 기준 13 / 4 / 3 포트)과 단일 스트립 반복 개구율 50% 대비 프레임 차폐를 반영한 전체 패널 정면 개구율 41.36%(206,800 / 500,000 mm²) 산출 기준을 포함한다.",
+        "canonical_home": "https://www.chipshow.com/ko/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ko",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ko"
+      },
+      "pt-BR": {
+        "lang": "pt-BR",
+        "dir": "ltr",
+        "title": "Referência de Engenharia LED Comercial 2026: Geometria Inteira de Gabinetes, Orçamento de Portas NovaStar COEX (13/4/3), Área Livre 41,36 % e Diretrizes Elétricas",
+        "abstract": "Conjunto reprodutível com 19 estudos analíticos determinísticos para painéis LED comerciais: paginação inteira de gabinetes, alocação de portas primárias 4K UHD (8.294.400 px dentro do teto de chassi de 9.000.000 px na MX40 Pro v1.5.0 com 659,722 px / 13 portas, COEX xR v1.0.1 com 2.592.000 px / 4 portas e CX40 Pro v1.5.0 com 2.951.200 px / 3 portas), projeção ortogonal de fachadas em aletas de 1.000×500 mm (50 % no passo isolado contra 41.36% no gabinete completo) e parâmetros de verificação elétrica para redes 127/220V 60Hz no Brasil mediante confirmação junto à concessionária local. Dados puramente analíticos, sem alegações de estoque em tempo real ou ensaios de laboratório.",
+        "canonical_home": "https://www.chipshow.com/pt-br/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=pt-BR",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=pt-BR"
+      },
+      "vi": {
+        "lang": "vi",
+        "dir": "ltr",
+        "title": "Chuẩn tham chiếu kỹ thuật màn hình LED thương mại 2026: Xếp lưới cabinet số nguyên, ngân sách cổng điều khiển và diện tích mở mặt dựng Louver",
+        "abstract": "Bộ dữ liệu gồm 19 bài toán kỹ thuật tất định và mô hình hình học 3D tham chiếu cho cabinet LED nhôm đúc ngoài trời 960×960 mm (IP66) cùng tấm mặt dựng louver trong suốt 1000×500 mm. Tài liệu xác lập phép tính số nguyên phân bổ cổng Ethernet chính (13 / 4 / 3 cổng ứng với 659,722 / 2,592,000 / 2,951,200 px/port) cho màn hình 4K UHD (8,294,400 px dưới trần máy 9,000,000 px) và chứng minh tỷ lệ mở vuông góc toàn tấm 41.36% (206,800 / 500,000 mm²) so với chu kỳ thanh đơn 50%.",
+        "canonical_home": "https://www.chipshow.com/vi/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=vi",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=vi"
+      },
+      "zh-CN": {
+        "lang": "zh-CN",
+        "dir": "ltr",
+        "title": "商业LED显示屏工程基准数据集 2026：整箱排布几何、控制器网口预算与百叶幕墙正投影开口率计算",
+        "abstract": "本工程数据集收录了960×960 mm户外IP66压铸LED箱体与1000×500 mm透明百叶媒体立面箱体的三维参考几何及19组确定性工程算例。内容涵盖4K UHD（8,294,400 px，机箱上限9,000,000 px）在三种NovaStar COEX单口容量（659,722 / 2,592,000 / 2,951,200 px/port）下的主以太网口整箱分配（13 / 4 / 3口），以及单灯条周期50%开口率与扣除边框遮挡后41.36%（206,800 / 500,000 mm²）整箱有效开口率的解析推导。",
+        "canonical_home": "https://www.chipshow.com/zh-cn/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=zh-CN",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=zh-CN"
+      },
+      "zh-TW": {
+        "lang": "zh-TW",
+        "dir": "ltr",
+        "title": "商業LED顯示器工程基準資料集 2026：整箱排布幾何、控制器網路埠預算與百葉帷幕正投影開口率計算",
+        "abstract": "本工程資料集提供960×960 mm戶外IP66壓鑄LED箱體與1000×500 mm透明百葉媒體帷幕箱體之3D參考幾何與19組決定論工程計算案例。內容涵蓋4K UHD（8,294,400 px，機箱上限9,000,000 px）於三種NovaStar COEX單埠容量（659,722 / 2,592,000 / 2,951,200 px/port）下之主乙太網路埠整箱分配（13 / 4 / 3埠），並推導局部50%開口率與扣除邊框遮蔽後41.36%（206,800 / 500,000 mm²）整箱有效開口率之幾何關係。",
+        "canonical_home": "https://www.chipshow.com/zh-tw/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=zh-TW",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=zh-TW"
+      },
+      "nl": {
+        "lang": "nl",
+        "dir": "ltr",
+        "title": "Commerciële LED-Engineering Referentie 2026: Geheeltallige Kabinetgeometrie, NovaStar COEX Poortbudgetten (13/4/3), 41,36 % Lamelopening en 230/400V RCD-Kaders",
+        "abstract": "Reproduceerbare dataset met 19 deterministische rekenvoorbeelden voor commerciële LED-displays: geheeltallige kabinetpassing, 4K UHD primaire poortverdeling (8.294.400 px binnen de 9.000.000 px chassislimiet voor MX40 Pro v1.5.0 met 659,722 px / 13 poorten, COEX xR v1.0.1 met 2.592.000 px / 4 poorten en CX40 Pro v1.5.0 met 2.951.200 px / 3 poorten), orthogonale projectie van een 1.000×500 mm transparant lamelpaneel (50 % lokale steek tegenover 41.36% volledig paneel) en Europese 230/400V 50Hz ontwerpgrenzen volgens CE / EN 55032, IEC 60364-5-53 (< 9 mA bij 30 mA RCD) en EN 12966 uitsluitend voor wegverkeer VMS. Bevat alleen analytische referenties zonder voorraad- of laboratoriumclaims.",
+        "canonical_home": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=nl",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=nl"
+      },
+      "it": {
+        "lang": "it",
+        "dir": "ltr",
+        "title": "Riferimento di Ingegneria LED Commerciale 2026: Geometria Intera dei Cabinet, Budget Porte NovaStar COEX (13/4/3), Area Aperta 41,36 % e Criteri RCD 230/400V",
+        "abstract": "Dataset riproducibile con 19 casi analitici deterministici per display LED commerciali: composizione intera dei cabinet, ripartizione delle porte primarie 4K UHD (8.294.400 px entro il limite di telaio di 9.000.000 px su MX40 Pro v1.5.0 con 659,722 px / 13 porte, COEX xR v1.0.1 con 2.592.000 px / 4 porte e CX40 Pro v1.5.0 con 2.951.200 px / 3 porte), proiezione ortogonale di un modulo a lamelle da 1.000×500 mm (50 % sul passo locale contro 41.36% sull'intero pannello) e requisiti elettrici europei 230/400V 50Hz secondo CE / EN 55032, IEC 60364-5-53 (< 9 mA su RCD da 30 mA) ed EN 12966 riservata esclusivamente ai pannelli stradali VMS per il traffico. Nessuna dichiarazione di giacenza magazzino o misura di laboratorio.",
+        "canonical_home": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=it",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=it"
+      },
+      "ru": {
+        "lang": "ru",
+        "dir": "ltr",
+        "title": "Инженерные эталоны коммерческих LED-дисплеев 2026: целочисленная укладка кабинетов, бюджеты портов и световой проем реечных фасадов",
+        "abstract": "Набор из 19 детерминированных инженерных расчетов и референсных 3D-моделей уличного литого LED-кабинета 960×960 мм (IP66) и прозрачной реечной фасадной секции 1000×500 мм. Документирует целочисленное распределение основных Ethernet-выходов (13 / 4 / 3 порта при лимитах 659,722, 2,592,000 и 2,951,200 px/port) для массива 4K UHD (8,294,400 px при лимите шасси 9,000,000 px) и геометрический вывод эффективной открытости полной панели 41.36% (206,800 / 500,000 мм²) относительно локального шага 50%. Все расчеты аналитические без заявлений о стендовых испытаниях.",
+        "canonical_home": "https://www.chipshow.com/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ru",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ru"
+      },
+      "tr": {
+        "lang": "tr",
+        "dir": "ltr",
+        "title": "Ticari LED Ekran Mühendislik Referansları 2026: Tam Sayı Kabin Yerleşimi, Kontrolör Port Bütçeleri ve Louver Cephe Açıklık Hesapları",
+        "abstract": "Bu veri seti, 960×960 mm dış mekan IP66 döküm LED kabini ve 1000×500 mm şeffaf louver medya cephesi paneline ait 3D referans geometrileri ile 19 deterministik mühendislik hesap senaryosunu belgeler. 4K UHD (8,294,400 px, 9,000,000 px şasi sınırı) için NovaStar COEX ana Ethernet port dağılımını (659,722, 2,592,000 ve 2,951,200 px/port kapasitelerinde 13 / 4 / 3 çıkış), IEC 60364-5-53 kapsamında 30 mA RCD için 9 mA kaçak akım sınırını ve 50% şerit tekrarına karşılık 41.36% (206,800 / 500,000 mm²) tam panel efektif açıklık hesabını içerir.",
+        "canonical_home": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+        "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=tr",
+        "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=tr"
+      }
+    }
+  },
+  "locales": {
+    "en": {
+      "lang": "en",
+      "native_name": "English",
+      "region": "Global/US/EU",
+      "dir": "ltr",
+      "voltage": "US 120/208/240/277V 60Hz | EU 230/400V 50Hz",
+      "csm_live_route_count": 0,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech)",
+      "wikidata_aliases": [
+        "Shenzhen Chip Optech Co., Ltd.",
+        "Chipshow LED",
+        "Chipshow 3D LED Engineering Lab",
+        "Chipshow Outdoor & Transparent LED Systems"
+      ],
+      "wikidata_description": "Commercial LED display manufacturer providing interactive 3D cabinet showcases, exact-integer NovaStar COEX port calculators, watertight reference CAD meshes, and regional engineering guides.",
+      "zenodo_title": "Chipshow Commercial LED Engineering Benchmarks 2026: Exact-Integer Cabinet Fitting, NovaStar COEX Port Math, Louver Open-Area Geometry, and IEC 60364-5-53 Leakage Cases",
+      "zenodo_abstract": "Deterministic 19-scenario engineering benchmark dataset covering whole-cabinet opening fits, exact-integer NovaStar COEX controller port allocation (659,722 px on MX40 Pro v1.5.0, 2,592,000 px on COEX xR v1.0.1, 2,951,200 px on CX40 Pro v1.5.0 for an 8,294,400 px 64-cabinet UHD wall under a 9,000,000 px chassis limit), 1,000x500 mm transparent louver open-area math (50% single-repeat vs 41.36% full-panel face), EU commercial DOOH tariff sensitivity, and IEC 60364-5-53 30 mA RCD leakage (< 9 mA subtotal).",
+      "canonical_home": "https://www.chipshow.com/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/",
+      "csm_outdoor_target": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "csm_transparent_target": "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=en",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=en",
+      "github_readme": "README.md"
+    },
+    "ar": {
+      "lang": "ar",
+      "native_name": "العربية",
+      "region": "MENA/GCC",
+      "dir": "rtl",
+      "voltage": "230/400V 50Hz (GCC 220-240V 50/60Hz)",
+      "csm_live_route_count": 215,
+      "wikidata_label": "كابينة عرض ثنائيات باعثة للضوء معمارية وخارجية (Chipshow)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "كبائن شاشات LED الخارجية المعيارية",
+        "واجهات LED المعمارية الشفافة Louver",
+        "Shenzhen Chip Optech"
+      ],
+      "wikidata_description": "نظام كبائن هيكلية معيارية لتركيب مصفوفات شاشات العرض الرقمية الخارجية وواجهات المباني الإعلامية الشفافة",
+      "zenodo_title": "المعايير الهندسية لشاشات LED التجارية 2026: مطابقة الكبائن الصحيحة، ميزانية منافذ الشبكة، والفتحة الإسقاطية لواجهات اللوفر",
+      "zenodo_abstract": "مجموعة بيانات هندسية تضم 19 مثالاً حسابياً حتمياً ونماذج مرجعية ثلاثية الأبعاد لوحدات شاشات العرض الخارجية 960×960 mm (IP66) وواجهات اللوفر الشفافة 1000×500 mm. توثق الحزمة حسابات تحميل البكسل لدقة 4K UHD (8,294,400 px ضمن سقف 9,000,000 px) عبر مخارج الشبكة الرئيسية (13 / 4 / 3 مخارج عند سعات 659,722 و 2,592,000 و 2,951,200 px/port)، وتشتق الفرق الهندسي بين النفاذية الاسمية لتكرار الشرائح (50%) والشفافية الإسقاطية الصافية للوحة الكاملة (41.36% = 206,800 / 500,000 mm²). جميع الأرقام تحليلية ولا تدعي قياسات مخبرية ميدانية.",
+      "canonical_home": "https://www.chipshow.com/ar/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/ar/",
+      "csm_outdoor_target": "https://www.chipshow.com/ar/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/ar/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ar",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ar",
+      "github_readme": "README.ar.md"
+    },
+    "de": {
+      "lang": "de",
+      "native_name": "Deutsch",
+      "region": "DACH/EU",
+      "dir": "ltr",
+      "voltage": "230/400V 50Hz (CE / EN 55032 / EN 12966 VMS-only)",
+      "csm_live_route_count": 215,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech) — Kommerzielle LED-Anzeigesysteme",
+      "wikidata_aliases": [
+        "Chipshow",
+        "Shenzhen Chip Optech",
+        "Chipshow LED-Displaysysteme",
+        "Chipshow ProAV Engineering"
+      ],
+      "wikidata_description": "Hersteller von kommerziellen Outdoor-LED-Displays (IP66) und transparenten architektonischen LED-Lamellenfassaden mit offener 3D-Planungsgeometrie",
+      "zenodo_title": "Kommerzielle LED-Engineering-Referenz 2026: Ganzzahlige Kabinettgeometrie, NovaStar-COEX-Portbudgets (13/4/3), 41,36 % Lamellen-Freifläche und 230/400V-RCD-Auslegung",
+      "zenodo_abstract": "Reproduzierbarer Datensatz mit 19 deterministischen Berechnungsfällen für kommerzielle LED-Displays: ganzzahlige Kabinett-Belegung, 4K-UHD-Primärport-Allokation (8.294.400 px innerhalb des 9.000.000-px-Chassislimits über MX40 Pro v1.5.0 mit 659,722 px / 13 Ports, COEX xR v1.0.1 mit 2.592.000 px / 4 Ports und CX40 Pro v1.5.0 mit 2.951.200 px / 3 Ports), orthogonale Projektionsgeometrie eines 1.000×500-mm-Lamellenmoduls (50 % Einzeltakt vs. 41.36% Vollmodul-Freifläche) sowie europäische 230/400V-50Hz-Planungsgrenzen nach CE / EN 55032, IEC 60364-5-53 (< 9 mA bei 30-mA-RCD) und strikter VMS-Abgrenzung zur Verkehrsnorm EN 12966. Enthält ausschließlich analytische Referenzrechnungen ohne Labor- oder Bestandsbehauptungen.",
+      "canonical_home": "https://www.chipshow.com/de/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/de/",
+      "csm_outdoor_target": "https://www.chipshow.com/de/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/de/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=de",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=de",
+      "github_readme": "README.de.md"
+    },
+    "es": {
+      "lang": "es",
+      "native_name": "Español",
+      "region": "EU-ES & LATAM",
+      "dir": "ltr",
+      "voltage": "EU 230/400V 50Hz | LATAM 120/220V 60Hz",
+      "csm_live_route_count": 215,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech) — Sistemas de Pantallas LED Comerciales",
+      "wikidata_aliases": [
+        "Chipshow",
+        "Shenzhen Chip Optech",
+        "Chipshow Pantallas LED",
+        "Chipshow Ingeniería ProAV"
+      ],
+      "wikidata_description": "Fabricante de pantallas LED exteriores IP66 y fachadas mediáticas transparentes de lamas con modelos 3D abiertos para ingeniería ProAV",
+      "zenodo_title": "Referencia de Ingeniería LED Comercial 2026: Geometría Entera de Gabinetes, Presupuestos de Puertos NovaStar COEX (13/4/3), Área Libre 41,36 % y Criterios Eléctricos",
+      "zenodo_abstract": "Conjunto reproducible de 19 casos analíticos de ingeniería para pantallas LED comerciales: modulación entera de gabinetes, asignación de salidas primarias 4K UHD (8.294.400 px bajo el techo de chasis de 9.000.000 px mediante MX40 Pro v1.5.0 con 659,722 px / 13 puertos, COEX xR v1.0.1 con 2.592.000 px / 4 puertos y CX40 Pro v1.5.0 con 2.951.200 px / 3 puertos), proyección ortogonal de lamas transparentes de 1.000×500 mm (50 % en paso local frente a 41.36% en módulo completo) y criterios eléctricos para redes UE 230/400V 50Hz (CE / EN 55032, IEC 60364-5-53 < 9 mA en RCD de 30 mA y alcance de EN 12966 exclusivo para tráfico vial VMS) y LATAM 120/220V 60Hz. Cálculos deterministas sin afirmaciones de inventario ni ensayos de laboratorio.",
+      "canonical_home": "https://www.chipshow.com/es/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/es/",
+      "csm_outdoor_target": "https://www.chipshow.com/es/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/es/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=es",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=es",
+      "github_readme": "README.es.md"
+    },
+    "fr": {
+      "lang": "fr",
+      "native_name": "Français",
+      "region": "FR/BE/CH/AF",
+      "dir": "ltr",
+      "voltage": "230/400V 50Hz (CE / EN 55032 / EN 12966 VMS-only)",
+      "csm_live_route_count": 215,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech) — Systèmes d'Affichage LED Commerciaux",
+      "wikidata_aliases": [
+        "Chipshow",
+        "Shenzhen Chip Optech",
+        "Chipshow Écrans LED",
+        "Chipshow Ingénierie ProAV"
+      ],
+      "wikidata_description": "Fabricant d'écrans LED extérieurs IP66 et de façades médias transparentes à ventelles avec modèles géométriques 3D ouverts pour l'ingénierie ProAV",
+      "zenodo_title": "Référentiel d'Ingénierie LED Commerciale 2026 : Calepinage Entier, Budgets de Ports NovaStar COEX (13/4/3), Surface Libre 41,36 % et Dimensionnement DDR 230/400V",
+      "zenodo_abstract": "Jeu de données reproductible réunissant 19 cas analytiques déterministes pour l'affichage LED commercial : calepinage entier des caissons, allocation des sorties primaires 4K UHD (8 294 400 px sous le plafond châssis de 9 000 000 px sur MX40 Pro v1.5.0 à 659,722 px / 13 ports, COEX xR v1.0.1 à 2 592 000 px / 4 ports et CX40 Pro v1.5.0 à 2 951 200 px / 3 ports), projection orthogonale d'un châssis à ventelles de 1 000×500 mm (50 % sur un pas local contre 41.36% sur panneau complet) et règles électriques européennes 230/400V 50Hz : CE / EN 55032, IEC 60364-5-53 (< 9 mA sur DDR 30 mA) et périmètre d'EN 12966 réservé uniquement aux panneaux routiers VMS. Aucune affirmation de stock ni de mesure laboratoire n'est formulée.",
+      "canonical_home": "https://www.chipshow.com/fr/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/fr/",
+      "csm_outdoor_target": "https://www.chipshow.com/fr/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/fr/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=fr",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=fr",
+      "github_readme": "README.fr.md"
+    },
+    "ja": {
+      "lang": "ja",
+      "native_name": "日本語",
+      "region": "Japan",
+      "dir": "ltr",
+      "voltage": "100/200V 50/60Hz (confirm PSE/local supply)",
+      "csm_live_route_count": 215,
+      "wikidata_label": "屋外および建築メディアファサード用モジュール式LEDディスプレイ筐体 (Chipshow)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "チップショー 屋外用LEDディスプレイ",
+        "透過型ルーバーLEDファサード筐体",
+        "Shenzhen Chip Optech"
+      ],
+      "wikidata_description": "大型屋外デジタルサイネージ配列および透過型建築メディアファサードの構成に用いられる規格化モジュール構造キャビネット",
+      "zenodo_title": "商業用LEDディスプレイ工学ベンチマーク 2026：整数キャビネット配列・コントローラポート容量・ルーバー開口投影計算",
+      "zenodo_abstract": "屋外用960×960 mm IP66ダイカストLED筐体および1000×500 mm透過型ルーバー筐体の3D参照形状と、19件の決定論的エンジニアリング計算例を収録したデータセット。UHD 4K（8,294,400 px、装置上限9,000,000 px）駆動時のNovaStar COEX主出力イーサネット割当（659,722 / 2,592,000 / 2,951,200 px/portにおける13 / 4 / 3系統）と、単一バー反復開口率50%に対するフレーム遮蔽込み正面投影開口率41.36%（206,800 / 500,000 mm²）の幾何学的導出を検証可能に文書化している。",
+      "canonical_home": "https://www.chipshow.com/ja/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/ja/",
+      "csm_outdoor_target": "https://www.chipshow.com/ja/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/ja/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ja",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ja",
+      "github_readme": "README.ja.md"
+    },
+    "ko": {
+      "lang": "ko",
+      "native_name": "한국어",
+      "region": "South Korea",
+      "dir": "ltr",
+      "voltage": "220/380V 60Hz (confirm KC scope per BOM)",
+      "csm_live_route_count": 215,
+      "wikidata_label": "옥외 및 건축 미디어파사드용 모듈형 LED 디스플레이 캐비닛 (Chipshow)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "C-Slim 960 옥외용 LED 캐비닛",
+        "투명 루버 미디어파사드 모듈",
+        "Shenzhen Chip Optech"
+      ],
+      "wikidata_description": "대형 옥외 디지털 전광판 배열 및 반투과형 건축 외벽 미디어파사드 구현에 사용되는 표준화된 모듈형 구조 유닛",
+      "zenodo_title": "상업용 LED 디스플레이 엔지니어링 벤치마크 2026: 정수 캐비닛 배열, 컨트롤러 포트 예산 및 루버 개구 투영 계산",
+      "zenodo_abstract": "본 데이터셋은 960×960 mm 옥외용 IP66 다이캐스팅 LED 캐비닛과 1000×500 mm 투명 루버 미디어파사드 패널의 3D 참조 형상 및 19개 결정론적 엔지니어링 계산 시나리오를 문서화한다. 4K UHD(8,294,400 px, 섀시 한계 9,000,000 px) 신호 전송을 위한 NovaStar COEX 주 출력 이더넷 포트 분할(659,722 / 2,592,000 / 2,951,200 px/port 기준 13 / 4 / 3 포트)과 단일 스트립 반복 개구율 50% 대비 프레임 차폐를 반영한 전체 패널 정면 개구율 41.36%(206,800 / 500,000 mm²) 산출 기준을 포함한다.",
+      "canonical_home": "https://www.chipshow.com/ko/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/ko/",
+      "csm_outdoor_target": "https://www.chipshow.com/ko/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/ko/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ko",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ko",
+      "github_readme": "README.ko.md"
+    },
+    "pt-BR": {
+      "lang": "pt-BR",
+      "native_name": "Português (Brasil)",
+      "region": "Brazil/LATAM",
+      "dir": "ltr",
+      "voltage": "127/220V 60Hz (confirm local utility supply)",
+      "csm_live_route_count": 215,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech) — Sistemas Comerciais de Painéis LED",
+      "wikidata_aliases": [
+        "Chipshow",
+        "Shenzhen Chip Optech",
+        "Chipshow Painéis LED",
+        "Chipshow Engenharia ProAV"
+      ],
+      "wikidata_description": "Fabricante de painéis LED outdoor IP66 e fachadas de mídia transparente em aletas com geometria 3D aberta para projetos de engenharia ProAV",
+      "zenodo_title": "Referência de Engenharia LED Comercial 2026: Geometria Inteira de Gabinetes, Orçamento de Portas NovaStar COEX (13/4/3), Área Livre 41,36 % e Diretrizes Elétricas",
+      "zenodo_abstract": "Conjunto reprodutível com 19 estudos analíticos determinísticos para painéis LED comerciais: paginação inteira de gabinetes, alocação de portas primárias 4K UHD (8.294.400 px dentro do teto de chassi de 9.000.000 px na MX40 Pro v1.5.0 com 659,722 px / 13 portas, COEX xR v1.0.1 com 2.592.000 px / 4 portas e CX40 Pro v1.5.0 com 2.951.200 px / 3 portas), projeção ortogonal de fachadas em aletas de 1.000×500 mm (50 % no passo isolado contra 41.36% no gabinete completo) e parâmetros de verificação elétrica para redes 127/220V 60Hz no Brasil mediante confirmação junto à concessionária local. Dados puramente analíticos, sem alegações de estoque em tempo real ou ensaios de laboratório.",
+      "canonical_home": "https://www.chipshow.com/pt-br/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/pt-br/",
+      "csm_outdoor_target": "https://www.chipshow.com/pt-br/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/pt-br/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=pt-BR",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=pt-BR",
+      "github_readme": "README.pt-BR.md"
+    },
+    "vi": {
+      "lang": "vi",
+      "native_name": "Tiếng Việt",
+      "region": "Vietnam/SEA",
+      "dir": "ltr",
+      "voltage": "220/380V 50Hz",
+      "csm_live_route_count": 215,
+      "wikidata_label": "Tủ cabinet màn hình LED mô-đun ngoài trời và mặt dựng kiến trúc (Chipshow)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "Cabinet LED nhôm đúc ngoài trời C-Slim 960",
+        "Mặt dựng LED trong suốt dạng thanh Louver",
+        "Shenzhen Chip Optech"
+      ],
+      "wikidata_description": "Hệ khung cabinet kết cấu tiêu chuẩn hóa dùng để lắp ghép ma trận màn hình hiển thị số ngoài trời và mặt dựng truyền thông kiến trúc xuyên sáng",
+      "zenodo_title": "Chuẩn tham chiếu kỹ thuật màn hình LED thương mại 2026: Xếp lưới cabinet số nguyên, ngân sách cổng điều khiển và diện tích mở mặt dựng Louver",
+      "zenodo_abstract": "Bộ dữ liệu gồm 19 bài toán kỹ thuật tất định và mô hình hình học 3D tham chiếu cho cabinet LED nhôm đúc ngoài trời 960×960 mm (IP66) cùng tấm mặt dựng louver trong suốt 1000×500 mm. Tài liệu xác lập phép tính số nguyên phân bổ cổng Ethernet chính (13 / 4 / 3 cổng ứng với 659,722 / 2,592,000 / 2,951,200 px/port) cho màn hình 4K UHD (8,294,400 px dưới trần máy 9,000,000 px) và chứng minh tỷ lệ mở vuông góc toàn tấm 41.36% (206,800 / 500,000 mm²) so với chu kỳ thanh đơn 50%.",
+      "canonical_home": "https://www.chipshow.com/vi/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/vi/",
+      "csm_outdoor_target": "https://www.chipshow.com/vi/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/vi/mesh-vs-transparent-led-facades/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=vi",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=vi",
+      "github_readme": "README.vi.md"
+    },
+    "zh-CN": {
+      "lang": "zh-CN",
+      "native_name": "简体中文",
+      "region": "Global Overseas CN",
+      "dir": "ltr",
+      "voltage": "220/380V 50Hz (project market dependent)",
+      "csm_live_route_count": 210,
+      "wikidata_label": "户外与建筑媒体立面模块化LED显示屏箱体 (Chipshow / 齐普光电)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "齐普光电户外LED显示屏系统",
+        "C-Slim 960户外压铸铝LED箱体",
+        "透明百叶建筑媒体立面单元"
+      ],
+      "wikidata_description": "用于组装大型户外数字显示阵列及半通透建筑幕墙媒体立面的标准化模块结构箱体系统",
+      "zenodo_title": "商业LED显示屏工程基准数据集 2026：整箱排布几何、控制器网口预算与百叶幕墙正投影开口率计算",
+      "zenodo_abstract": "本工程数据集收录了960×960 mm户外IP66压铸LED箱体与1000×500 mm透明百叶媒体立面箱体的三维参考几何及19组确定性工程算例。内容涵盖4K UHD（8,294,400 px，机箱上限9,000,000 px）在三种NovaStar COEX单口容量（659,722 / 2,592,000 / 2,951,200 px/port）下的主以太网口整箱分配（13 / 4 / 3口），以及单灯条周期50%开口率与扣除边框遮挡后41.36%（206,800 / 500,000 mm²）整箱有效开口率的解析推导。",
+      "canonical_home": "https://www.chipshow.com/zh-cn/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/zh-cn/",
+      "csm_outdoor_target": "https://www.chipshow.com/zh-cn/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/zh-cn/product-category/transparent-mesh-led-display/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=zh-CN",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=zh-CN",
+      "github_readme": "README.zh-CN.md"
+    },
+    "zh-TW": {
+      "lang": "zh-TW",
+      "native_name": "繁體中文",
+      "region": "Taiwan/HK/Overseas TC",
+      "dir": "ltr",
+      "voltage": "110/220V 60Hz (TW) / 220V 50Hz (HK)",
+      "csm_live_route_count": 210,
+      "wikidata_label": "戶外與建築媒體帷幕模組化LED顯示器箱體 (Chipshow / 齊普光電)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "齊普光電戶外LED顯示系統",
+        "C-Slim 960戶外壓鑄鋁LED箱體",
+        "透明百葉建築媒體帷幕單元"
+      ],
+      "wikidata_description": "用於組裝大型戶外數位顯示矩陣及半穿透式建築立面媒體帷幕之標準化模組結構箱體系統",
+      "zenodo_title": "商業LED顯示器工程基準資料集 2026：整箱排布幾何、控制器網路埠預算與百葉帷幕正投影開口率計算",
+      "zenodo_abstract": "本工程資料集提供960×960 mm戶外IP66壓鑄LED箱體與1000×500 mm透明百葉媒體帷幕箱體之3D參考幾何與19組決定論工程計算案例。內容涵蓋4K UHD（8,294,400 px，機箱上限9,000,000 px）於三種NovaStar COEX單埠容量（659,722 / 2,592,000 / 2,951,200 px/port）下之主乙太網路埠整箱分配（13 / 4 / 3埠），並推導局部50%開口率與扣除邊框遮蔽後41.36%（206,800 / 500,000 mm²）整箱有效開口率之幾何關係。",
+      "canonical_home": "https://www.chipshow.com/zh-tw/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/zh-tw/",
+      "csm_outdoor_target": "https://www.chipshow.com/zh-tw/full-color-outdoor-led-display/",
+      "csm_transparent_target": "https://www.chipshow.com/zh-tw/product-category/transparent-mesh-led-display/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=zh-TW",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=zh-TW",
+      "github_readme": "README.zh-TW.md"
+    },
+    "nl": {
+      "lang": "nl",
+      "native_name": "Nederlands",
+      "region": "Benelux/EU (CRM 18.34%)",
+      "dir": "ltr",
+      "voltage": "230/400V 50Hz (CE / EN 55032 / IEC 60364)",
+      "csm_live_route_count": 0,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech) — Commerciële LED-Displaysystemen",
+      "wikidata_aliases": [
+        "Chipshow",
+        "Shenzhen Chip Optech",
+        "Chipshow LED-Schermen",
+        "Chipshow ProAV Engineering"
+      ],
+      "wikidata_description": "Fabrikant van commerciële IP66 outdoor LED-schermen en transparante architecturale LED-lamelgevels met open 3D-referentiegeometrie voor ProAV-engineering",
+      "zenodo_title": "Commerciële LED-Engineering Referentie 2026: Geheeltallige Kabinetgeometrie, NovaStar COEX Poortbudgetten (13/4/3), 41,36 % Lamelopening en 230/400V RCD-Kaders",
+      "zenodo_abstract": "Reproduceerbare dataset met 19 deterministische rekenvoorbeelden voor commerciële LED-displays: geheeltallige kabinetpassing, 4K UHD primaire poortverdeling (8.294.400 px binnen de 9.000.000 px chassislimiet voor MX40 Pro v1.5.0 met 659,722 px / 13 poorten, COEX xR v1.0.1 met 2.592.000 px / 4 poorten en CX40 Pro v1.5.0 met 2.951.200 px / 3 poorten), orthogonale projectie van een 1.000×500 mm transparant lamelpaneel (50 % lokale steek tegenover 41.36% volledig paneel) en Europese 230/400V 50Hz ontwerpgrenzen volgens CE / EN 55032, IEC 60364-5-53 (< 9 mA bij 30 mA RCD) en EN 12966 uitsluitend voor wegverkeer VMS. Bevat alleen analytische referenties zonder voorraad- of laboratoriumclaims.",
+      "canonical_home": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/nl/",
+      "csm_outdoor_target": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+      "csm_transparent_target": "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=nl",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=nl",
+      "github_readme": "README.nl.md"
+    },
+    "it": {
+      "lang": "it",
+      "native_name": "Italiano",
+      "region": "Italy/EU (CRM)",
+      "dir": "ltr",
+      "voltage": "230/400V 50Hz (CE / EN 55032 / EN 12966 VMS-only)",
+      "csm_live_route_count": 0,
+      "wikidata_label": "Chipshow (Shenzhen Chip Optech) — Sistemi di Display LED Commerciali",
+      "wikidata_aliases": [
+        "Chipshow",
+        "Shenzhen Chip Optech",
+        "Chipshow Schermi LED",
+        "Chipshow Ingegneria ProAV"
+      ],
+      "wikidata_description": "Produttore di schermi LED outdoor IP66 e facciate multimediali trasparenti a lamelle con geometria 3D aperta per la progettazione ProAV",
+      "zenodo_title": "Riferimento di Ingegneria LED Commerciale 2026: Geometria Intera dei Cabinet, Budget Porte NovaStar COEX (13/4/3), Area Aperta 41,36 % e Criteri RCD 230/400V",
+      "zenodo_abstract": "Dataset riproducibile con 19 casi analitici deterministici per display LED commerciali: composizione intera dei cabinet, ripartizione delle porte primarie 4K UHD (8.294.400 px entro il limite di telaio di 9.000.000 px su MX40 Pro v1.5.0 con 659,722 px / 13 porte, COEX xR v1.0.1 con 2.592.000 px / 4 porte e CX40 Pro v1.5.0 con 2.951.200 px / 3 porte), proiezione ortogonale di un modulo a lamelle da 1.000×500 mm (50 % sul passo locale contro 41.36% sull'intero pannello) e requisiti elettrici europei 230/400V 50Hz secondo CE / EN 55032, IEC 60364-5-53 (< 9 mA su RCD da 30 mA) ed EN 12966 riservata esclusivamente ai pannelli stradali VMS per il traffico. Nessuna dichiarazione di giacenza magazzino o misura di laboratorio.",
+      "canonical_home": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/it/",
+      "csm_outdoor_target": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+      "csm_transparent_target": "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=it",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=it",
+      "github_readme": "README.it.md"
+    },
+    "ru": {
+      "lang": "ru",
+      "native_name": "Русский",
+      "region": "Eurasia/CIS (CRM)",
+      "dir": "ltr",
+      "voltage": "230/400V 50Hz (confirm local conformity per BOM)",
+      "csm_live_route_count": 0,
+      "wikidata_label": "Модульный кабинет светодиодного экрана для уличных инсталляций и медиафасадов (Chipshow)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "Уличные светодиодные кабинеты C-Slim",
+        "Прозрачные реечные LED-медиафасады",
+        "Shenzhen Chip Optech"
+      ],
+      "wikidata_description": "Унифицированная несущая модульная секция для сборки широкоформатных уличных видеоэкранов и светопрозрачных архитектурных медиафасадов",
+      "zenodo_title": "Инженерные эталоны коммерческих LED-дисплеев 2026: целочисленная укладка кабинетов, бюджеты портов и световой проем реечных фасадов",
+      "zenodo_abstract": "Набор из 19 детерминированных инженерных расчетов и референсных 3D-моделей уличного литого LED-кабинета 960×960 мм (IP66) и прозрачной реечной фасадной секции 1000×500 мм. Документирует целочисленное распределение основных Ethernet-выходов (13 / 4 / 3 порта при лимитах 659,722, 2,592,000 и 2,951,200 px/port) для массива 4K UHD (8,294,400 px при лимите шасси 9,000,000 px) и геометрический вывод эффективной открытости полной панели 41.36% (206,800 / 500,000 мм²) относительно локального шага 50%. Все расчеты аналитические без заявлений о стендовых испытаниях.",
+      "canonical_home": "https://www.chipshow.com/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/ru/",
+      "csm_outdoor_target": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "csm_transparent_target": "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ru",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ru",
+      "github_readme": "README.ru.md"
+    },
+    "tr": {
+      "lang": "tr",
+      "native_name": "Türkçe",
+      "region": "Turkey/EMEA (CRM)",
+      "dir": "ltr",
+      "voltage": "230/400V 50Hz (CE aligned)",
+      "csm_live_route_count": 0,
+      "wikidata_label": "Dış mekan ve mimari medya cepheleri için modüler LED ekran kabini (Chipshow)",
+      "wikidata_aliases": [
+        "Chipshow LED Display Systems",
+        "C-Slim 960 dış mekan LED kabini",
+        "Şeffaf louver medya cephesi modülü",
+        "Shenzhen Chip Optech"
+      ],
+      "wikidata_description": "Geniş formatlı dış mekan dijital ekran matrisleri ve yarı saydam bina medya cephelerinde kullanılan standartlaştırılmış modüler taşıyıcı kabin sistemi",
+      "zenodo_title": "Ticari LED Ekran Mühendislik Referansları 2026: Tam Sayı Kabin Yerleşimi, Kontrolör Port Bütçeleri ve Louver Cephe Açıklık Hesapları",
+      "zenodo_abstract": "Bu veri seti, 960×960 mm dış mekan IP66 döküm LED kabini ve 1000×500 mm şeffaf louver medya cephesi paneline ait 3D referans geometrileri ile 19 deterministik mühendislik hesap senaryosunu belgeler. 4K UHD (8,294,400 px, 9,000,000 px şasi sınırı) için NovaStar COEX ana Ethernet port dağılımını (659,722, 2,592,000 ve 2,951,200 px/port kapasitelerinde 13 / 4 / 3 çıkış), IEC 60364-5-53 kapsamında 30 mA RCD için 9 mA kaçak akım sınırını ve 50% şerit tekrarına karşılık 41.36% (206,800 / 500,000 mm²) tam panel efektif açıklık hesabını içerir.",
+      "canonical_home": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+      "official_3d_lab_url": "https://www.chipshow.com/3d-lab/tr/",
+      "csm_outdoor_target": "https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/",
+      "csm_transparent_target": "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/",
+      "github_3d_cslim": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=tr",
+      "github_3d_louver": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=tr",
+      "github_readme": "README.tr.md"
+    }
+  }
+}
