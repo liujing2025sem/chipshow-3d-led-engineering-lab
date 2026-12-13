@@ -1,0 +1,142 @@
+[
+  {
+    "preset_id": "preset_2x2_vm55bu_cmaxa_p125",
+    "variant_id": "cmax_a_p125",
+    "opening": {
+      "width": 2427,
+      "height": 1368.6
+    },
+    "legacy": {
+      "panelCount": 4,
+      "panelKg": 21.2,
+      "removedMountKg": 54.8,
+      "watts": 660,
+      "px": 3840,
+      "py": 2160
+    },
+    "source": "Samsung VM55B-U https://images.samsung.com/is/content/samsung/assets/de/display/pdf/Datenblatt_B2B_LH55VMBUBGBXEN.pdf + 4 x 13.7 kg https://peerless-av.com/_product-assets/en-us/1036155912/Product-Datasheet.pdf",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  },
+  {
+    "preset_id": "preset_3x3_lcd_cmaxa_p125",
+    "variant_id": "cmax_a_p125",
+    "opening": {
+      "width": 3690,
+      "height": 2100
+    },
+    "legacy": {
+      "panelCount": 9,
+      "panelKg": 21.2,
+      "removedMountKg": 121.5,
+      "watts": 1485,
+      "px": 5760,
+      "py": 3240
+    },
+    "source": "Wave 4 Node A corrected scenarios / editable legacy assumptions",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  },
+  {
+    "preset_id": "preset_4x4_lcd_cmaxa_p125",
+    "variant_id": "cmax_a_p125",
+    "opening": {
+      "width": 4910,
+      "height": 2790
+    },
+    "legacy": {
+      "panelCount": 16,
+      "panelKg": 21.2,
+      "removedMountKg": 216,
+      "watts": 2640,
+      "px": 7680,
+      "py": 4320
+    },
+    "source": "Wave 4 Node A corrected scenarios / editable legacy assumptions",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  },
+  {
+    "preset_id": "preset_auditorium_16x9_cshineplus_p186",
+    "variant_id": "cshine_plus_p186",
+    "opening": {
+      "width": 5200,
+      "height": 2950
+    },
+    "legacy": {
+      "panelCount": 1,
+      "panelKg": 175,
+      "removedMountKg": 0,
+      "watts": 2350,
+      "px": 3840,
+      "py": 2160
+    },
+    "source": "Wave 4 Node A corrected scenarios / editable legacy assumptions",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  },
+  {
+    "preset_id": "preset_eu_curtainwall_ctrans_p391_781",
+    "variant_id": "ctrans_p391_781_louver_4136",
+    "opening": {
+      "width": 6080,
+      "height": 3560
+    },
+    "legacy": {
+      "panelCount": 1,
+      "panelKg": 45,
+      "removedMountKg": 0,
+      "watts": 0,
+      "px": 0,
+      "py": 0
+    },
+    "source": "Wave 4 Node A corrected scenarios / editable legacy assumptions",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  },
+  {
+    "preset_id": "preset_mall_fascia_csmart_p667_ip67",
+    "variant_id": "csmart_p667_ip67",
+    "opening": {
+      "width": 5200,
+      "height": 1660
+    },
+    "legacy": {
+      "panelCount": 1,
+      "panelKg": 360,
+      "removedMountKg": 0,
+      "watts": 2100,
+      "px": 0,
+      "py": 0
+    },
+    "source": "Wave 4 Node A corrected scenarios / editable legacy assumptions",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  },
+  {
+    "preset_id": "preset_pylon_neon_cslim960_p8_ip66",
+    "variant_id": "cslim_960_p8_smd",
+    "opening": {
+      "width": 5840,
+      "height": 2960
+    },
+    "legacy": {
+      "panelCount": 1,
+      "panelKg": 980,
+      "removedMountKg": 0,
+      "watts": 4800,
+      "px": 0,
+      "py": 0
+    },
+    "source": "Wave 4 Node A corrected scenarios / editable legacy assumptions",
+    "as_of": "2026-12-13",
+    "units": "mm, kg, W, px",
+    "applicability": "Commercial retrofit study, verify site measurements"
+  }
+]
