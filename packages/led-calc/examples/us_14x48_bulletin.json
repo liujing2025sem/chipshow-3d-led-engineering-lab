@@ -1,0 +1,9 @@
+{
+  "description": "Nominal height first, 14 by 48 ft. Hypothetical clear width first below.",
+  "opening_um": ["14630400","4267200"],
+  "rows": [
+    {"tile_um":["500000","500000"],"grid":[29,8],"count":232,"spare_um":["130400","267200"]},
+    {"tile_um":["960000","960000"],"grid":[15,4],"count":60,"spare_um":["230400","427200"]},
+    {"tile_um":["609600","609600"],"grid":[24,7],"count":168,"spare_um":["0","0"]}
+  ]
+}
