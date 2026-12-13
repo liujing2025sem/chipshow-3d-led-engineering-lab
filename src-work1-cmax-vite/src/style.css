@@ -17,7 +17,7 @@ i,i svg{width:15px;height:15px}
 #scene:active{cursor:grabbing}
 .shade{pointer-events:none}
 .room .shade{background:linear-gradient(180deg,#08142188,transparent 27%,transparent 68%,#14141760)}
-.room .identity,.room .hint,.room #cue,.room #cue output,.room .foot a{color:white;text-shadow:0 1px 8px #1116}
+.room .identity,.room .hint,.room #cue,.room #cue output,.room .foot .lab{color:white;text-shadow:0 1px 8px #1116}
 .room .identity p,.room .wordmark{color:#fff}
 .room h1 span{color:white;background:#087457}
 .glass{border:1px solid #ffffffde;background:#ffffffcf;box-shadow:0 5px 18px #16263409,0 1px 3px #2734440b;}
@@ -59,7 +59,12 @@ h1 span{font-size:.39em;color:#00815a;letter-spacing:.015em;line-height:1;paddin
 .foot a:hover{text-decoration:underline;text-underline-offset:4px}
 .foot a svg{width:17px;height:17px;stroke-width:2}
 .lab{justify-self:start}
-.foot .quote{justify-self:end;color:#006b4a;flex-direction:row-reverse}
+.bid{display:grid;justify-self:end;padding:3px;border-radius:18px;pointer-events:auto;background:#fffffff0}
+.bid #copyBidSpec,.bid .quote{justify-content:center;font-size:13px;font-weight:700;gap:6px;min-height:31px;padding:0 13px;border-radius:14px}
+.bid svg{width:16px;height:16px}
+.bid .quote{color:#006b4a;background:#e1f4ed;flex-direction:row-reverse}
+#copyBidSpec:hover,.bid .quote:hover{background:#ccefe2;text-decoration:none}
+#bidToast{position:absolute;bottom:calc(100% + 12px);right:0;padding:9px 15px;border-radius:20px;background:#07583f;color:white;font-size:13px;font-weight:650;box-shadow:0 5px 18px #10223424}
 .dock{display:flex;align-items:center;padding:9px 10px;border-radius:23px;box-shadow:0 14px 36px #172c4012,0 2px 4px #33465e08,0 0 1px #fff inset;background:#ffffffdb}
 .dock button{border-radius:14px;padding:0 clamp(15px,1.32vw,28px);height:49px;position:relative;font-weight:600;letter-spacing:.01em;font-size:14px}
 .dock button:hover,.dock button[aria-expanded=true],.dock button[aria-pressed=true],.dock button.selected{background:#e4f3ef}
@@ -105,7 +110,7 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
 #labels span,#optics span{position:absolute;font-size:12px;white-space:nowrap;transform:translate(-50%,-100%);border:1px solid #ffffffae;background:#ffffffed;color:#1d3540;padding:6px 12px;border-radius:15px;box-shadow:0 3px 9px #0001;font-weight:650;pointer-events:none}
 #labels span:after{content:'';position:absolute;width:1px;height:19px;left:50%;top:100%;background:#4b686777}
 #optics span{color:white;background:#172229cf;border-color:#ffffff57}
-.macro :is(.hint,#cue,.foot a){color:#324955;background:#ffffffe6;border-radius:17px;padding:4px 11px}
+.macro :is(.hint,#cue,.lab){color:#324955;background:#ffffffe6;border-radius:17px;padding:4px 11px}
 .macro :is(.hint,#cue){margin-block:-4px}
 .compact h1{font-size:clamp(33px,2.8vw,46px)}
 .compact .identity p{font-size:13px;margin-top:10px}
@@ -136,12 +141,15 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
   .dock button{font-size:13px;padding:0 13px}
   .foot a{font-size:13px}
 }
-@media(max-width:1140px){
-  .foot{grid-template-columns:1fr auto 1fr;row-gap:12px;bottom:14px}
-  .foot a{grid-row:2}
-  .foot .lab{grid-column:1}
-  .foot .quote{grid-column:3}
+@media(max-width:1320px){
+  .foot{grid-template-columns:auto 1fr auto;gap:7px;bottom:12px}
+  .foot .lab{grid-area:2/1}
+  .bid{grid-area:2/3;display:flex}
+  .bid #copyBidSpec,.bid .quote{font-size:12px;padding:0 9px}
   .dock{grid-column:1/-1;grid-row:1}
+  .popover{bottom:130px}
+}
+@media(max-width:1140px){
   #place{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 }
 @media(max-width:960px){
@@ -154,6 +162,10 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
   .languages button{width:32px}
   .dock i{display:none}
   .hint,#cue{font-size:11px}
+}
+@media(min-width:761px) and (max-width:835px){
+  .foot .bid svg{display:none}
+  .hint{gap:6px}
 }
 @media(max-width:760px){
   :root{--margin:17px}
@@ -177,7 +189,9 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
   .tools .glass{padding:1px}
   .tools button{width:34px;height:36px}
   .tools svg{width:17px;height:17px}
-  .foot{grid-template-columns:50% 0 50%;bottom:calc(7px + env(safe-area-inset-bottom));row-gap:4px}
+  .foot{grid-template-columns:85px minmax(0,1fr);bottom:calc(7px + env(safe-area-inset-bottom));gap:4px}
+  .bid{grid-column:2}
+  #bidToast{bottom:calc(100% + 88px);right:50%;transform:translateX(50%);white-space:nowrap}
   .foot a{font-size:12px;gap:5px;height:31px}
   .foot a svg{width:15px;height:15px}
   .dock{min-width:0;width:min(95vw,500px);padding:5px;border-radius:18px}
@@ -198,6 +212,14 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
   #env{top:60px}
   #labels span{font-size:9px;padding:3px 5px}
 }
+@media(max-width:460px){
+  .foot{grid-template-columns:26px minmax(0,1fr)}
+  .foot .lab span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .foot .lab{width:26px;justify-content:center}
+  .foot .bid svg{display:none}
+  .bid{justify-self:stretch}
+  .bid #copyBidSpec,.bid .quote{flex:1;font-size:clamp(11px,3vw,12px);padding:0 3px}
+}
 @media(max-width:380px){
   :root{--margin:12px}
   .wordmark svg{width:31px}
@@ -211,8 +233,7 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
 }
 @media(max-width:760px) and (max-height:780px){
   .hint{display:none}
-  #cue{bottom:4px;background:#fff;color:var(--ink);padding:3px 10px;border-radius:16px}
-  .touring .foot a{visibility:hidden}
+  #cue{bottom:168px;background:#fff;color:var(--ink);padding:3px 10px;border-radius:16px}
   .room #cue,.room #cue output{color:var(--ink);text-shadow:none}
 }
 @media(max-height:570px) and (orientation:landscape){
@@ -225,13 +246,14 @@ footer{text-align:center;color:#74818d;font-size:11px;margin-top:3px}
   .dock{padding:4px;width:max-content;border-radius:17px}
   .foot{bottom:4px;row-gap:1px}
   .foot a{height:24px}
+  .bid #copyBidSpec,.bid .quote{min-height:25px}
   #tour{position:relative;bottom:auto;height:36px;font-size:11px;min-width:auto;border-radius:13px}
-  #cue{bottom:0;grid-column:2;grid-row:2}
+  #cue{bottom:84px;grid-area:auto}
   .tools{bottom:70px;top:auto;transform:none;display:grid}
   .tools .glass{grid-auto-flow:row}
   .tools button+button:before{left:50%;transform:translateX(-50%);top:0;height:1px;width:17px}
   #maintain{flex:auto}
-  .popover{bottom:77px}
+  .popover{bottom:90px}
   #env{top:53px}
 }
 @media(max-height:570px) and (max-width:720px) and (orientation:landscape){

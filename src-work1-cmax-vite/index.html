@@ -8,6 +8,7 @@
     <title>Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase</title>
     <meta name="description" content="Inspect the Chipshow C-MAX-A COB 640×480×70 mm indoor fine-pitch LED cabinet in real-time 3D: die-cast magnesium honeycomb chassis, vacuum front-service module extraction, exploded thermal-optical layers, 4×3 executive wall, and anti-glare comparison.">
     <link rel="canonical" href="https://www.chipshow.com/3d-lab/c-max-a-cob/">
+    <link rel="alternate" type="text/markdown" href="/3d-lab/c-max-a-cob.md">
     <meta property="og:title" content="Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase">
     <meta property="og:description" content="Inspect the Chipshow C-MAX-A COB 640×480×70 mm indoor fine-pitch LED cabinet in real-time 3D: die-cast magnesium honeycomb chassis, vacuum front-service module extraction, exploded thermal-optical layers, 4×3 executive wall, and anti-glare comparison.">
     <meta property="og:type" content="website">
@@ -15,17 +16,26 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase",
-        "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/",
-        "inLanguage": ["en", "zh-CN"],
-        "browserRequirements": "WebGL 2",
-        "about": {
-          "@type": "3DModel",
-          "name": "Chipshow C-MAX-A COB",
-          "description": "One 640 × 480 × 70 mm cabinet has a 4:3 face. A 4×3 array of 12 cabinets forms a 2560 × 1440 mm wall with a 16:9 aspect ratio.",
-          "about": {
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://www.chipshow.com/3d-lab/c-max-a-cob/#webapp",
+            "name": "Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase",
+            "url": "https://www.chipshow.com/3d-lab/c-max-a-cob/",
+            "inLanguage": ["en", "zh-CN"],
+            "browserRequirements": "WebGL 2",
+            "about": {"@id": "https://www.chipshow.com/3d-lab/c-max-a-cob/#model"}
+          },
+          {
+            "@type": "3DModel",
+            "@id": "https://www.chipshow.com/3d-lab/c-max-a-cob/#model",
+            "name": "Chipshow C-MAX-A COB",
+            "description": "One 640 × 480 × 70 mm cabinet has a 4:3 face. A 4×3 array of 12 cabinets forms a 2560 × 1440 mm wall with a 16:9 aspect ratio.",
+            "about": {"@id": "https://www.chipshow.com/3d-lab/c-max-a-cob/#product"}
+          },
+          {
             "@type": "Product",
+            "@id": "https://www.chipshow.com/3d-lab/c-max-a-cob/#product",
             "name": "Chipshow C-MAX-A COB indoor fine-pitch LED cabinet",
             "brand": {"@type": "Brand", "name": "Chipshow"},
             "model": "C-MAX-A COB",
@@ -33,11 +43,15 @@
             "height": {"@type": "QuantitativeValue", "value": 480, "unitText": "mm"},
             "depth": {"@type": "QuantitativeValue", "value": 70, "unitText": "mm"},
             "additionalProperty": [
-              {"@type": "PropertyValue", "name": "Cabinet aspect ratio", "value": "4:3"},
-              {"@type": "PropertyValue", "name": "4×3 video wall", "value": "2560 × 1440 mm (16:9)"}
+              {"@type": "PropertyValue", "name": "Cabinet dimensions", "value": "640×480×70 mm"},
+              {"@type": "PropertyValue", "name": "Single cabinet aspect ratio", "value": "4:3"},
+              {"@type": "PropertyValue", "name": "4×3 video wall", "value": "2560×1440 mm (16:9)"},
+              {"@type": "PropertyValue", "name": "Chassis", "value": "Die-cast magnesium honeycomb chassis"},
+              {"@type": "PropertyValue", "name": "Maintenance", "value": "Vacuum front service"},
+              {"@type": "PropertyValue", "name": "Surface", "value": "COB anti-glare"}
             ]
           }
-        }
+        ]
       }
     </script>
   </head>
@@ -94,7 +108,11 @@
           <button data-menu="content"><b id="swatch"></b><span data-i18n>Content</span><i data-icon="up"></i></button>
           <button data-menu="light" data-icon="light"><span data-i18n>Optics</span></button>
         </div>
-        <a class="quote" href="https://www.chipshow.com/contact/" target="_blank" rel="noopener" data-icon="external"><span data-i18n>Request Quote</span></a>
+        <div class="bid glass">
+          <button id="copyBidSpec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4V5a2 2 0 0 1 2-2h10v2"/></svg><span data-i18n>Copy Bid Spec &amp; Link</span></button>
+          <a class="quote" href="https://www.chipshow.com/contact/?studio_cfg=c-max-a-cob_pair" target="_blank" rel="noopener" data-icon="external"><span data-i18n>Request Quote &amp; CAD</span></a>
+        </div>
+        <div id="bidToast" role="status" hidden></div>
         <div class="hint">
           <i data-icon="mouse"></i><span data-i18n>Drag to rotate</span><em></em>
           <span class="desktop" data-i18n>Scroll to zoom</span><span class="touch" data-i18n>Pinch to zoom</span><em></em>

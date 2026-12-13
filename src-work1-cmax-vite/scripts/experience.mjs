@@ -72,7 +72,7 @@ export async function checkExperience(page,base,shot) {
   const initial=await load('','en')
   assert.equal(await page.locator('.lab').getAttribute('href'),'../')
   const quote=page.locator('.quote')
-  assert.equal(await quote.getAttribute('href'),'https://www.chipshow.com/contact/')
+  assert.equal(await quote.getAttribute('href'),'https://www.chipshow.com/contact/?studio_cfg=c-max-a-cob_pair')
   assert.equal(await quote.getAttribute('target'),'_blank')
   assert.equal(await quote.getAttribute('rel'),'noopener')
   const explicit=await load('?lang=en','en')

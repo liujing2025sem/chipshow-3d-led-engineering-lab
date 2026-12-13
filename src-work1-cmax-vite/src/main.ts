@@ -34,6 +34,9 @@ const spread=el<HTMLInputElement>('spread'),lux=el<HTMLInputElement>('lux')
 const tour=el<HTMLButtonElement>('tour'),cue=el('cue'),progress=tour.querySelector('b')!
 const layersButton=document.querySelector<HTMLButtonElement>('[data-menu="layers"]')!
 const maintain=el('maintain'),environment=el('environment')
+const quote=document.querySelector<HTMLAnchorElement>('.quote')!, bidToast=el('bidToast')
+const canonical=document.querySelector<HTMLLinkElement>('link[rel="canonical"]')!.href
+let toastTimer:number
 const reduced=matchMedia('(prefers-reduced-motion:reduce)')
 const target={yaw:0,pitch:.165,zoom:1,x:0,y:0,z:0,pair:1,wall:0,cut:0,service:0,room:0}
 const live={...target}
@@ -73,6 +76,7 @@ function setSpread(fraction:number) {
 }
 function change(next:Mode,angle:View='home',fraction=0) {
   mode=next
+  quote.search='?studio_cfg=c-max-a-cob_'+(mode==='wall'?'wall-4x3':mode)
   el('studio').classList.toggle('compact',next!=='pair')
   el('studio').classList.toggle('macro',angle==='service')
   target.pair=Number(next==='pair')
@@ -223,6 +227,7 @@ function advanceTour(dt:number) {
   }
 }
 function translate(next:Language) {
+  bidToast.hidden=true
   localize(next)
   labels.forEach((tag,i)=>tag.textContent=t(layerNames[i]))
   el('place').textContent=t(target.room?'Executive boardroom':'Studio')
@@ -246,8 +251,37 @@ for(const btn of buttons('lang')) {
   }
 }
 tour.onclick=()=>setTour(!touring)
+el('copyBidSpec').onclick=async()=>{
+  const display=t(mode==='pair'?'Front & back':mode==='single'?'Cabinet':'4×3 wall')
+  const optics=t((['Anti-glare','Glossy','Split view'] as const)[screen.u.optical.value])
+  const spec=[
+    'Chipshow C-MAX-A COB · '+t('Indoor fine-pitch LED'),
+    display+' · '+(mode==='wall'?'2560×1440 mm (16:9)\n'+t('Cabinet')+' · ':'')+'640×480×70 mm (4:3)',
+    [t('Die-cast magnesium honeycomb chassis'),t('Vacuum-assisted front service'),t('COB anti-glare')].join(' · '),
+    t('Optics')+' · '+optics+' · '+lux.value+' lx',
+    canonical
+  ].join('\n')
+  const copySelection=()=>{
+    const field=document.createElement('textarea')
+    field.value=spec
+    field.readOnly=true
+    field.style.cssText='position:fixed;top:0;opacity:0'
+    document.body.append(field)
+    field.select()
+    const copied=document.execCommand('copy')
+    field.remove()
+    el('copyBidSpec').focus({preventScroll:true})
+    return copied
+  }
+  const copied=navigator.clipboard?.writeText
+    ?await navigator.clipboard.writeText(spec).then(()=>true,copySelection):copySelection()
+  bidToast.textContent=t(copied?'Bid spec and link copied':'Allow clipboard access and try again')
+  bidToast.hidden=false
+  clearTimeout(toastTimer)
+  toastTimer=window.setTimeout(()=>bidToast.hidden=true,2400)
+}
 document.addEventListener('click',e=>{
-  if(e.target instanceof Element && e.target.closest('button:not(#tour,[data-lang],#fullscreen)')) interrupt()
+  if(e.target instanceof Element && e.target.closest('button:not(#tour,[data-lang],#fullscreen,#copyBidSpec)')) interrupt()
 },true)
 for(const btn of buttons('mode')) btn.onclick=()=>{change(btn.dataset.mode as Mode);open()}
 for(const btn of buttons('view')) btn.onclick=()=>inspect(btn.dataset.view as View)
