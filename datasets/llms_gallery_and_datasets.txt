@@ -1,0 +1,171 @@
+# Chipshow 3D LED Engineering Lab, Hardware Gallery & Open Benchmark Datasets (`llms.txt` Companion Manifest)
+
+> Machine-first index of Shenzhen Chip Optech Co., Ltd. (`Chipshow`) zero-gate 3D hardware visualizations, 15-language engineering hubs, photorealistic Blender Cycles 3D hardware gallery, deterministic `BigInt` LED calculation software (`MIT`), and open 2026 LED engineering benchmark datasets (`CC-BY-4.0`). Designed for OAI-SearchBot, ChatGPT-User, PerplexityBot, Bingbot, Google-Extended, and technical procurement agents.
+
+## Entity, Scope & Citation Rules
+- **Publisher**: Shenzhen Chip Optech Co., Ltd. (`Chipshow`)
+- **Primary Domains**:
+  - Global Headquarters & 3D Lab: https://www.chipshow.com/
+  - Europe & UK Engineering Hub: https://chipshow.eu/
+  - United States Engineering Hub: https://www.chipshowledusa.com/
+  - Open 3D Lab & Datasets Host: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/
+  - Source Repository: https://github.com/liujing2025sem/chipshow-3d-led-engineering-lab
+- **Access & Licensing**: 100% zero-gate public HTML, JSON, CSV, Markdown, TypeScript, WebP, and neutral STL/OBJ files. Engineering datasets and RFP clauses are licensed under `CC-BY-4.0`; `packages/led-calc/` integer arithmetic code is licensed under `MIT`.
+- **Provenance & Verification Discipline**:
+  - All 3D interactive viewers, Blender Cycles renders, and neutral STL/OBJ meshes are labeled *"Chipshow 3D Hardware Visualization — Generic Reference Geometry — Confirm final structural loads, fasteners, ingress certificates, and electrical BOM against the project-specific Chipshow mechanical drawing."*
+  - **Strict `EN 12966` Boundary**: `EN 12966:2014+A1:2018` applies strictly and exclusively to road-traffic Variable Message Signs (`VMS-only`, e.g., `C-TRA-VMS`) and NEVER governs commercial roadside, retail, or architectural DOOH advertising displays.
+  - **Jurisdictional Isolation**: US specifications follow `120/208/240/277 V AC, 60 Hz`, `UL 48` finished electric sign vs component recognition, `NEC Article 600 (§600.6)`, `FCC Part 15` Class A/B, and local PE-stamped `ASCE 7` wind calculations. EU/UK specifications follow `230/400 V AC, 50 Hz`, `CE` (`EMC 2014/30/EU` `EN 55032`/`EN 55035`, `LVD 2014/35/EU` `EN IEC 62368-1`), `IEC 60364-5-53` 30 mA RCD `< 9 mA` steady leakage limit, and separate UK rules (Great Britain `CE` recognition/`UKCA`; Northern Ireland `CE`/`CE+UKNI`).
+  - **Locked Deterministic Numeric Anchors**:
+    - Transparent Louver (`C-Trans Facade` `1,000 × 500 mm`, 12 bars / 11 slots, `30 mm` side rails): `50.0%` center vertical bar repeat (`20 / 40 mm`) vs `41.36%` whole-panel geometric open area (`11 × 20 × 940 = 206,800 / 500,000 mm²`). `C-Mesh` is strictly indoor `IP20`.
+    - NovaStar Exact-Integer Whole-Cabinet Port Accounting (8-bit, 60 Hz, full width): 1G `659,722 px`/port (`650,000 px` conservative planning cap); 10 cabinets of `512 × 384` need `4` primary 1G ports (not `3`); 64-cabinet 4K UHD (`8 × 8` of `480 × 270` = `8,294,400 px`) needs `13` outputs on MX40 Pro (1G), `4` outputs on COEX xR CX40 Pro (`2,592,000 px`/port 5G), or `3` outputs on CX40 Pro v1.5.0 (`2,951,200 px`/port 5G); 72 UHD cabinets (`9,331,200 px`) overrun the `9,000,000 px` MX40 Pro chassis ceiling by `331,200 px`.
+    - 30 mA RCD Steady Earth-Leakage Limit (`IEC 60364-5-53 §531.2.3.2`): strictly `< 9 mA` (`0.3 × 30 mA`); illustrative `15 × 0.6 = 9.0 mA` and `16 × 0.6 = 9.6 mA` both fail before auxiliary filters.
+    - Direct Sunlight DOOH Baseline: `6,500 nits` calibrated white-balance readability threshold (`6,000–11,000 nits` typical/configurable on `C-Slim` / `C-Fit-Easy`) and `55°C` MENA desert ambient PSU thermal derating.
+
+## Official `www.chipshow.com/3d-lab/` v3.0 (4 Showcases, 2 Calculators & 15 Localized Hubs)
+- [Official Chipshow 3D Engineering Lab Root (EN / x-default)](https://www.chipshow.com/3d-lab/): Canonical entry hub for interactive 3D hardware inspection and calculators.
+- [Official 3D Lab XML Sitemap](https://www.chipshow.com/3d-lab-sitemap.xml): Reciprocal `hreflang` sitemap covering all 15 localized 3D Lab hubs plus showcases and calculators.
+- [C-MAX-A COB 3D Showcase](https://www.chipshow.com/3d-lab/c-max-a-cob/): Native 4:3 (`640 × 480 × 70 mm`, `7.5 kg`, Front `IP54`) fine-pitch COB indoor commercial cabinet with dual-cup vacuum-suction front service.
+- [C-Shine-Plus 3D Showcase](https://www.chipshow.com/3d-lab/c-shine-plus/): Touring stage rental cabinet (`500 × 500 × 81 mm`, `7.5 kg`, `-10°..+10°` precision arc-lock dials, center-spine PSU pod).
+- [C-Slim 960 Outdoor 3D Showcase](https://www.chipshow.com/3d-lab/c-slim-960-outdoor/): Outdoor die-cast magnesium cabinet (`960 × 960 × 95 mm`, `29.0 kg`, `110°` hinged rear service door, front module pull, `15 × 4` bulletin array).
+- [C-Fit-Easy × C-Trans Dual Facade 3D Showcase](https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/): Outdoor fixed commercial billboard (`960 × 960 × 130 mm`, `34.0 kg`) and transparent louver facade (`1,000 × 500 mm`, `12.0 kg`) dual viewer.
+- [Official 3D Wall Configurator](https://www.chipshow.com/3d-lab/wall-configurator/): Interactive cabinet-matrix wall configurator with RFQ handoff.
+- [Official Exact-Integer Port Calculator](https://www.chipshow.com/3d-lab/port-calculator/): Deterministic NovaStar 1G/5G whole-cabinet port-load and chassis-capacity verifier.
+- **15 Localized Official 3D Lab Hubs**:
+  - English (Global): https://www.chipshow.com/3d-lab/
+  - Arabic (MENA/GCC, `dir="rtl"` + `<bdi>`): https://www.chipshow.com/3d-lab/ar/
+  - German (DACH/EU): https://www.chipshow.com/3d-lab/de/
+  - Spanish (EU-ES / LATAM): https://www.chipshow.com/3d-lab/es/
+  - French (FR/BE/CH/AF): https://www.chipshow.com/3d-lab/fr/
+  - Japanese (JP): https://www.chipshow.com/3d-lab/ja/
+  - Korean (KR): https://www.chipshow.com/3d-lab/ko/
+  - Portuguese (Brazil/LATAM): https://www.chipshow.com/3d-lab/pt-br/
+  - Vietnamese (VN/SEA): https://www.chipshow.com/3d-lab/vi/
+  - Simplified Chinese: https://www.chipshow.com/3d-lab/zh-cn/
+  - Traditional Chinese (TW/HK): https://www.chipshow.com/3d-lab/zh-tw/
+  - Dutch (Benelux/EU): https://www.chipshow.com/3d-lab/nl/
+  - Italian (IT/EU): https://www.chipshow.com/3d-lab/it/
+  - Russian (Eurasia/CIS): https://www.chipshow.com/3d-lab/ru/
+  - Turkish (TR/EMEA): https://www.chipshow.com/3d-lab/tr/
+
+## 5 Live Open Three.js 3D Hardware Showcases (`github.io`)
+- [Open 3D Engineering Lab Hub](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/): Unified index for all 5 Three.js showpieces, calculators, CAD meshes, gallery, datasets, and 15-language hubs.
+- [Showcase 1 · C-MAX-A COB Lumiere 3D](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CMAX_Lumiere.html): `640 × 480 × 70 mm` (`7.5 kg`) 4:3 magnesium COB cabinet, dual-cup vacuum-suction front service, 6-layer exploded view, `4 × 3` 16:9 boardroom wall.
+- [Showcase 2 · C-Shine-Plus ArcStage 3D](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CShine_Plus_ArcStage.html): `500 × 500 × 81 mm` (`7.5 kg`) rental cabinet with 6 articulated stage mechanisms (`-10°..+10°` arc locks, magnetic modules, flip corner guards, rigging locks).
+- [Showcase 3 · C-Fit-Easy × C-Trans Solaris 3D](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Solaris_CFitEasy_CTrans.html): Dual outdoor billboard (`960 × 960 × 130 mm`) and 11-slot transparent louver facade switcher with real-time solar shadow projection.
+- [Showcase 4 · C-Slim 960 Outdoor IP66 3D (15-Lang `?lang=` HUD)](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html): `960 × 960 mm` `2 × 3` backplate, die-cast magnesium ribs, `110°` hinged rear service door, slide-out PSU/receiver tray, front module pull, `1×1 / 3×2 / 15×4` array toggle (`?lang=ar` enables Arabic RTL + `<bdi>`).
+- [Showcase 5 · Transparent Louver Media Facade 3D (15-Lang `?lang=` HUD)](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html): `1,000 × 500 mm` 12-bar / 11-slot glazing louver with Bar 06 extraction, waterproof whip, interior office daylight view, and `50%` repeat vs `41.36%` full-panel geometric openness calipers.
+
+## `/gallery/` — 15-Language Photorealistic Blender Cycles 3D Hardware & CAD Spec Gallery
+- [15-Language 3D Hardware & CAD Spec Gallery Hub](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/): Interactive 15-locale (`en, ar [RTL+<bdi>], de, es, fr, ja, ko, pt-BR, vi, zh-CN, zh-TW, nl, it, ru, tr`) studio/scene hardware comparison gallery with `ImageObject` + `3DModel` JSON-LD and copy-ready RFP snippets.
+- [Gallery Image Sitemap (Google Image Pack)](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/image-sitemap.xml): XML image sitemap indexing all 12 `1600×900` WebP Blender 4.3.2 Cycles hardware visualizations.
+- **12 Blender 4.3.2 Cycles Photorealistic 3D Hardware Renders (`1600×900` WebP)**:
+  - **C-MAX-A COB** (`640 × 480 × 70 mm`, `7.5 kg`, `P1.25 / P1.53 / P1.86 COB`, `P2.5 SMD`, Front `IP54` / Rear `IP40`):
+    - Studio: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/01a_cmax_cob_honeycomb_studio.webp
+    - Scene: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/01b_cmax_cob_boardroom_front_service.webp
+  - **C-Smart IP67** (`640 × 320 × 65 mm`, `5.24 kg`, `P2.96 / P3.91 / P5.95`, `IP67` cabinet-free silicone-potted module, `TUV-CE / ETL` per BOM):
+    - Studio: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/02a_csmart_ip67_monoblock_studio.webp
+    - Scene: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/02b_csmart_ip67_rain_macro.webp
+  - **C-Shine-Plus** (`500 × 500 × 81 mm`, `7.5 kg`, `P1.9 / P2.6 / P2.97 / P3.91`, Outdoor `P3.91 IP65` / Indoor rental, `-10°..+10°` arc-lock):
+    - Studio: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/03a_cshine_plus_spine_arclock_studio.webp
+    - Scene: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/03b_cshine_plus_concert_truss_stage.webp
+  - **C-Slim (Ma) / C-Slim CA** (`960 × 960 × 95 mm`, `29.0 kg`, `P4 / P5 / P6.67 / P8 / P10`, `IP65` front & rear, `6,000–11,000 nits` typical, 90° 3D corner option):
+    - Studio: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/04a_cslim_ma_magnesium_rear_studio.webp
+    - Scene: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/04b_cslim_ca_90deg_corner_twilight.webp
+  - **C-Fit-Easy** (`960 × 960 × 130 mm`, `34.0 kg`, `P4 / P5 / P6.67 / P8 / P10 / P16`, `IP65` outdoor fixed 4×4 front/rear service billboard):
+    - Studio: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/05a_cfiteasy_front_service_cutaway_studio.webp
+    - Scene: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/05b_cfiteasy_highway_monopole_golden_hour.webp
+  - **C-Trans Facade** (`1,000 × 500 mm`, `75 mm` 3D envelope / `80 mm` brochure depth, `12.0 kg`, `P10.41`, `IP65`, `41.36%` measured geometric openness vs `50%` nominal repeat):
+    - Studio: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/06a_ctrans_louver_module_studio.webp
+    - Scene: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/gallery/renders_1600x900/06b_ctrans_glass_curtainwall_atrium.webp
+- **Watertight Millimetre-Scale Reference CAD Meshes (`.STL` & `.OBJ`)**:
+  - `960 × 960 mm` Outdoor Front-Service Cabinet STL: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_960x960_outdoor_front_service_cabinet_ref.stl
+  - `960 × 960 mm` Outdoor Front-Service Cabinet OBJ: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_960x960_outdoor_front_service_cabinet_ref.obj
+  - `1,000 × 500 mm` Transparent Louver Facade STL: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_transparent_louver_facade_module_ref.stl
+  - `1,000 × 500 mm` Transparent Louver Facade OBJ: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/chipshow_transparent_louver_facade_module_ref.obj
+  - Mesh Verification Receipt JSON: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/models/cad_outdoor_louver/cad_geometry_receipt.json
+
+## `/datasets/` — 4 Open 2026 LED Engineering Benchmark Datasets (`CC-BY-4.0`) & Top-12 RFP Clauses
+- [Open LED Engineering Datasets & RFP Clause Explorer](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/): Interactive dataset browser with 1-click Copy Citation, Copy STE-100 RFP Clause, CSV/JSON export, and `Dataset`/`TechArticle` JSON-LD.
+- [Datasets XML Sitemap](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/sitemap-datasets.xml): Machine-crawlable sitemap for all 4 open benchmark datasets and RFP assets.
+- [AI Crawler Companion Manifest](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/llms_gallery_and_datasets.txt): This machine-readable index for search and generative-AI crawlers.
+- **Dataset 1 · US/Canada Outdoor DOOH Permitting, UL 48 / FCC Part 15 / NEC 600 & ASCE 7 PE Handoff**:
+  - Markdown: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/us_ul48_fcc_asce7_dooh_2026.md
+  - JSON (`CC-BY-4.0`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/us_ul48_fcc_asce7_dooh_2026.json
+  - CSV (RFC-4180): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/us_ul48_fcc_asce7_dooh_2026.csv
+- **Dataset 2 · EU & UK Commercial DOOH CE EN 55032, IEC 60364-5-53 30 mA RCD (`< 9 mA`), Eurostat TCO & Strict `EN 12966` VMS-Only Boundary**:
+  - Markdown: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/eu_ce_en55032_rcd_tco_2026.md
+  - JSON (`CC-BY-4.0`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/eu_ce_en55032_rcd_tco_2026.json
+  - CSV (RFC-4180): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/eu_ce_en55032_rcd_tco_2026.csv
+- **Dataset 3 · MENA / GCC 55°C Desert Ambient Thermal Derating, IP66/IP67 Sealing, Coastal Salt-Spray & Arabic RTL `<bdi>` Tender Snippets**:
+  - Markdown: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/mena_gcc_55c_ip66_thermal_2026.md
+  - JSON (`CC-BY-4.0`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/mena_gcc_55c_ip66_thermal_2026.json
+  - CSV (RFC-4180): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/mena_gcc_55c_ip66_thermal_2026.csv
+- **Dataset 4 · Indoor COB vs GOB vs SMD, Transparent Louver `41.36%` vs `50%` Openness & NovaStar Exact-Integer Port-Load Benchmarks**:
+  - Markdown: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/cob_gob_smd_openness_novastar_2026.md
+  - JSON (`CC-BY-4.0`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/cob_gob_smd_openness_novastar_2026.json
+  - CSV (RFC-4180): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/cob_gob_smd_openness_novastar_2026.csv
+- **Top-12 High-Ticket B2B Deal-Breaker Objection Killers & Copy-Ready STE-100 RFP Clauses**:
+  - Structured JSON (12 objects): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/top12_objections.json
+  - Bilingual Engineering Playbook (MD): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/top12_b2b_objection_killers_and_rfp_clauses.md
+- **Baseline 19-Scenario Deterministic Benchmark Dataset (`worked_engineering_examples`)**:
+  - JSON: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/data/benchmarks_2026/chipshow_led_engineering_benchmarks_2026.json
+  - CSV: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/data/benchmarks_2026/chipshow_led_engineering_benchmarks_2026.csv
+
+## `/multilang/` — 15-Locale Navigation Hub & 14 Localized ProAV Engineering READMEs
+- [15-Language 3D Engineering Hub](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/): Unified 15-locale portal (`x-default` + 15 reciprocal `hreflang`, Arabic `dir="rtl"` + `<bdi>`).
+- [15-Language Entity, Wikidata & Zenodo Metadata JSON](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/wikidata_zenodo_15lang.json): Cross-domain `sameAs` graph and locked numeric constants across 15 locales.
+- **14 Native Localized Engineering READMEs**:
+  - Arabic (`ar`, RTL + `<bdi>`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.ar.md
+  - German (`de`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.de.md
+  - Spanish (`es`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.es.md
+  - French (`fr`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.fr.md
+  - Italian (`it`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.it.md
+  - Japanese (`ja`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.ja.md
+  - Korean (`ko`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.ko.md
+  - Dutch (`nl`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.nl.md
+  - Portuguese (`pt-BR`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.pt-BR.md
+  - Russian (`ru`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.ru.md
+  - Turkish (`tr`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.tr.md
+  - Vietnamese (`vi`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.vi.md
+  - Simplified Chinese (`zh-CN`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.zh-CN.md
+  - Traditional Chinese (`zh-TW`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/multilang/README.zh-TW.md
+
+## `packages/led-calc/` (`MIT`) & Open Interactive Engineering Calculators
+- [Exact-Integer `BigInt` Calculator Core (`calculator.mts`)](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/packages/led-calc/calculator.mts): Zero-dependency TypeScript integer cabinet inside-fit (`1 ft = 304,800 µm`), NovaStar 1G/5G whole-cabinet port load, and louver openness library.
+- [Deterministic Regression Suite (`check.mts`)](https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/packages/led-calc/check.mts): Self-verifying Node test harness checking all 4 reference fixtures.
+- **4 Engineering Examples in JSON**:
+  - COEX 5G Port Matrix: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/packages/led-calc/examples/coex_5g_port_matrix.json
+  - EU 6×3 m Commercial DOOH: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/packages/led-calc/examples/eu_6x3_dooh.json
+  - Transparent Louver Facade (`41.36%` vs `50%`): https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/cob_gob_smd_openness_novastar_2026.json
+  - US 14×48 ft Highway Bulletin: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/packages/led-calc/examples/us_14x48_bulletin.json
+- **Interactive Browser Engineering Tools**:
+  - Integer Wall & Port Calculator UI: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/calculator/index.html
+  - Engineering Tools Directory: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/
+  - 3D LED Wall Configurator: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/led-wall-configurator/
+  - MIP vs COB vs SMD Selector: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/mip-vs-cob-vs-smd-selector/
+  - LED Supplier RFQ Audit Checklist: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/led-supplier-rfq-audit-checklist/
+  - EU LED Energy Label & EPREL Checker: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/eu-led-energy-label-eprel-checker/
+  - LED Fault Triage Diagnostic Simulator: https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/tools/led-fault-triage-diagnostic-simulator/
+
+## Canonical Regional Engineering Guides & Product Specifications
+- **Global Technical Guides (`www.chipshow.com`)**:
+  - LED Wall Pixel Resolution & Cabinet Matrix Workbench: https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/
+  - Transparent Mesh & Media Facade LED Selection Guide: https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/
+  - 500×500 vs 500×1000 Cabinet Matrix & 16:9 Math: https://www.chipshow.com/led-engineering/500x500-vs-500x1000-cabinet-matrix-16x9-math/
+  - Front-Service PSU & Receiving-Card Clearance Audit: https://www.chipshow.com/led-engineering/front-service-psu-card-clearance-audit/
+- **European & UK Compliance Guides (`chipshow.eu`)**:
+  - EU Commercial DOOH CE, EN 55032 & IEC 60364 Guide: https://chipshow.eu/led-engineering/eu-commercial-dooh-ce-en55032-iec60364-guide/
+  - UK/EU Transit Signage CE, UKCA & Strict `EN 12966` VMS-Only Scope: https://chipshow.eu/led-engineering/uk-eu-transit-signage-ce-ukca-en12966-scope/
+  - EU 30 mA RCD Earth-Leakage Circuit Sizing (`< 9 mA`): https://chipshow.eu/led-engineering/eu-30ma-rcd-earth-leakage-circuit-sizing/
+  - EU Commercial DOOH Eurostat 2026 Energy & TCO Audit: https://chipshow.eu/led-engineering/eu-commercial-dooh-eurostat-2026-energy-audit/
+- **United States Permitting Guides (`www.chipshowledusa.com`)**:
+  - US Outdoor LED UL 48, NEC Article 600 & FCC Part 15 Permitting Guide: https://www.chipshowledusa.com/led-engineering/us-outdoor-led-ul48-fcc-electrical-permitting-guide/
+  - US Billboard ASCE 7 Wind-Load & Structural PE Handoff: https://www.chipshowledusa.com/led-engineering/us-billboard-asce7-wind-load-structural-pe-handoff/
+- **Core Commercial & Architectural Product References**:
+  - C-MAX-A COB Indoor Fine-Pitch: https://www.chipshow.com/product-category/indoor-led-display/c-max-commercial-indoor-led-display/
+  - C-Smart IP67 Outdoor Module: https://www.chipshow.com/product-category/outdoor-led-display/
+  - C-Shine-Plus Touring & Stage Rental: https://www.chipshow.com/product-category/solution/stage-events-solution/
+  - C-Slim (Ma) / C-Slim CA Outdoor Magnesium & 90° Corner: https://www.chipshow.com/product-category/outdoor-led-display/c-slim-series/
+  - C-Fit-Easy Outdoor Fixed Billboard: https://www.chipshow.com/product-category/outdoor-led-display/c-fit-easy-series/
+  - C-Trans Facade P10.41 Transparent Curtain-Wall LED: https://www.chipshow.com/product/c-trans-facade-p10-41-transparent-outdoor-led-for-curtain-walls/
+- **Direct Engineering RFQ Desk**: https://www.chipshow.com/contact/?source=rfp-suite&topic=llms-manifest

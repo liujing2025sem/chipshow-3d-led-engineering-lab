@@ -1,0 +1,223 @@
+{
+  "schema_version": "chipshow_open_engineering_dataset_v2026.1",
+  "dataset_id": "mena_gcc_55c_ip66_thermal_2026",
+  "title": "2026 MENA & GCC 55°C Desert Ambient Thermal Derating, IP66 / IP67 Ingress Protection, Coastal Salt-Spray Checklist & Arabic RTL BDI Tender Clause Benchmark",
+  "license": "CC-BY-4.0",
+  "publisher": "Shenzhen Chip Optech Co., Ltd. (Chipshow)",
+  "generated_date": "2026-12-13",
+  "data_class": "worked_engineering_examples",
+  "canonical_url": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/datasets/",
+  "scope_boundary": "Deterministic thermal derating, dust/water ingress (IEC 60529 IP66 / IP67), and coastal marine corrosion specification benchmark for GCC and wider MENA outdoor LED deployments (Saudi Arabia 230/400V 60Hz; UAE, Qatar, Kuwait, Oman, Bahrain 230/400V or 240/415V 50Hz). Includes copy-ready Arabic dir=\"rtl\" tender clauses with BDI isolation on all model codes, dimensions, units, and ratings. Confirm exact PSU derating curves, IP66/IP67 option code, and ISO 9227 salt-mist test hours per project ('Verify on project BOM').",
+  "arabic_rtl_tender_clauses": [
+    {
+      "clause_id": "AR-RFP-01",
+      "dir": "rtl",
+      "lang": "ar",
+      "topic_en": "55°C Desert Thermal Derating & 6,500 nits Direct-Sunlight Luminance",
+      "html_rtl_bdi": "<div dir=\"rtl\" lang=\"ar\">يجب أن تُصمَّم خزائن العرض الخارجية بمقاس <bdi>960 × 960 mm</bdi> من سبائك المغنيسيوم أو الألمنيوم المصبوب بتبديد حراري مباشر بدون الاعتماد على وحدات تكييف خارجية مغلقة، مع تحقيق سطوع نهاري معاير قدره <bdi>6,500 nits</bdi> وتفعيل منحنى خفض حراري تلقائي آمن عند درجة حرارة محيطة تصل إلى <bdi>55°C</bdi> ودرجة حماية <bdi>IP66</bdi>.</div>"
+    },
+    {
+      "clause_id": "AR-RFP-02",
+      "dir": "rtl",
+      "lang": "ar",
+      "topic_en": "IP66 / IP67 Sandstorm (Haboob) & Monsoon Water-Jet Sealing",
+      "html_rtl_bdi": "<div dir=\"rtl\" lang=\"ar\">تخضع الواجهة الأمامية والخلفية لخزانة <bdi>C-Slim</bdi> بمقاس <bdi>960 × 960 mm</bdi> لدرجة إحكام <bdi>IP66</bdi> ضد العواصف الرملية ونفث المياه القوي وفق <bdi>IEC 60529</bdi>، أو وحدة <bdi>C-Smart</bdi> المصبوبة بالكامل بدرجة <bdi>IP67</bdi> ومقاس <bdi>640 × 320 mm</bdi> في المواقع المكشوفة عالية الرطوبة.</div>"
+    },
+    {
+      "clause_id": "AR-RFP-03",
+      "dir": "rtl",
+      "lang": "ar",
+      "topic_en": "Red Sea & Arabian Gulf Coastal Salt-Spray Corrosion Protection",
+      "html_rtl_bdi": "<div dir=\"rtl\" lang=\"ar\">في المواقع الساحلية الواقعة ضمن نطاق <bdi>5 km</bdi> من الخليج العربي أو البحر الأحمر وعند حرارة محيطة تبلغ <bdi>55°C</bdi>، يُشترط استخدام براغي فولاذ مقاوم للصدأ <bdi>A4 / AISI 316</bdi> وطلاء واقٍ للوحات الإلكترونية ومواصفة مقاومة رذاذ الملح وفق <bdi>ISO 9227 / ASTM B117</bdi> مع التحقق من ساعات الاختبار في جدول الكميات.</div>"
+    }
+  ],
+  "rows": [
+    {
+      "row_id": "MENA-01",
+      "scenario_code": "Thermal_35C_Baseline_Full_6500Nits",
+      "ambient_temp_c": 35,
+      "solar_irradiance_w_m2": 800,
+      "chipshow_series": "C-Slim 960 Outdoor / C-Fit-Easy",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 100.0,
+      "sustained_luminance_nits": 6500,
+      "luminance_command_pct": 100.0,
+      "environment_check": "Standard GCC spring/winter daylight; 100% PSU rating, <= 75% design load factor",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">تشغيل قياسي بسطوع <bdi>6,500 nits</bdi> ومقاس <bdi>960 × 960 mm</bdi> وحماية <bdi>IP66</bdi> عند <bdi>35°C</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-02",
+      "scenario_code": "Thermal_45C_PreSummer_Headroom_Hold",
+      "ambient_temp_c": 45,
+      "solar_irradiance_w_m2": 950,
+      "chipshow_series": "C-Slim 960 Outdoor",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 92.0,
+      "sustained_luminance_nits": 6500,
+      "luminance_command_pct": 100.0,
+      "environment_check": "25%+ PSU sizing headroom maintains full 6,500 nits without breaker stress at 45°C",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">ثبات السطوع عند <bdi>6,500 nits</bdi> لخزانة <bdi>960 × 960 mm</bdi> بدرجة <bdi>IP66</bdi> حتى <bdi>45°C</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-03",
+      "scenario_code": "Thermal_50C_Direct_Sun_Magnesium_Fin",
+      "ambient_temp_c": 50,
+      "solar_irradiance_w_m2": 1000,
+      "chipshow_series": "C-Slim (Ma) / C-Slim CA",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 80.0,
+      "sustained_luminance_nits": 5850,
+      "luminance_command_pct": 90.0,
+      "environment_check": "50°C shade + 1,000 W/m2 solar load; auto-LUT trims 10% luminance to hold PSU within 80% curve",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">خفض حراري متدرج إلى <bdi>5,850 nits</bdi> لخزانة المغنيسيوم <bdi>960 × 960 mm</bdi> عند <bdi>50°C</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-04",
+      "scenario_code": "Thermal_55C_GCC_Peak_Auto_Derating",
+      "ambient_temp_c": 55,
+      "solar_irradiance_w_m2": 1050,
+      "chipshow_series": "C-Slim 960 Outdoor",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 70.0,
+      "sustained_luminance_nits": 5200,
+      "luminance_command_pct": 80.0,
+      "environment_check": "55°C extreme desert peak; closed-loop thermal curve caps at 80% (5,200 vs 6,500 nits) preventing shutdown",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">حماية حرارية تلقائية عند <bdi>55°C</bdi> لخزانة <bdi>960 × 960 mm</bdi> بمعيار <bdi>IP66</bdi> وسطوع مرجعي <bdi>6,500 nits</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-05",
+      "scenario_code": "Thermal_55C_Monoblock_CSmart_IP67",
+      "ambient_temp_c": 55,
+      "solar_irradiance_w_m2": 1050,
+      "chipshow_series": "C-Smart Monoblock",
+      "cabinet_dimensions_mm": "640 × 320 mm",
+      "ingress_rating": "IP67",
+      "psu_derated_capacity_pct": 70.0,
+      "sustained_luminance_nits": 5200,
+      "luminance_command_pct": 80.0,
+      "environment_check": "Cabinet-free open-back airflow + silicone-potted IP67 module avoids hot-air box recirculation at 55°C",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">وحدة <bdi>C-Smart</bdi> بدون خزانة بمقاس <bdi>640 × 320 mm</bdi> وإحكام <bdi>IP67</bdi> عند حرارة <bdi>55°C</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-06",
+      "scenario_code": "Internal_65C_Overtemp_LimpHome_Guard",
+      "ambient_temp_c": 60,
+      "solar_irradiance_w_m2": 1050,
+      "chipshow_series": "C-Slim / C-Fit-Easy / C-Smart",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 50.0,
+      "sustained_luminance_nits": 3250,
+      "luminance_command_pct": 50.0,
+      "environment_check": "Emergency internal sensor >65°C step-down to 50% (3,250 nits) + SNMP/receiving-card alarm before contactor trip",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">حماية طوارئ عند تجاوز الحرارة الداخلية <bdi>65°C</bdi> مع إنذار مراقبة فوري لخزانة <bdi>960 × 960 mm</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-07",
+      "scenario_code": "Ingress_Haboob_FineSilica_IP66_Gasket",
+      "ambient_temp_c": 55,
+      "solar_irradiance_w_m2": 1000,
+      "chipshow_series": "C-Slim 960 Outdoor",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 70.0,
+      "sustained_luminance_nits": 5200,
+      "luminance_command_pct": 80.0,
+      "environment_check": "IEC 60529 IP66 dust-tight (6) + 100 L/min water-jet (6) sealing blocks fine desert silica ingress into PSU pod",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">إحكام كامل ضد الغبار والعواصف الرملية بدرجة <bdi>IP66</bdi> ومقاس <bdi>960 × 960 mm</bdi> وسطوع <bdi>5,200 nits</bdi> حتى <bdi>55°C</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-08",
+      "scenario_code": "Coastal_SaltSpray_5km_Marine_Shoreline",
+      "ambient_temp_c": 50,
+      "solar_irradiance_w_m2": 950,
+      "chipshow_series": "C-Slim / C-Smart Coastal Spec",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66 / IP67",
+      "psu_derated_capacity_pct": 80.0,
+      "sustained_luminance_nits": 5850,
+      "luminance_command_pct": 90.0,
+      "environment_check": "<5 km Red Sea / Arabian Gulf shoreline: A4/316 stainless hardware, conformal PCB coat, ISO 9227 / ASTM B117 spec",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">مواصفة مقاومة رذاذ الملح الساحلي <bdi>ISO 9227</bdi> وبراغي <bdi>AISI 316</bdi> مع حماية <bdi>IP66</bdi> / <bdi>IP67</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-09",
+      "scenario_code": "GCC_Mains_KSA_60Hz_vs_UAE_Qatar_50Hz",
+      "ambient_temp_c": 55,
+      "solar_irradiance_w_m2": 1000,
+      "chipshow_series": "C-Slim / C-Fit-Easy / C-Smart",
+      "cabinet_dimensions_mm": "960 × 960 mm",
+      "ingress_rating": "IP66",
+      "psu_derated_capacity_pct": 70.0,
+      "sustained_luminance_nits": 5200,
+      "luminance_command_pct": 80.0,
+      "environment_check": "KSA 230/400V 60Hz vs UAE/Qatar/Kuwait/Oman 230/400V 50Hz; 100-240 VAC 50/60Hz wide-input PSU + SPD Type 2",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">توافق تغذية كهربائية <bdi>220–240V 50/60Hz</bdi> مع مانع صواعق <bdi>SPD Type 2</bdi> عند <bdi>55°C</bdi>.</span>",
+      "bom_verification": "Verify on project BOM"
+    },
+    {
+      "row_id": "MENA-10",
+      "scenario_code": "Glazing_Louver_41_36pct_Atrium_Airflow",
+      "ambient_temp_c": 50,
+      "solar_irradiance_w_m2": 950,
+      "chipshow_series": "C-Trans Facade P10.41",
+      "cabinet_dimensions_mm": "1,000 × 500 mm",
+      "ingress_rating": "IP65",
+      "psu_derated_capacity_pct": 80.0,
+      "sustained_luminance_nits": 5500,
+      "luminance_command_pct": 90.0,
+      "environment_check": "11 true 20 mm open slots (41.36% full-panel physical openness vs 50% blade repeat) exhaust solar cavity heat",
+      "arabic_rtl_bdi_clause": "<span dir=\"rtl\" lang=\"ar\">واجهة شفافة بمقاس <bdi>1,000 × 500 mm</bdi> ونسبة نفاذية هندسية فعلية <bdi>41.36%</bdi> مقابل <bdi>50%</bdi> اسمية.</span>",
+      "bom_verification": "Verify on project BOM"
+    }
+  ],
+  "citations": [
+    {
+      "id": "CIT-MENA-01",
+      "title": "Chipshow Arabic Outdoor Full-Color LED Display Hub (RTL)",
+      "source_type": "Chipshow Arabic Canonical Page",
+      "standard_or_reference": "MENA / GCC Outdoor LED Specifications (ar)",
+      "url": "https://www.chipshow.com/ar/full-color-outdoor-led-display/"
+    },
+    {
+      "id": "CIT-MENA-02",
+      "title": "Chipshow Arabic Mesh vs Transparent LED Facades Engineering Guide (RTL)",
+      "source_type": "Chipshow Arabic Facade Guide",
+      "standard_or_reference": "Curtain-Wall Daylight & Wind Permeability (ar)",
+      "url": "https://www.chipshow.com/ar/mesh-vs-transparent-led-facades/"
+    },
+    {
+      "id": "CIT-MENA-03",
+      "title": "Interactive 3D C-Slim 960 Outdoor IP66 Showcase (Arabic RTL + BDI HUD)",
+      "source_type": "Zero-Gate 3D Mechanical Verification",
+      "standard_or_reference": "960 × 960 mm / IP66 / ?lang=ar RTL HUD",
+      "url": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_CSlim_960_Outdoor_IP66_3D.html?lang=ar"
+    },
+    {
+      "id": "CIT-MENA-04",
+      "title": "Interactive 3D Transparent Louver Media Facade Showcase (Arabic RTL + BDI HUD)",
+      "source_type": "Zero-Gate 3D Curtain-Wall Verification",
+      "standard_or_reference": "1,000 × 500 mm / 41.36% Measured Openness / ?lang=ar",
+      "url": "https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/showcases/Chipshow_Transparent_Louver_MediaFacade_3D.html?lang=ar"
+    },
+    {
+      "id": "CIT-MENA-05",
+      "title": "Chipshow Official 3D Lab — C-Slim 960 Outdoor",
+      "source_type": "Official 3D Engineering Lab",
+      "standard_or_reference": "Die-Cast Outdoor Cabinet Mechanical Inspection",
+      "url": "https://www.chipshow.com/3d-lab/c-slim-960-outdoor/"
+    }
+  ]
+}
