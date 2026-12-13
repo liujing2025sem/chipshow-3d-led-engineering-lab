@@ -1,0 +1,165 @@
+{
+  "label": "Generic Reference Geometry — Confirm Project Mechanical Drawing per BOM",
+  "units": "mm",
+  "axes": "X width, Y depth, Z height",
+  "models": [
+    {
+      "name": "chipshow_960x960_outdoor_front_service_cabinet_ref",
+      "size_whd_mm": [
+        960,
+        960,
+        110
+      ],
+      "parameters": {
+        "rim_mm": 56,
+        "corner_bosses": 4,
+        "slotted_lugs": 4,
+        "front_lands": [
+          4,
+          4
+        ],
+        "front_y_mm": 18,
+        "extraction": "-Y"
+      },
+      "files": [
+        {
+          "file": "chipshow_960x960_outdoor_front_service_cabinet_ref.stl",
+          "sha256": "5040ccf808121cb49c13cf8b90c1640105998ef93f4d0cd10c7564bcb8d355a9",
+          "bounds_xyz_mm": [
+            [
+              0.0,
+              960.0
+            ],
+            [
+              0.0,
+              110.0
+            ],
+            [
+              0.0,
+              960.0
+            ]
+          ],
+          "vertices": 7738,
+          "triangles": 15504,
+          "edges": 23256,
+          "nonfinite": 0,
+          "degenerate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "watertight": true,
+          "connected_surface": true,
+          "outward_normals": true,
+          "signed_volume_mm3": 32817376
+        },
+        {
+          "file": "chipshow_960x960_outdoor_front_service_cabinet_ref.obj",
+          "sha256": "78d680b120c943657bdb7f8eb915aed95d50f19c1bfd9488b4a93f6330e94bda",
+          "bounds_xyz_mm": [
+            [
+              0.0,
+              960.0
+            ],
+            [
+              0.0,
+              110.0
+            ],
+            [
+              0.0,
+              960.0
+            ]
+          ],
+          "vertices": 7738,
+          "triangles": 15504,
+          "edges": 23256,
+          "nonfinite": 0,
+          "degenerate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "watertight": true,
+          "connected_surface": true,
+          "outward_normals": true,
+          "signed_volume_mm3": 32817376
+        }
+      ]
+    },
+    {
+      "name": "chipshow_transparent_louver_facade_module_ref",
+      "size_whd_mm": [
+        1000,
+        500,
+        75
+      ],
+      "parameters": {
+        "rail_mm": 30,
+        "flange_mm": 20,
+        "bars": 12,
+        "bar_face_mm": 20,
+        "pitch_mm": 40,
+        "gap_mm": 20,
+        "internal_gaps": 11,
+        "end_slack_mm": 0,
+        "open_mm2": 206800
+      },
+      "files": [
+        {
+          "file": "chipshow_transparent_louver_facade_module_ref.stl",
+          "sha256": "6fffaa0d92f7ff364abbce346c2f4c1b83391919bc0fd36bff84ae28d380eeda",
+          "bounds_xyz_mm": [
+            [
+              0.0,
+              1000.0
+            ],
+            [
+              0.0,
+              75.0
+            ],
+            [
+              0.0,
+              500.0
+            ]
+          ],
+          "vertices": 1016,
+          "triangles": 2072,
+          "edges": 3108,
+          "nonfinite": 0,
+          "degenerate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "watertight": true,
+          "connected_surface": true,
+          "outward_normals": true,
+          "signed_volume_mm3": 12409200
+        },
+        {
+          "file": "chipshow_transparent_louver_facade_module_ref.obj",
+          "sha256": "0f409c4058b17fec087354870b2307c08c06be2a496ea4c11fc03f88d5c94532",
+          "bounds_xyz_mm": [
+            [
+              0.0,
+              1000.0
+            ],
+            [
+              0.0,
+              75.0
+            ],
+            [
+              0.0,
+              500.0
+            ]
+          ],
+          "vertices": 1016,
+          "triangles": 2072,
+          "edges": 3108,
+          "nonfinite": 0,
+          "degenerate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "watertight": true,
+          "connected_surface": true,
+          "outward_normals": true,
+          "signed_volume_mm3": 12409200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "Generic Reference Geometry — Confirm Project Mechanical Drawing per BOM",
+  "pitch_um": "40000",
+  "gap_um": "20000",
+  "repeat_fraction": "20/40",
+  "face_mm": [
+    1000,
+    500
+  ],
+  "bars": 12,
+  "rail_mm": 30,
+  "flange_mm": 20,
+  "open_area_mm2": 206800,
+  "scope": "Projected voids only. Open fraction is not a direct wind-load reduction factor or optical transmission."
+}
