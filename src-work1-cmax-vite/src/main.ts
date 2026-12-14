@@ -36,7 +36,6 @@ const layersButton=document.querySelector<HTMLButtonElement>('[data-menu="layers
 const maintain=el('maintain'),environment=el('environment')
 const quote=document.querySelector<HTMLAnchorElement>('.quote')!, bidToast=el('bidToast')
 const canonical=document.querySelector<HTMLLinkElement>('link[rel="canonical"]')!.href
-let toastTimer:number
 const reduced=matchMedia('(prefers-reduced-motion:reduce)')
 const target={yaw:0,pitch:.165,zoom:1,x:0,y:0,z:0,pair:1,wall:0,cut:0,service:0,room:0}
 const live={...target}
@@ -76,7 +75,7 @@ function setSpread(fraction:number) {
 }
 function change(next:Mode,angle:View='home',fraction=0) {
   mode=next
-  quote.search='?studio_cfg=c-max-a-cob_'+(mode==='wall'?'wall-4x3':mode)
+  if(next!=='wall') el('csSizes').querySelector('input')!.checked=true
   el('studio').classList.toggle('compact',next!=='pair')
   el('studio').classList.toggle('macro',angle==='service')
   target.pair=Number(next==='pair')
@@ -86,6 +85,7 @@ function change(next:Mode,angle:View='home',fraction=0) {
   focus(angle)
   mark('mode',mode)
   el('dimensions').textContent=mode==='wall'?'2560 × 1440 mm · 16:9':'640 × 480 × 70 mm · 4:3'
+  updateQuote()
   maintain.setAttribute('aria-pressed',String(angle==='service'))
   maintain.querySelector('span')!.textContent=t(target.service?'Reinstall':'Front service')
 }
@@ -133,6 +133,7 @@ function setEnvironment(room:boolean) {
   el('place').textContent=t(room?'Executive boardroom':'Studio')
   environment.title=el('place').textContent
   environment.querySelector('svg')!.outerHTML=icon(room?'room':'studio')
+  updateQuote()
   if(room) meeting.render(renderer,camera.aspect,lux.valueAsNumber)
 }
 function setContent(index:number) {
@@ -143,12 +144,14 @@ function setContent(index:number) {
 function setOptical(index:number) {
   screen.u.optical.value=index
   mark('ag',String(index))
+  updateQuote()
 }
 function setLight(value:number) {
   lux.valueAsNumber=value
   screen.u.illumination.value=value
   if(target.room) meeting.render(renderer,camera.aspect,value)
   el('reading').textContent=value+' lx'
+  updateQuote()
   if(touring) cue.querySelector('output')!.textContent=value+' lx'
 }
 
@@ -229,6 +232,7 @@ function advanceTour(dt:number) {
 function translate(next:Language) {
   bidToast.hidden=true
   localize(next)
+  updateQuote()
   labels.forEach((tag,i)=>tag.textContent=t(layerNames[i]))
   el('place').textContent=t(target.room?'Executive boardroom':'Studio')
   environment.title=el('place').textContent
@@ -238,6 +242,111 @@ function translate(next:Language) {
   tourText()
   locate()
 }
+// The viewer supplies the grid. Only a closed set of Studio v1 fields enters the URL.
+const csDrawer=el('csQuoteDrawer')
+const csTrigger=document.querySelector<HTMLButtonElement>('.cs-trigger')!
+const csSummary=csDrawer.querySelector<HTMLPreElement>('.cs-qspec')!
+const csDirect=el<HTMLAnchorElement>('csQuoteDirect')
+const csStatus=el('csCopyStatus')
+const csMarket=csDrawer.querySelectorAll<HTMLInputElement>('input[name="market"]')
+function updateQuote(){
+  const market=Array.from(csMarket).find(radio=>radio.checked)?.value
+  if(market!=='EU'&&market!=='US') throw Error('Choose a project market (EU or US)')
+  const eu=market==='EU'
+  const standard=eu?'CE':'UL 48'
+  const hz=eu?50:60
+  const wall=mode==='wall'
+  el('csSizes').hidden=!wall
+  const large=wall&&el<HTMLInputElement>('csLarge').checked
+  const cols=wall?(large?8:4):1, rows=wall?(large?6:3):1
+  const wMm=cols*640, hMm=rows*480, phases=1, siteV=eu?230:240
+  // Canonical intentCodec order. All fields are ASCII and independent of interface language.
+  const intent={
+    bitDepth:8,catalogVersion:'2026q2-139c0c21a435',controller:'novastar',
+    envDomain:'indoor',fps:60,hMm,lamp:'std',market,packMode:null,phases,
+    pitchUm:1250,productId:'d1-fixed-3c8f80a13b57d97c7c28',shape:{kind:'flat'},siteV,tier:'standard',v:1,wMm
+  }
+  const token=btoa(JSON.stringify(intent)).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'')
+  quote.href=csDirect.href='https://www.chipshow.com/contact/?studio_cfg='+token
+  const supply=market+' · '+siteV+'V · '+phases+t('-phase')+' · '+hz+'Hz'
+  const voltages=eu?[230,400]:[120,208,240,277]
+  el('csVoltage').replaceChildren(...voltages.map(volts=>{
+    const option=document.createElement('span')
+    option.textContent=volts+'V'
+    option.setAttribute('aria-current',String(volts===siteV))
+    return option
+  }))
+  el('csStandard').textContent=standard
+  const display=t(mode==='pair'?'Front & back':wall?'4×3 wall':target.cut?'Exploded view':'Cabinet')
+  const optics=t((['Anti-glare','Glossy','Split view'] as const)[screen.u.optical.value])
+  const lines=[
+    'Chipshow C-MAX-A COB · P1.25',
+    cols+'×'+rows+' · '+wMm+'×'+hMm+' mm · '+(wall?'16:9':'4:3'),
+    '640×480×70 mm · '+t('Die-cast magnesium honeycomb chassis'),
+    t('Viewing')+' · '+display+' · '+t(target.room?'Executive boardroom':'Studio'),
+    t('Vacuum-assisted front service')+' · '+t(target.service?'Module removed':'Module seated'),
+    t('Optics')+' · '+optics+' · '+lux.value+' lx'
+  ]
+  lines.push(t('Site supply')+' · '+supply,t('Documentation requested')+' · '+standard)
+
+  const spec=lines.join('\n')
+  csSummary.textContent=spec
+  const body=encodeURIComponent(spec)
+  el<HTMLAnchorElement>('csWhatsApp').href='https://wa.me/8618148555033?text='+body
+  el<HTMLAnchorElement>('csEmail').href='mailto:manager@chipshow.com?subject='+encodeURIComponent(t('Quote and CAD request')+' · '+lines[0])+'&body='+body
+}
+csDrawer.onchange=updateQuote
+csTrigger.addEventListener('click',()=>{
+  interrupt()
+  updateQuote()
+  csStatus.hidden=true
+  csDrawer.scrollTop=0
+})
+if(!Object.hasOwn(HTMLElement.prototype,'popover')){
+  const setOpen=(open:boolean)=>{
+    csDrawer.classList.toggle('is-open',open)
+    csTrigger.setAttribute('aria-expanded',String(open))
+    if(open) csDrawer.querySelector('button')!.focus()
+    else csTrigger.focus({preventScroll:true})
+  }
+  csTrigger.setAttribute('aria-expanded','false')
+  csTrigger.onclick=()=>setOpen(!csDrawer.classList.contains('is-open'))
+  csDrawer.querySelector('button')!.onclick=()=>setOpen(false)
+  document.addEventListener('pointerdown',event=>{
+    if(csDrawer.classList.contains('is-open')&&!event.composedPath().includes(csDrawer)&&!event.composedPath().includes(csTrigger)) setOpen(false)
+  })
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape'&&csDrawer.classList.contains('is-open')) setOpen(false)
+  })
+}
+let toastTimer:number
+async function copySpec(withLink:boolean){
+  const button=el(withLink?'copyBidSpec':'csDrawerCopy')
+  const toast=withLink?bidToast:csStatus
+  const spec=csSummary.textContent+(withLink?'\n'+canonical:'')
+  const copySelection=()=>{
+    const field=document.createElement('textarea')
+    field.readOnly=true
+    field.value=spec
+    field.style.cssText='position:fixed;top:0;opacity:0'
+    button.after(field)
+    field.select()
+    const copied=document.execCommand('copy')
+    field.remove()
+    button.focus({preventScroll:true})
+    return copied
+  }
+  const copied=navigator.clipboard?.writeText
+    ?await navigator.clipboard.writeText(spec).then(()=>true,copySelection):copySelection()
+  bidToast.hidden=csStatus.hidden=true
+  toast.textContent=copied?(withLink?t('Bid spec and link copied'):t('Bid spec copied')):t('Allow clipboard access and try again')
+  toast.hidden=false
+  clearTimeout(toastTimer)
+  toastTimer=window.setTimeout(()=>toast.hidden=true,2400)
+}
+el('copyBidSpec').onclick=()=>copySpec(true)
+el('csDrawerCopy').onclick=()=>copySpec(false)
+
 addIcons()
 translate(language)
 for(const btn of buttons('lang')) {
@@ -245,41 +354,13 @@ for(const btn of buttons('lang')) {
   if(next!=='en' && next!=='zh') throw Error('Invalid language option '+next)
   btn.onclick=()=>{
     translate(next)
+    if(location.protocol==='file:') return
     const url=new URL(location.href)
     url.searchParams.set('lang',next)
     history.replaceState(history.state,'',url)
   }
 }
 tour.onclick=()=>setTour(!touring)
-el('copyBidSpec').onclick=async()=>{
-  const display=t(mode==='pair'?'Front & back':mode==='single'?'Cabinet':'4×3 wall')
-  const optics=t((['Anti-glare','Glossy','Split view'] as const)[screen.u.optical.value])
-  const spec=[
-    'Chipshow C-MAX-A COB · '+t('Indoor fine-pitch LED'),
-    display+' · '+(mode==='wall'?'2560×1440 mm (16:9)\n'+t('Cabinet')+' · ':'')+'640×480×70 mm (4:3)',
-    [t('Die-cast magnesium honeycomb chassis'),t('Vacuum-assisted front service'),t('COB anti-glare')].join(' · '),
-    t('Optics')+' · '+optics+' · '+lux.value+' lx',
-    canonical
-  ].join('\n')
-  const copySelection=()=>{
-    const field=document.createElement('textarea')
-    field.value=spec
-    field.readOnly=true
-    field.style.cssText='position:fixed;top:0;opacity:0'
-    document.body.append(field)
-    field.select()
-    const copied=document.execCommand('copy')
-    field.remove()
-    el('copyBidSpec').focus({preventScroll:true})
-    return copied
-  }
-  const copied=navigator.clipboard?.writeText
-    ?await navigator.clipboard.writeText(spec).then(()=>true,copySelection):copySelection()
-  bidToast.textContent=t(copied?'Bid spec and link copied':'Allow clipboard access and try again')
-  bidToast.hidden=false
-  clearTimeout(toastTimer)
-  toastTimer=window.setTimeout(()=>bidToast.hidden=true,2400)
-}
 document.addEventListener('click',e=>{
   if(e.target instanceof Element && e.target.closest('button:not(#tour,[data-lang],#fullscreen,#copyBidSpec)')) interrupt()
 },true)
@@ -313,6 +394,7 @@ maintain.onclick=()=>{
 spread.oninput=()=>{
   setSpread(spread.valueAsNumber/100)
   if(view!=='cut') focus('cut')
+  updateQuote()
 }
 el('pack').onclick=()=>{change('single');open()}
 el('unpack').onclick=()=>change('single','cut',1)
@@ -430,7 +512,7 @@ function frame(now:number) {
   size=lerp(dist,whole,wall)/live.zoom
   const radius=size*.5/Math.tan(T.MathUtils.degToRad(camera.fov*.5))
   camera.near=Math.max(8,.044*radius)
-  camera.view!.offsetY=-height*lerp(width<=760 && height>570?.038:.009,.005,room*portrait)
+  camera.view!.offsetY=-height*lerp(width<=900 && height>570?.035:.028,.005,room*portrait)
   camera.updateProjectionMatrix()
   center.set(live.x+service*112,live.y-32*cut,live.z+service*123)
   camera.position.setFromSphericalCoords(radius,Math.PI/2-pitch,yaw).add(center)

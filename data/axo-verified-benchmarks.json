@@ -1,0 +1,3031 @@
+{
+  "release": "20261214-3d-lab-v4.1-signage-rental",
+  "catalogVersion": "2026q2-139c0c21a435",
+  "cases": [
+    {
+      "id": "us-bulletin",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en"
+      },
+      "expected": {
+        "sku": "p10",
+        "fit": {
+          "cols": 15,
+          "rows": 4,
+          "count": 60,
+          "joints": 101,
+          "widthMm": 14400,
+          "heightMm": 3840,
+          "areaM2": 55.296,
+          "gapWUm": 230400,
+          "gapHUm": 427200,
+          "exact": false
+        },
+        "supply": {
+          "siteV": 240,
+          "phases": 1,
+          "hz": 60
+        },
+        "sun": {
+          "l65": 6800,
+          "l50": 6120,
+          "glare": 1273.2395447351628,
+          "acr": 5.8020798171601,
+          "required": 6664,
+          "meets": true
+        },
+        "night": {
+          "delta": 0.28,
+          "pass": true
+        },
+        "wind": {
+          "pressurePa": 980.8,
+          "forceKN": 50.9395820544
+        },
+        "rcd": null,
+        "power": {
+          "averageW": 6360,
+          "weightKg": 1740,
+          "peakW": 19380,
+          "peakA": 85,
+          "designA": 106.25,
+          "branchV": 240,
+          "blocked": false,
+          "thermal": 11,
+          "capacity": 11,
+          "circuits": 6
+        },
+        "operating": {
+          "daily": 40,
+          "annual": 14600,
+          "saved": 4380,
+          "saving": 62.5,
+          "costs": [
+            {
+              "rate": 0.19,
+              "cost": 2774
+            },
+            {
+              "rate": 0.2,
+              "cost": 2920
+            },
+            {
+              "rate": 0.21,
+              "cost": 3066
+            }
+          ]
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1 · P10 · OAAA 250 ft · ASCE 7-22"
+    },
+    {
+      "id": "de-facade",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de"
+      },
+      "expected": {
+        "fit": {
+          "cols": 6,
+          "rows": 3,
+          "count": 18,
+          "joints": 27,
+          "widthMm": 5760,
+          "heightMm": 2880,
+          "areaM2": 16.5888,
+          "gapWUm": 240000,
+          "gapHUm": 120000,
+          "exact": false
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "wind": {
+          "pressurePa": 937.5,
+          "forceKN": 27.9936
+        },
+        "night": null,
+        "rcd": {
+          "totalUa": 8400,
+          "limit": 14,
+          "pass": true
+        },
+        "power": {
+          "peakW": 5814,
+          "thermal": 10,
+          "capacity": 10,
+          "circuits": 2
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1 · DIN EN 1991-1-4 · IEC 60364-5-53"
+    },
+    {
+      "id": "sun-45000",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sun": {
+          "native": 8000,
+          "calibration": 15,
+          "thermal": 10,
+          "lux": 45000,
+          "reflectance": 0.04,
+          "black": 1,
+          "contrast": 5
+        }
+      },
+      "expected": {
+        "sun": {
+          "glare": 572.9577951308232,
+          "required": 3003
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "sun-12000",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sun": {
+          "native": 8000,
+          "calibration": 15,
+          "thermal": 10,
+          "lux": 12000,
+          "reflectance": 0.04,
+          "black": 1,
+          "contrast": 5
+        }
+      },
+      "expected": {
+        "sun": {
+          "glare": 152.78874536821954,
+          "required": 806
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "night-30",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "night": {
+          "illuminated": 0.4,
+          "ambient": 0.1
+        }
+      },
+      "expected": {
+        "night": {
+          "delta": 0.3,
+          "pass": true
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "night-31",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "night": {
+          "illuminated": 0.41,
+          "ambient": 0.1
+        }
+      },
+      "expected": {
+        "night": {
+          "delta": 0.31,
+          "pass": false
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "rcd-14",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "rcd": {
+          "supplies": 1,
+          "perSupply": 600,
+          "extra": 0,
+          "base": 0,
+          "testCount": 14
+        },
+        "branch": 32
+      },
+      "expected": {
+        "rcd": {
+          "totalUa": 8400,
+          "pass": true,
+          "limit": 14
+        },
+        "power": {
+          "thermal": 17,
+          "capacity": 14,
+          "circuits": 2
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "rcd-15",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "rcd": {
+          "supplies": 1,
+          "perSupply": 600,
+          "extra": 0,
+          "base": 0,
+          "testCount": 15
+        },
+        "branch": 32
+      },
+      "expected": {
+        "rcd": {
+          "totalUa": 9000,
+          "pass": false,
+          "limit": 14
+        },
+        "power": {
+          "thermal": 17,
+          "capacity": 14,
+          "circuits": 2
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "rcd-16",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "rcd": {
+          "supplies": 1,
+          "perSupply": 600,
+          "extra": 0,
+          "base": 0,
+          "testCount": 16
+        },
+        "branch": 32
+      },
+      "expected": {
+        "rcd": {
+          "totalUa": 9600,
+          "pass": false,
+          "limit": 14
+        },
+        "power": {
+          "thermal": 17,
+          "capacity": 14,
+          "circuits": 2
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "rcd-zero",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "rcd": {
+          "supplies": 1,
+          "perSupply": 600,
+          "extra": 0,
+          "base": 8500,
+          "testCount": 14
+        }
+      },
+      "expected": {
+        "rcd": {
+          "totalUa": 16900,
+          "limit": 0,
+          "pass": false
+        },
+        "power": {
+          "capacity": 0,
+          "circuits": null,
+          "blocked": true
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "us-277",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "supply": {
+          "siteV": 277,
+          "phases": 1,
+          "hz": 60
+        }
+      },
+      "expected": {
+        "power": {
+          "thermal": null,
+          "capacity": null,
+          "circuits": null,
+          "blocked": true,
+          "branchV": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "de-400",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "supply": {
+          "siteV": 400,
+          "phases": 3,
+          "hz": 50
+        }
+      },
+      "expected": {
+        "power": {
+          "branchV": 230,
+          "blocked": true,
+          "thermal": 10,
+          "capacity": 10,
+          "circuits": 2,
+          "peakA": 8.833459118601274
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "unknown-power",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "p4"
+      },
+      "expected": {
+        "power": {
+          "averageW": null,
+          "weightKg": null,
+          "peakW": null,
+          "peakA": null,
+          "designA": null,
+          "thermal": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "empty-fit",
+      "tool": "T1",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "opening": {
+          "width": ".5",
+          "height": "1",
+          "unit": "m"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 0,
+          "rows": 1,
+          "count": 0,
+          "joints": 0,
+          "gapWUm": 500000,
+          "gapHUm": 40000
+        },
+        "power": null,
+        "plan": null,
+        "wind": null
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "glass-gross-wind",
+      "tool": "T1",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "trans"
+      },
+      "expected": {
+        "fit": {
+          "areaM2": 18
+        },
+        "voidPct": 41.36,
+        "plan": null,
+        "wind": {
+          "forceKN": 30.375
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §4 T1"
+    },
+    {
+      "id": "site-ar",
+      "tool": "T1",
+      "locale": "ar",
+      "input": {
+        "locale": "ar"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 230,
+          "hz": 50,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · ar"
+    },
+    {
+      "id": "site-ja",
+      "tool": "T1",
+      "locale": "ja",
+      "input": {
+        "locale": "ja"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 100,
+          "hz": 50,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · ja"
+    },
+    {
+      "id": "site-ko",
+      "tool": "T1",
+      "locale": "ko",
+      "input": {
+        "locale": "ko"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 220,
+          "hz": 60,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · ko"
+    },
+    {
+      "id": "site-pt-BR",
+      "tool": "T1",
+      "locale": "pt-BR",
+      "input": {
+        "locale": "pt-BR"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 127,
+          "hz": 60,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · pt-BR"
+    },
+    {
+      "id": "site-vi",
+      "tool": "T1",
+      "locale": "vi",
+      "input": {
+        "locale": "vi"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 220,
+          "hz": 50,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · vi"
+    },
+    {
+      "id": "site-zh-CN",
+      "tool": "T1",
+      "locale": "zh-CN",
+      "input": {
+        "locale": "zh-CN"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 220,
+          "hz": 50,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · zh-CN"
+    },
+    {
+      "id": "site-zh-TW",
+      "tool": "T1",
+      "locale": "zh-TW",
+      "input": {
+        "locale": "zh-TW"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 220,
+          "hz": 60,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · zh-TW"
+    },
+    {
+      "id": "site-tr",
+      "tool": "T1",
+      "locale": "tr",
+      "input": {
+        "locale": "tr"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 230,
+          "hz": 50,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · tr"
+    },
+    {
+      "id": "site-ru",
+      "tool": "T1",
+      "locale": "ru",
+      "input": {
+        "locale": "ru"
+      },
+      "expected": {
+        "supply": {
+          "siteV": 230,
+          "hz": 50,
+          "phases": 1
+        },
+        "wind": null,
+        "night": null,
+        "rcd": null,
+        "power": {
+          "peakW": 5814,
+          "designA": null,
+          "capacity": null,
+          "circuits": null
+        }
+      },
+      "units": {
+        "opening": "width × height, ft or m",
+        "fit": "mm, µm clearance, m²",
+        "sun": "cd/m², ratio",
+        "night": "fc",
+        "wind": "Pa, kN",
+        "power": "W, kg, A, V",
+        "rcd": "µA",
+        "operating": "kWh/day, kWh/year, %, local currency"
+      },
+      "source": "AXO §2 · ru"
+    },
+    {
+      "id": "bulletin-p4",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "p4",
+        "layout": {
+          "width": "48",
+          "height": "14",
+          "unit": "ft"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 15,
+          "rows": 4,
+          "count": 60,
+          "joints": 101,
+          "widthMm": 14400,
+          "heightMm": 3840,
+          "areaM2": 55.296,
+          "gapWUm": 230400,
+          "gapHUm": 427200,
+          "exact": false
+        },
+        "plan": {
+          "totalPx": 3456000,
+          "profiles": [
+            {
+              "primaryPorts": 6
+            },
+            {
+              "primaryPorts": 6
+            },
+            {
+              "primaryPorts": 2
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "bulletin-p667",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "p667",
+        "layout": {
+          "width": "48",
+          "height": "14",
+          "unit": "ft"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 15,
+          "rows": 4,
+          "count": 60,
+          "joints": 101,
+          "widthMm": 14400,
+          "heightMm": 3840,
+          "areaM2": 55.296,
+          "gapWUm": 230400,
+          "gapHUm": 427200,
+          "exact": false
+        },
+        "plan": {
+          "totalPx": 1244160,
+          "profiles": [
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "bulletin-p8",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "p8",
+        "layout": {
+          "width": "48",
+          "height": "14",
+          "unit": "ft"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 15,
+          "rows": 4,
+          "count": 60,
+          "joints": 101,
+          "widthMm": 14400,
+          "heightMm": 3840,
+          "areaM2": 55.296,
+          "gapWUm": 230400,
+          "gapHUm": 427200,
+          "exact": false
+        },
+        "plan": {
+          "totalPx": 864000,
+          "profiles": [
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "bulletin-p10",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "p10",
+        "layout": {
+          "width": "48",
+          "height": "14",
+          "unit": "ft"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 15,
+          "rows": 4,
+          "count": 60,
+          "joints": 101,
+          "widthMm": 14400,
+          "heightMm": 3840,
+          "areaM2": 55.296,
+          "gapWUm": 230400,
+          "gapHUm": 427200,
+          "exact": false
+        },
+        "plan": {
+          "totalPx": 552960,
+          "profiles": [
+            {
+              "primaryPorts": 1
+            },
+            {
+              "primaryPorts": 1
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "p10-71",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "p10",
+        "layout": {
+          "cols": 71,
+          "rows": 1
+        }
+      },
+      "expected": {
+        "plan": {
+          "profiles": [
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 1
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "eu-p4",
+      "tool": "T2",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "p4",
+        "layout": {
+          "width": "6",
+          "height": "3",
+          "unit": "m"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 6,
+          "rows": 3,
+          "count": 18,
+          "joints": 27,
+          "widthMm": 5760,
+          "heightMm": 2880,
+          "areaM2": 16.5888,
+          "gapWUm": 240000,
+          "gapHUm": 120000,
+          "exact": false
+        },
+        "plan": {
+          "totalPx": 1036800,
+          "profiles": [
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 2
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "eu-shine",
+      "tool": "T2",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "shine",
+        "layout": {
+          "width": "6",
+          "height": "3",
+          "unit": "m"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 12,
+          "rows": 6,
+          "count": 72,
+          "joints": 126,
+          "exact": true
+        },
+        "plan": {
+          "totalPx": 2654208,
+          "profiles": [
+            {
+              "primaryPorts": 5
+            },
+            {
+              "primaryPorts": 5
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "fourth-port",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "cob",
+        "layout": {
+          "cols": 5,
+          "rows": 2
+        },
+        "mxOutputs": 3
+      },
+      "expected": {
+        "plan": {
+          "totalPx": 1966080,
+          "headroom": 7033920,
+          "profiles": [
+            {
+              "primaryPorts": 4
+            },
+            {
+              "perPort": 3,
+              "primaryPorts": 4,
+              "pixelOnlyMinimum": 3,
+              "outputs": 3,
+              "withinLimits": false,
+              "enoughOutputs": false
+            },
+            {
+              "primaryPorts": 1
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · MX40 Pro · 3 + 3 + 3 + 1 intact cabinets · calculator/calculator.mts"
+    },
+    {
+      "id": "cob-uhd",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "cob",
+        "layout": {
+          "cols": 8,
+          "rows": 6
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 8,
+          "rows": 6,
+          "count": 48,
+          "widthMm": 5120,
+          "heightMm": 2880
+        },
+        "plan": {
+          "nativeW": 4096,
+          "nativeH": 2304,
+          "totalPx": 9437184,
+          "headroom": -437184,
+          "withinDeviceBudget": false,
+          "profiles": [
+            {
+              "primaryPorts": 16
+            },
+            {
+              "primaryPorts": 16
+            },
+            {
+              "primaryPorts": 4
+            }
+          ]
+        }
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2, §7 wall · 104.86% of 9,000,000 px · calculator/calculator.mts"
+    },
+    {
+      "id": "raster-c153",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "c153",
+        "layout": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "fit": {
+          "count": 12,
+          "widthMm": 2560,
+          "heightMm": 1440
+        },
+        "plan": null
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "raster-c186",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "c186",
+        "layout": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "fit": {
+          "count": 12,
+          "widthMm": 2560,
+          "heightMm": 1440
+        },
+        "plan": null
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "trans-facade",
+      "tool": "T2",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "trans",
+        "layout": {
+          "width": "6",
+          "height": "3",
+          "unit": "m"
+        }
+      },
+      "expected": {
+        "fit": {
+          "cols": 6,
+          "rows": 6,
+          "count": 36
+        },
+        "plan": null,
+        "voidPct": 41.36
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "AXO §4 T2 · calculator/calculator.mts"
+    },
+    {
+      "id": "generic-500",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "synthetic": {
+          "opening": {
+            "width": "48",
+            "height": "14",
+            "unit": "ft"
+          },
+          "mm": [
+            500,
+            500
+          ]
+        }
+      },
+      "expected": {
+        "openingUm": [
+          14630400,
+          4267200
+        ],
+        "cols": 29,
+        "rows": 8,
+        "count": 232,
+        "joints": 427,
+        "fewerPct": 74.13793103448276
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "Synthetic reference only · calculator/examples/us_14x48_bulletin.json"
+    },
+    {
+      "id": "upright-1000",
+      "tool": "T2",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "synthetic": {
+          "opening": {
+            "width": "6",
+            "height": "3",
+            "unit": "m"
+          },
+          "mm": [
+            500,
+            1000
+          ]
+        }
+      },
+      "expected": {
+        "cols": 12,
+        "rows": 3,
+        "count": 36,
+        "joints": 57
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "Synthetic reference only · calculator/examples/eu_6x3_dooh.json"
+    },
+    {
+      "id": "uhd-tiles",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "synthetic": {
+          "grid": [
+            8,
+            8
+          ],
+          "px": [
+            480,
+            270
+          ]
+        }
+      },
+      "expected": {
+        "totalPx": 8294400,
+        "headroom": 705600,
+        "mx": 13,
+        "cx": 3,
+        "legacyXR": 4
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "Synthetic reference only · calculator/examples/coex_5g_port_matrix.json"
+    },
+    {
+      "id": "louver-section",
+      "tool": "T2",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "synthetic": {
+          "bars": 12,
+          "gap": 20,
+          "pitch": 40,
+          "clear": 940
+        }
+      },
+      "expected": {
+        "gaps": 11,
+        "openMm2": 206800,
+        "voidPct": 41.36,
+        "sectionPct": 50
+      },
+      "units": {
+        "fit": "mm, µm clearance, m²",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "voidPct": "% projected area"
+      },
+      "source": "Section-only comparison · calculator/examples/t04_transparent_facade_louver.json"
+    },
+    {
+      "id": "board-1080p",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board"
+      },
+      "expected": {
+        "scene": "board",
+        "sku": "cob",
+        "nearM": 3,
+        "farM": 8,
+        "k": 2,
+        "pitchLimitMm": 1.5,
+        "pitchMm": 1.25,
+        "fits": true,
+        "blendM": 4.29718343318032,
+        "practicalM": [
+          1.25,
+          1.875
+        ],
+        "snellenMm": 11.635530397777805,
+        "bdmMm": 40,
+        "target": "1080p",
+        "fit": {
+          "cols": 4,
+          "rows": 3,
+          "count": 12,
+          "widthMm": 2560,
+          "heightMm": 1440,
+          "joints": 17
+        },
+        "plan": {
+          "nativeW": 2048,
+          "nativeH": 1152,
+          "totalPx": 2359296,
+          "headroom": 6640704,
+          "withinDeviceBudget": true,
+          "profiles": [
+            {
+              "budget": 650000,
+              "outputs": null,
+              "perPort": 3,
+              "primaryPorts": 4,
+              "pixelOnlyMinimum": 4,
+              "enoughOutputs": null,
+              "withinLimits": null
+            },
+            {
+              "budget": 659722,
+              "outputs": 20,
+              "perPort": 3,
+              "primaryPorts": 4,
+              "pixelOnlyMinimum": 4,
+              "enoughOutputs": true,
+              "withinLimits": true
+            },
+            {
+              "budget": 2951200,
+              "outputs": 6,
+              "perPort": 15,
+              "primaryPorts": 1,
+              "pixelOnlyMinimum": 1,
+              "enoughOutputs": true,
+              "withinLimits": true
+            }
+          ]
+        },
+        "surplusPx": [
+          128,
+          72
+        ],
+        "exposureS": 0.02,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 76.8,
+            "fractional": true
+          },
+          {
+            "hz": 7680,
+            "cycles": 153.6,
+            "fractional": true
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "worship-4k",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "worship",
+        "target": "4K"
+      },
+      "expected": {
+        "sku": "s391",
+        "fit": {
+          "cols": 30,
+          "rows": 17
+        },
+        "plan": {
+          "profiles": [
+            {
+              "primaryPorts": 14
+            },
+            {
+              "primaryPorts": 13
+            },
+            {
+              "primaryPorts": 3
+            }
+          ],
+          "headroom": 644160
+        }
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "broadcast-4k",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "broadcast",
+        "target": "4K"
+      },
+      "expected": {
+        "sku": "cob",
+        "fit": {
+          "cols": 8,
+          "rows": 6,
+          "count": 48,
+          "widthMm": 5120,
+          "heightMm": 2880
+        },
+        "plan": {
+          "nativeW": 4096,
+          "nativeH": 2304,
+          "totalPx": 9437184,
+          "headroom": -437184,
+          "withinDeviceBudget": false,
+          "profiles": [
+            {
+              "primaryPorts": 16
+            },
+            {
+              "primaryPorts": 16
+            },
+            {
+              "primaryPorts": 4
+            }
+          ]
+        }
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "outdoor-4k",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "outdoor",
+        "target": "4K"
+      },
+      "expected": {
+        "sku": "p10",
+        "fit": {
+          "cols": 40,
+          "rows": 23
+        },
+        "plan": {
+          "profiles": [
+            {
+              "primaryPorts": 14
+            },
+            {
+              "primaryPorts": 13
+            },
+            {
+              "primaryPorts": 3
+            }
+          ],
+          "headroom": 521280
+        }
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "glass-4k",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "glass",
+        "target": "4K"
+      },
+      "expected": {
+        "sku": "trans",
+        "pitchMm": 7.8,
+        "blendM": 26.8144246230452,
+        "bdmMm": 125,
+        "fits": false,
+        "fit": null,
+        "plan": null,
+        "surplusPx": null,
+        "voidPct": 41.36
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · 7.8 mm coarser axis · projected void only"
+    },
+    {
+      "id": "feet",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "view": {
+          "near": "10",
+          "far": "30",
+          "unit": "ft"
+        }
+      },
+      "expected": {
+        "nearM": 3.048,
+        "farM": 9.144,
+        "bdmMm": 45.72
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "manual-unknown",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "sku": "c153"
+      },
+      "expected": {
+        "pitchMm": 1.53,
+        "fits": false,
+        "fit": null,
+        "plan": null,
+        "surplusPx": null
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "manual-bom",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "sku": "c093"
+      },
+      "expected": {
+        "pitchMm": 0.93,
+        "fits": true,
+        "fit": null,
+        "plan": null,
+        "surplusPx": null
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "no-match",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "view": {
+          "near": "1",
+          "far": "2",
+          "unit": "m"
+        }
+      },
+      "expected": {
+        "sku": null,
+        "pitchMm": null,
+        "blendM": null,
+        "fits": null,
+        "fit": null,
+        "plan": null
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · AVIXA DISCAS BDM · Snellen · PWM"
+    },
+    {
+      "id": "camera-24-180",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 24,
+          "denominator": null
+        }
+      },
+      "expected": {
+        "exposureS": 0.020833333333333332,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 80,
+            "fractional": false
+          },
+          {
+            "hz": 7680,
+            "cycles": 160,
+            "fractional": false
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "camera-25-180",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 25,
+          "denominator": null
+        }
+      },
+      "expected": {
+        "exposureS": 0.02,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 76.8,
+            "fractional": true
+          },
+          {
+            "hz": 7680,
+            "cycles": 153.6,
+            "fractional": true
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "camera-30-180",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 30,
+          "denominator": null
+        }
+      },
+      "expected": {
+        "exposureS": 0.016666666666666666,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 64,
+            "fractional": false
+          },
+          {
+            "hz": 7680,
+            "cycles": 128,
+            "fractional": false
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "camera-50-180",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 50,
+          "denominator": null
+        }
+      },
+      "expected": {
+        "exposureS": 0.01,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 38.4,
+            "fractional": true
+          },
+          {
+            "hz": 7680,
+            "cycles": 76.8,
+            "fractional": true
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "camera-60-180",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 60,
+          "denominator": null
+        }
+      },
+      "expected": {
+        "exposureS": 0.008333333333333333,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 32,
+            "fractional": false
+          },
+          {
+            "hz": 7680,
+            "cycles": 64,
+            "fractional": false
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "camera-60-50",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 60,
+          "denominator": 50
+        }
+      },
+      "expected": {
+        "exposureS": 0.02,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 76.8,
+            "fractional": true
+          },
+          {
+            "hz": 7680,
+            "cycles": 153.6,
+            "fractional": true
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "camera-25-250",
+      "tool": "T3",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "scene": "board",
+        "camera": {
+          "fps": 25,
+          "denominator": 250
+        }
+      },
+      "expected": {
+        "exposureS": 0.004,
+        "refresh": [
+          {
+            "hz": 3840,
+            "cycles": 15.36,
+            "fractional": true
+          },
+          {
+            "hz": 7680,
+            "cycles": 30.72,
+            "fractional": true
+          }
+        ]
+      },
+      "units": {
+        "view": "m",
+        "pitch": "mm",
+        "characters": "mm",
+        "fit": "mm",
+        "plan": "px, intact ports at 8 bit / 60 Hz",
+        "exposureS": "s",
+        "refresh": "Hz, cycles"
+      },
+      "source": "AXO §4 T3 · PWM exposure · temporal scan and Genlock testing, separate spatial Bayer moiré testing"
+    },
+    {
+      "id": "quote-en",
+      "tool": "Q",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "cob",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "quote",
+        "url": "https://www.chipshow.com/contact/?studio_cfg=eyJiaXREZXB0aCI6OCwiY2F0YWxvZ1ZlcnNpb24iOiIyMDI2cTItMTM5YzBjMjFhNDM1IiwiY29udHJvbGxlciI6Im5vdmFzdGFyIiwiZW52RG9tYWluIjoiaW5kb29yIiwiZnBzIjo2MCwiaE1tIjoxNDQwLCJsYW1wIjoic3RkIiwibWFya2V0IjoiVVMiLCJwYWNrTW9kZSI6bnVsbCwicGhhc2VzIjoxLCJwaXRjaFVtIjoxMjUwLCJwcm9kdWN0SWQiOiJkMS1maXhlZC0zYzhmODBhMTNiNTdkOTdjN2MyOCIsInNoYXBlIjp7ImtpbmQiOiJmbGF0In0sInNpdGVWIjoyNDAsInRpZXIiOiJzdGFuZGFyZCIsInYiOjEsIndNbSI6MjU2MH0"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · Studio v1 flat-wall intent"
+    },
+    {
+      "id": "quote-de",
+      "tool": "Q",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "p4",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "quote",
+        "url": "https://www.chipshow.com/contact/?studio_cfg=eyJiaXREZXB0aCI6OCwiY2F0YWxvZ1ZlcnNpb24iOiIyMDI2cTItMTM5YzBjMjFhNDM1IiwiY29udHJvbGxlciI6Im5vdmFzdGFyIiwiZW52RG9tYWluIjoib3V0ZG9vcl9kb29oIiwiZnBzIjo2MCwiaE1tIjoyODgwLCJsYW1wIjoic3RkIiwibWFya2V0IjoiRVUiLCJwYWNrTW9kZSI6bnVsbCwicGhhc2VzIjoxLCJwaXRjaFVtIjo0MDAwLCJwcm9kdWN0SWQiOiJkMS1maXhlZC01YTRmOTU2YzVhYmEyYjA1NjZjZSIsInNoYXBlIjp7ImtpbmQiOiJmbGF0In0sInNpdGVWIjoyMzAsInRpZXIiOiJzdGFuZGFyZCIsInYiOjEsIndNbSI6Mzg0MH0"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · Studio v1 flat-wall intent"
+    },
+    {
+      "id": "review-c093",
+      "tool": "Q",
+      "locale": "ar",
+      "input": {
+        "locale": "ar",
+        "sku": "c093"
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "BOM",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-MAX-A%20COB%20P0.93%20%C2%B7%20ar%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · BOM"
+    },
+    {
+      "id": "review-trans",
+      "tool": "Q",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "trans",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "BOM",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Trans%20P3.91-7.8%20%C2%B7%20en%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · BOM"
+    },
+    {
+      "id": "review-shine",
+      "tool": "Q",
+      "locale": "ja",
+      "input": {
+        "locale": "ja",
+        "sku": "shine",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "CATALOG_ONLY",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20ja%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · CATALOG_ONLY"
+    },
+    {
+      "id": "review-s297",
+      "tool": "Q",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "s297",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "CATALOG_ONLY",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.97%20%C2%B7%20en%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · CATALOG_ONLY"
+    },
+    {
+      "id": "review-s391",
+      "tool": "Q",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "s391",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "CATALOG_ONLY",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P3.91%20%C2%B7%20de%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · CATALOG_ONLY"
+    },
+    {
+      "id": "review-fit",
+      "tool": "Q",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "sku": "fit",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "CATALOG_ONLY",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Fit-Easy%20P6.67%20%C2%B7%20de%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · CATALOG_ONLY"
+    },
+    {
+      "id": "review-p4",
+      "tool": "Q",
+      "locale": "tr",
+      "input": {
+        "locale": "tr",
+        "sku": "p4",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "MARKET",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P4%20%C2%B7%20tr%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · MARKET"
+    },
+    {
+      "id": "review-cob",
+      "tool": "Q",
+      "locale": "ru",
+      "input": {
+        "locale": "ru",
+        "sku": "cob",
+        "grid": {
+          "cols": 4,
+          "rows": 3
+        }
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "MARKET",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-MAX-A%20COB%20P1.25%20%C2%B7%20ru%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · MARKET"
+    },
+    {
+      "id": "review-c153",
+      "tool": "Q",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "sku": "c153"
+      },
+      "expected": {
+        "mode": "review",
+        "reason": "GRID",
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-MAX-A%20COB%20P1.53%20%C2%B7%20en%20%C2%B7%20Engineering%20review"
+      },
+      "units": {
+        "url": "UTF-8",
+        "grid": "cabinets",
+        "supply": "V, Hz"
+      },
+      "source": "AXO §3 · GRID"
+    },
+    {
+      "id": "us-two-faces",
+      "tool": "T4",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "opening": {
+          "width": "48",
+          "height": "14",
+          "unit": "ft"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "p10",
+          "pitchUm": 10000,
+          "mount": "pylon",
+          "faces": 2,
+          "service": "front",
+          "maximum": null,
+          "average": null,
+          "mass": null,
+          "leakUa": null,
+          "nightNits": 500,
+          "limitNits": 300,
+          "onFc": 0.4,
+          "ambientFc": 0.1
+        },
+        "supply": {
+          "siteV": 240,
+          "phases": 1,
+          "hz": 60
+        },
+        "branchV": 240,
+        "pf": 0.95,
+        "breakerA": 20,
+        "factor": 1.25,
+        "baseUa": null
+      },
+      "expected": {
+        "fit": {
+          "cols": 15,
+          "rows": 4,
+          "count": 60
+        },
+        "totalCabinets": 120,
+        "power": {
+          "peakW": 38760,
+          "averageW": 12720,
+          "weightKg": 3480,
+          "circuits": 11,
+          "blocked": false
+        },
+        "details": {
+          "pass": false,
+          "dimPct": 40,
+          "glarePass": true,
+          "savedM2": 10.8,
+          "branch": {
+            "capacity": 11
+          }
+        },
+        "quote": {
+          "mode": "quote"
+        }
+      },
+      "units": {
+        "opening": "ft",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · signed P10 ratings"
+    },
+    {
+      "id": "us-blackout",
+      "tool": "T4",
+      "locale": "en",
+      "input": {
+        "locale": "en",
+        "opening": {
+          "width": "48",
+          "height": "14",
+          "unit": "ft"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "csmart500",
+          "pitchUm": 5950,
+          "mount": "monument",
+          "faces": 1,
+          "service": "rear",
+          "maximum": null,
+          "average": null,
+          "mass": null,
+          "leakUa": null,
+          "nightNits": 100,
+          "limitNits": 0,
+          "onFc": 0.402,
+          "ambientFc": 0.1
+        },
+        "supply": {
+          "siteV": 277,
+          "phases": 1,
+          "hz": 60
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": 1.25,
+        "baseUa": null
+      },
+      "expected": {
+        "details": {
+          "pass": false,
+          "dimPct": 100,
+          "glarePass": false
+        },
+        "power": {
+          "peakW": null,
+          "blocked": true
+        },
+        "quote": {
+          "reason": "BOM"
+        }
+      },
+      "units": {
+        "opening": "ft",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "no-cabinet",
+      "tool": "T4",
+      "locale": "fr",
+      "input": {
+        "locale": "fr",
+        "opening": {
+          "width": ".95",
+          "height": ".94",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "fit",
+          "pitchUm": 6670,
+          "mount": "pylon",
+          "faces": 1,
+          "service": "rear",
+          "maximum": null,
+          "average": null,
+          "mass": 19,
+          "leakUa": null,
+          "nightNits": null,
+          "limitNits": null,
+          "onFc": null,
+          "ambientFc": null
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "totalCabinets": 0,
+        "fit": {
+          "gapWUm": 950000,
+          "gapHUm": 940000
+        },
+        "details": {
+          "savedM2": null
+        },
+        "power": {
+          "weightKg": null,
+          "circuits": null,
+          "blocked": true
+        },
+        "quote": {
+          "reason": "GRID"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "de-rcd-8999",
+      "tool": "T4",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "opening": {
+          "width": "6",
+          "height": "3",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "p667",
+          "pitchUm": 6670,
+          "mount": "pylon",
+          "faces": 1,
+          "service": "rear",
+          "maximum": 310,
+          "average": null,
+          "mass": null,
+          "leakUa": 1000,
+          "nightNits": null,
+          "limitNits": null,
+          "onFc": null,
+          "ambientFc": null
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": 230,
+        "pf": 1,
+        "breakerA": 16,
+        "factor": 1,
+        "baseUa": 7999
+      },
+      "expected": {
+        "power": {
+          "peakW": 5580,
+          "averageW": null,
+          "blocked": false
+        },
+        "details": {
+          "branch": {
+            "capacity": 1,
+            "circuits": 18
+          }
+        },
+        "quote": {
+          "mode": "quote"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "de-rcd-9000",
+      "tool": "T4",
+      "locale": "de",
+      "input": {
+        "locale": "de",
+        "opening": {
+          "width": "6",
+          "height": "3",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "p667",
+          "pitchUm": 6670,
+          "mount": "pylon",
+          "faces": 1,
+          "service": "rear",
+          "maximum": 310,
+          "average": null,
+          "mass": null,
+          "leakUa": 1000,
+          "nightNits": null,
+          "limitNits": null,
+          "onFc": null,
+          "ambientFc": null
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": 230,
+        "pf": 1,
+        "breakerA": 16,
+        "factor": 1,
+        "baseUa": 8000
+      },
+      "expected": {
+        "power": {
+          "peakW": 5580,
+          "averageW": null,
+          "blocked": true
+        },
+        "details": {
+          "branch": {
+            "capacity": 0,
+            "circuits": null
+          }
+        },
+        "quote": {
+          "mode": "quote"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "mixed-flown",
+      "tool": "T4",
+      "locale": "es",
+      "input": {
+        "locale": "es",
+        "opening": {
+          "width": "6",
+          "height": "2.5",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "rental",
+          "sku": "shine",
+          "pitchUm": 2600,
+          "support": "flown",
+          "max500": null,
+          "avg500": null,
+          "kg500": null,
+          "leak500Ua": null,
+          "max1000": null,
+          "avg1000": null,
+          "kg1000": null,
+          "leak1000Ua": null,
+          "denominator": 60,
+          "case500": 6,
+          "case1000": 6
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "totalCabinets": 36,
+        "details": {
+          "n500": 12,
+          "n1000": 24,
+          "hangingBars": 12,
+          "cases": 6,
+          "generatorKva": null,
+          "columnKg": null,
+          "refresh": [
+            {
+              "cycles": 64,
+              "fractional": false
+            },
+            {
+              "cycles": 128,
+              "fractional": false
+            }
+          ]
+        },
+        "quote": {
+          "reason": "CATALOG_ONLY"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "mixed-power",
+      "tool": "T4",
+      "locale": "ko",
+      "input": {
+        "locale": "ko",
+        "opening": {
+          "width": "6",
+          "height": "2.5",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "rental",
+          "sku": "crock",
+          "pitchUm": 3910,
+          "support": "flown",
+          "max500": 200,
+          "avg500": 80,
+          "kg500": 8,
+          "leak500Ua": null,
+          "max1000": 400,
+          "avg1000": null,
+          "kg1000": 15,
+          "leak1000Ua": null,
+          "denominator": 100,
+          "case500": 6,
+          "case1000": 6
+        },
+        "supply": {
+          "siteV": 380,
+          "phases": 3,
+          "hz": 60
+        },
+        "branchV": 220,
+        "pf": 1,
+        "breakerA": 16,
+        "factor": 1,
+        "baseUa": null
+      },
+      "expected": {
+        "power": {
+          "peakW": 12000,
+          "weightKg": 456,
+          "averageW": null,
+          "circuits": 4,
+          "blocked": false
+        },
+        "details": {
+          "columnKg": 38,
+          "generatorKva": 21,
+          "refresh": [
+            {
+              "cycles": 38.4,
+              "fractional": true
+            },
+            {
+              "cycles": 76.8,
+              "fractional": true
+            }
+          ]
+        },
+        "quote": {
+          "reason": "BOM"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "arc-squares",
+      "tool": "T4",
+      "locale": "ja",
+      "input": {
+        "locale": "ja",
+        "opening": {
+          "width": "6",
+          "height": "2.5",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "rental",
+          "sku": "carc",
+          "pitchUm": 3910,
+          "support": "flown",
+          "max500": 201,
+          "avg500": null,
+          "kg500": 9,
+          "leak500Ua": null,
+          "max1000": null,
+          "avg1000": null,
+          "kg1000": null,
+          "leak1000Ua": null,
+          "denominator": 60,
+          "case500": 8,
+          "case1000": 6
+        },
+        "supply": {
+          "siteV": 100,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "totalCabinets": 60,
+        "details": {
+          "n500": 60,
+          "n1000": 0,
+          "cases": 8,
+          "columnKg": 45,
+          "generatorKva": 22,
+          "branch1000": {
+            "capacity": null,
+            "circuits": 0
+          }
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "tall-stacked",
+      "tool": "T4",
+      "locale": "pt-BR",
+      "input": {
+        "locale": "pt-BR",
+        "opening": {
+          "width": "6",
+          "height": "3",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "rental",
+          "sku": "clite",
+          "pitchUm": 3910,
+          "support": "ground",
+          "max500": null,
+          "avg500": null,
+          "kg500": null,
+          "leak500Ua": null,
+          "max1000": 300,
+          "avg1000": 100,
+          "kg1000": null,
+          "leak1000Ua": null,
+          "denominator": 60,
+          "case500": 6,
+          "case1000": 8
+        },
+        "supply": {
+          "siteV": 127,
+          "phases": 1,
+          "hz": 60
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "totalCabinets": 36,
+        "details": {
+          "n500": 0,
+          "n1000": 36,
+          "cases": 5,
+          "hangingBars": 0,
+          "generatorKva": 19
+        },
+        "power": {
+          "averageW": 3600,
+          "weightKg": null,
+          "blocked": true
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    }
+  ]
+}

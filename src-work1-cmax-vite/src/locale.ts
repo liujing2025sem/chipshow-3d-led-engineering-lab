@@ -1,4 +1,27 @@
 const chinese={
+  'Breadcrumb':'面包屑导航',
+  'Home':'首页',
+  '3D Engineering Lab':'3D 工程实验室',
+  'Get Project Quote & CAD':'获取项目报价与 CAD',
+  'Quote & CAD':'报价与 CAD',
+  'Quick project spec & inquiry':'项目参数与询价',
+  'Close':'关闭',
+  'Region & Electrical Standard':'地区与电气标准',
+  'Quote size':'报价拼屏尺寸',
+  'Bid specification':'招标参数',
+  'Open Pre-Filled Quote Form':'打开预填询价表',
+  'Copy Exact Bid Spec':'复制完整招标参数',
+  'Email':'电子邮件',
+  'C-MAX-A Indoor COB 640×480 mm':'C-MAX-A 室内 COB 640×480 mm',
+  'Chipshow':'Chipshow',
+  'Bid spec copied':'已复制招标参数',
+  'Viewing':'当前预览',
+  'Site supply':'现场供电',
+  'Documentation requested':'所需文件',
+  '-phase':'相',
+  'Module removed':'模组已取下',
+  'Module seated':'模组已就位',
+  'Quote and CAD request':'报价与 CAD 申请',
   'Chipshow C-MAX-A COB 640×480 mm — Interactive 3D Engineering Showcase':'Chipshow C-MAX-A COB 640×480 mm — 三维交互工程展示',
   'C-MAX-A 3D view. Drag to rotate, scroll or pinch to zoom, double-click to reset.':'C-MAX-A 三维展示。拖动旋转，滚轮或双指缩放，双击复位。',
   'Display mode':'展示模式', 'Front & back':'双面展示', Cabinet:'单箱精检', '4×3 wall':'4×3 整墙',
@@ -50,7 +73,7 @@ function label(value:string):Label {
 const title=label(document.title)
 const words=Array.from(document.querySelectorAll<HTMLElement>('[data-i18n]'),
   node=>({node,key:label(node.textContent.trim())}))
-const names=Array.from(document.querySelectorAll<HTMLElement>('[aria-label]:not(.wordmark)'),
+const names=Array.from(document.querySelectorAll<HTMLElement>('[aria-label]'),
   node=>({node,key:label(node.getAttribute('aria-label')!)}))
 const languages=Array.from(document.querySelectorAll<HTMLButtonElement>('[data-lang]'),
   node=>({node,key:label(node.title)}))

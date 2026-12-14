@@ -68,16 +68,53 @@
         {"@type":"PropertyValue","name":"Independent LED louvers","value":12},
         {"@type":"PropertyValue","name":"Installation","value":"Transparent media facade"}
       ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/#page",
+      "publisher": {"@type": "Organization", "name": "Chipshow", "logo": "https://www.chipshow.com/wp-content/uploads/2025/11/image-6.svg"},
+      "url": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/",
+      "name": "C-Fit-Easy & C-Trans Facade",
+      "breadcrumb": {
+        "@id": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/#webapp"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.chipshow.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3D Engineering Lab",
+          "item": "https://www.chipshow.com/3d-lab/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "C-Fit-Easy & C-Trans Facade",
+          "item": "https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/"
+        }
+      ]
     }
   ]
 }
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231457ed'/%3E%3Cpath fill='white' d='M33 9H12L5 29H26L28 23H15L18 15H31Z'/%3E%3C/svg%3E">
 <style>
-:root{--blue:#155bef;--ink:#121e31;--text:#344357;--muted:#65758a;--line:#e3e8ef;--mist:#f1f4f8;--head:72px;--side:clamp(338px,25vw,402px);font:14px/1.5 Arial,"Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+:root{--blue:#006BB6;--ink:#121e31;--text:#344357;--muted:#65758a;--line:#e3e8ef;--mist:#f1f4f8;--side:clamp(338px,25vw,360px);font:14px/1.5 Arial,"Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure{margin:0}
-body{height:100vh;height:100dvh;display:grid;grid-template:var(--head) 1fr/1fr var(--side);overflow:hidden;background:#fff}
+body{height:100vh;height:100dvh;display:grid;grid-template:var(--cs-header) var(--cs-crumb) minmax(0,1fr)/minmax(0,1fr) var(--side);overflow:hidden;background:#fff}
 button,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--blue);-webkit-tap-highlight-color:transparent}
 button{background:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:0;white-space:nowrap;transition:color .16s,background .16s,box-shadow .16s}
 button:hover{color:var(--blue)}
@@ -85,30 +122,30 @@ button:hover{color:var(--blue)}
 [hidden]{display:none!important}
 svg{display:block;flex:none}
 .ico{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-header{position:relative;z-index:5;grid-column:1/-1;display:grid;align-items:center;grid-template-columns:1fr auto 1fr;padding:0 30px;background:white;border-bottom:1px solid #dfe6ef}
-.brand,.system,.tabset,.heading,.line,.stageTools,.readout,.usage,.info,.callout,.minihead{display:flex;align-items:center}
-.brand{gap:21px}
-.logo{display:flex;align-items:center;gap:7px;font:bold italic 28px/1 Arial;letter-spacing:-1.65px;color:#104de1}
-.logo sup{font:700 10px Arial;align-self:flex-start;margin:2px 0 0 -5px}
-header a{text-decoration:none;white-space:nowrap;font-weight:600}
-.lab{font-size:15px;color:var(--text);border-left:1px solid #d5dde7;padding-left:21px}
-.lab:hover{color:var(--blue)}
+
+.system,.tabset,.heading,.line,.stageTools,.readout,.usage,.info,.callout,.minihead{display:flex;align-items:center}
+
+
+
+
+
+
 .tabset{padding:4px;background:#eef2f7;border-radius:12px;gap:2px}
 .tabset button{font-weight:600;font-size:14px;padding:0 21px;height:38px;color:#536178;border-radius:9px}
 .tabset button[aria-pressed=false]:hover{color:#164cba}
-.tabset [aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:0 2px 4px #1453d829}
+.tabset [aria-pressed=true]{background:#01633D;color:#fff;box-shadow:0 2px 4px #01633D19}
 .system{justify-content:flex-end;gap:19px}
 .readout{gap:8px;color:var(--text);font-size:13px;font-weight:600}
 .readout:before{content:"";width:7px;height:7px;background:#10b47c;border-radius:50%;box-shadow:0 0 0 3px #e5f8f2}
 #languages{display:flex;align-items:center;line-height:1;border:1px solid #dbe3ee;border-radius:24px;font-size:12px;color:#a9b5c6;padding:2px}
 #languages button{width:34px;height:28px;border-radius:20px;color:#56657a;font-weight:600}
-#languages button:hover,#languages [aria-pressed=true]{color:#104ed6;background:#eaf1ff}
+#languages button:hover,#languages [aria-pressed=true]{color:#01633D;background:#E6F4EE}
 .bid{container-type:inline-size;display:flex;align-items:center;justify-content:space-between;gap:6px;position:sticky;top:0;z-index:2;background:#fff;padding:12px 0;border-bottom:1px solid var(--line);flex:none}
 #copyBidSpec,.quote{display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:clamp(11px,4cqi,13px);font-weight:600;min-height:36px;border-radius:9px}
 #copyBidSpec{color:var(--text)}
 #copyBidSpec:hover{color:var(--blue)}
-.quote{padding:0 6px;color:#104ed6;background:#edf4ff;text-decoration:none}
-.quote:hover{background:#dfebff}
+.quote{padding:0 6px;color:#01633D;background:#E6F4EE;text-decoration:none}
+.quote:hover{background:#ccefe2}
 .bid .ico{width:15px;height:15px;stroke-width:2}
 #bidToast{position:absolute;top:calc(100% + 7px);left:50%;transform:translateX(-50%);background:#123a86;color:#fff;box-shadow:0 3px 12px #24395926;border-radius:9px;padding:7px 14px;font-size:13px;white-space:nowrap;pointer-events:none}
 main{position:relative;isolation:isolate;min-height:0;min-width:0;overflow:hidden;background:radial-gradient(ellipse at 47% 44%,var(--mid,#f7fafc) 0%,transparent 74%),linear-gradient(179deg,var(--top,#eef3f9),var(--base,#cbd5e3));color:var(--ink)}
@@ -125,7 +162,7 @@ h1{font-size:clamp(33px,2.7vw,51px);font-weight:700;letter-spacing:-1.65px;line-
 .tool:hover{background:#f3f8ff}
 #home,#full{width:37px;padding:0}
 #tour{background:var(--blue);color:#fff;border-color:transparent;font-weight:600;box-shadow:0 2px 5px #16429f21}
-#tour:hover{background:#104ed6}
+#tour:hover{background:#01633D}
 #tour .ico{width:15px;height:15px;fill:currentColor}
 #cue{position:absolute;top:28px;left:clamp(26px,2.5vw,56px);padding:9px 14px;display:flex;align-items:center;gap:11px;pointer-events:none;background:#fffffff5;box-shadow:0 3px 12px #24395914;border-radius:9px;font-size:14px;font-weight:600;overflow:hidden}
 #cue:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--blue);transform-origin:left;transform:scaleX(var(--progress,0))}
@@ -144,7 +181,7 @@ main.touring .caption{display:none}
 .views{display:flex;gap:4px;padding:6px;background:#fffffff7;border:1px solid #fff;border-radius:14px;box-shadow:0 10px 30px #2b42651a,0 2px 4px #42597c0c}
 .views button{color:#48586e;border-radius:9px;padding:0 clamp(11px,1.04vw,22px);height:42px;gap:7px;font-size:13px;font-weight:500}
 .views .ico{width:18px;height:18px}
-.views button:hover{background:#f2f6fc;color:#155bef}
+.views button:hover{background:#f2f6fc;color:#006BB6}
 .views [aria-pressed=true]{background:#e9f1ff;color:#1057ec;font-weight:600}
 .usage{gap:18px;font-size:12px;color:#596981;white-space:nowrap}
 .usage span{display:flex;align-items:center;gap:5px}
@@ -152,13 +189,13 @@ main.touring .caption{display:none}
 main.close .caption,main.close .usage,main.close #axis{visibility:hidden}
 main.close .dock{bottom:18px}
 main.close .usage{display:none}
-#shadowView{height:34px;padding:0 10px;border-radius:7px;font-size:12.5px;font-weight:600;color:#1759d8;background:#edf4ff;gap:5px}
+#shadowView{height:34px;padding:0 10px;border-radius:7px;font-size:12.5px;font-weight:600;color:#1759d8;background:#E6F4EE;gap:5px}
 #shadowView .ico{width:17px;height:17px}
 #shadowView:hover{background:#deebff}
-#shadowView[aria-pressed=true]{background:#155bef;color:white}
+#shadowView[aria-pressed=true]{background:#006BB6;color:white}
 body:not([data-b]) #shadowView{display:none}
 #alert{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:16px 24px;border-radius:12px;background:#fff;box-shadow:0 5px 18px #132f5626;max-width:85%}
-aside{position:relative;z-index:3;border-left:1px solid #dfe5ed;padding:0 clamp(22px,1.85vw,32px);overflow:auto;scrollbar-width:thin;scrollbar-color:#d2dce9 transparent;--gap:clamp(19px,2.8vh,34px);--row:clamp(43px,5.65vh,63px);display:flex;flex-direction:column}
+#productControls{position:relative;z-index:3;border-left:1px solid #dfe5ed;padding:0 clamp(22px,1.85vw,32px);overflow:auto;scrollbar-width:thin;scrollbar-color:#d2dce9 transparent;--gap:clamp(19px,2.8vh,34px);--row:clamp(43px,5.65vh,63px);display:flex;flex-direction:column}
 section{padding:var(--gap) 0;flex:none}
 section+section{border-top:1px solid var(--line)}
 .heading{justify-content:space-between;min-height:26px;margin-bottom:calc(var(--gap)*.62)}
@@ -175,11 +212,11 @@ output,.state{font:500 13px/1.4 Arial,"Microsoft YaHei UI",sans-serif;color:#718
 .switch:before{content:"";display:block;background:white;width:16px;height:16px;box-shadow:0 1px 3px #2833482b;border-radius:50%;transition:transform .21s}
 [aria-checked=true] .switch{background:var(--blue)}
 [aria-checked=true] .switch:before{transform:translateX(16px)}
-[role=switch]:hover .switch{box-shadow:0 0 0 4px #155bef10}
+[role=switch]:hover .switch{box-shadow:0 0 0 4px #006BB610}
 input[type=range]{appearance:none;display:block;min-width:0;width:100%;height:22px;margin:0;background:linear-gradient(to right,var(--blue) var(--fill),#e1e7ef var(--fill)) center/100% 4px no-repeat;border-radius:6px}
-input[type=range]::-webkit-slider-thumb{appearance:none;height:15px;width:15px;border-radius:50%;background:#fff;border:2px solid var(--blue);box-shadow:0 2px 4px #155bef33}
+input[type=range]::-webkit-slider-thumb{appearance:none;height:15px;width:15px;border-radius:50%;background:#fff;border:2px solid var(--blue);box-shadow:0 2px 4px #006BB633}
 input[type=range]::-moz-range-thumb{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--blue)}
-input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 5px #155bef18}
+input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 5px #006BB618}
 #speed{margin: -4px 0 6px 31px;width:calc(100% - 31px)}
 #speed.zero{--blue:#8b9bb0}
 #hardware{margin-bottom:-9px}
@@ -189,7 +226,7 @@ input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 5px #155bef18}
 .sunModes button:nth-child(2) .ico{color:#f27532}
 .sunModes button:last-child .ico{color:#6867d9}
 .sunModes button:hover{border-color:#aac5ff}
-.sunModes [aria-pressed=true]{color:#1258ed;background:#edf4ff;border-color:#8cb2ff;font-weight:600}
+.sunModes [aria-pressed=true]{color:#1258ed;background:#E6F4EE;border-color:#8cb2ff;font-weight:600}
 .param{display:grid;align-items:center;grid-template-columns:74px 1fr 46px;gap:10px;height:calc(var(--row)*.86);font-size:14px;color:var(--text)}
 .param output{color:#1b2e48;font-weight:600;font-size:14px}
 #sun{padding-bottom:calc(var(--gap) - 7px)}
@@ -211,32 +248,32 @@ input[type=range]:hover::-webkit-slider-thumb{box-shadow:0 0 0 5px #155bef18}
 .line button:focus-visible{border-radius:6px}
 body[data-b] #hardware,body:not([data-b]) #facade{display:none}
 @media(min-height:980px){:root{font-size:15px;--head:78px}.line,.param,.views button{font-size:15px}.sunModes button{padding:13px 0}.dock{bottom:27px}.switch{scale:1.06}.heading{margin-bottom:22px}}
-@media(max-height:820px){:root{--head:62px}aside{--gap:18px;--row:43px}.tabset button{height:34px}.caption{top:25px}.stageTools{top:23px}.dock{bottom:13px;gap:9px}.views button{height:38px}.sunModes{margin-bottom:9px}.sunModes button{padding:8px 0}.screens button{gap:7px}.heading{margin-bottom:10px}}
-@media(max-height:725px){aside{--gap:14px;--row:37px}.usage{display:none}.dock{bottom:16px}.preview{aspect-ratio:1.6}.screens{margin-top:0}#speed{height:17px}.sunModes{margin-bottom:5px}.sunModes button{padding:7px 0}.caption{top:20px}h1{font-size:30px}}
+@media(max-height:820px){:root{--head:62px}#productControls{--gap:18px;--row:43px}.tabset button{height:34px}.caption{top:25px}.stageTools{top:23px}.dock{bottom:13px;gap:9px}.views button{height:38px}.sunModes{margin-bottom:9px}.sunModes button{padding:8px 0}.screens button{gap:7px}.heading{margin-bottom:10px}}
+@media(max-height:725px){#productControls{--gap:14px;--row:37px}.usage{display:none}.dock{bottom:16px}.preview{aspect-ratio:1.6}.screens{margin-top:0}#speed{height:17px}.sunModes{margin-bottom:5px}.sunModes button{padding:7px 0}.caption{top:20px}h1{font-size:30px}}
 @media(max-width:1210px){
  :root{--side:315px}
- .views button{padding:0 10px}.brand{gap:14px}.lab{padding-left:14px;font-size:14px}.tabset button{padding:0 16px}
- header{padding:0 21px}.system{gap:12px}.readout{font-size:12px}
+ .views button{padding:0 10px}.tabset button{padding:0 16px}
+ .system{gap:12px}.readout{font-size:12px}
  #axis{width:62px;height:62px;left:14px;bottom:19px}.caption,#cue{left:24px}.stageTools{right:19px}
  .sunModes{gap:5px}.sunModes button{font-size:12px}.line button{gap:8px}.line{font-size:13px}
 }
 @media(max-width:1060px){
  #axis,.readout{display:none}.views button{gap:5px;padding:0 9px}.views{gap:0}.tabset button{font-size:13px;padding:0 11px}
  .stageTools{gap:6px}.tool{padding:0 9px}.info{font-size:13px}.caption,#cue{left:17px}h1{font-size:29px}
- .logo{font-size:23px;gap:4px}.logo svg{width:29px}.tool#annotate span{display:none}#annotate{width:37px;padding:0}
+ .tool#annotate span{display:none}#annotate{width:37px;padding:0}
 }
 @media(max-width:900px){
- :root{--head:59px;--side:286px}header{padding:0 13px;grid-template-columns:auto 1fr auto}.tabset{justify-self:center}
- aside{padding:0 16px}.views button{flex-direction:column;height:51px;width:64px;gap:3px;font-size:12px}.views{padding:4px}.usage{display:none}
+ :root{--side:286px}.tabset{justify-self:center}
+ #productControls{padding:0 16px}.views button{flex-direction:column;height:51px;width:64px;gap:3px;font-size:12px}.views{padding:4px}.usage{display:none}
  .stageTools{top:16px;right:13px}.caption,#cue{top:17px}.info{font-size:12px}
- .brand{gap:9px}.lab{padding-left:9px;font-size:12px}.system{gap:9px}.logo{font-size:21px}.logo svg{width:25px}
+ .system{gap:9px}
  .tabset button{padding:0 9px}.param{grid-template-columns:70px 1fr 43px}.line button{gap:7px}.screens{gap:9px}
  .sunModes button{gap:3px}#cue{font-size:12px;gap:7px;padding:9px}
 }
-@media(max-width:740px){
+@media(max-width:780px){
  :root{--head:96px}
- body{grid-template:var(--head) minmax(320px,51dvh) minmax(195px,1fr)/100%;overflow:auto}
- header{grid-template-columns:1fr auto;grid-template-rows:49px 41px;padding:0 13px}
+ body{grid-template:var(--cs-header) var(--cs-crumb) minmax(240px,calc((100dvh - var(--cs-chrome))/2)) minmax(195px,1fr)/100%;overflow:auto}
+ 
  .tabset{grid-row:2;grid-column:1/-1;justify-self:stretch;padding:3px}.tabset button{flex:1;height:32px}
  .info{margin-top:5px;flex-direction:row;gap:8px;align-items:center}#size{padding-left:8px;border-left:1px solid #bac6d4;line-height:1.1;font-size:inherit}
  .stageTools{top:13px}.tool{height:33px}#home,#full,#annotate{width:33px}
@@ -244,7 +281,7 @@ body[data-b] #hardware,body:not([data-b]) #facade{display:none}
  .dock{bottom:10px;width:100%;padding:0 11px}.views{width:100%;justify-content:space-evenly;gap:2px;border-radius:11px}
  .views button{flex:1;padding:0 2px;height:43px;font-size:11px;gap:1px}.views .ico{width:17px}
  .callout button{font-size:11px;height:26px;padding:0 6px}
- aside{border:0;border-top:1px solid var(--line);padding:0 20px;--gap:19px;--row:45px;overscroll-behavior-y:contain}
+ #productControls{border:0;border-top:1px solid var(--line);padding:0 20px;--gap:19px;--row:45px;overscroll-behavior-y:contain}
  .bid{padding:8px 0;gap:8px}.bid #copyBidSpec,.bid .quote{flex:1}
  .line{font-size:14px}.line button{gap:10px}.heading{margin-bottom:8px}.preview{max-height:68px}
  .sunModes button{padding:11px 0;font-size:13px;gap:5px}.usage{display:none}#display{padding-bottom:30px}
@@ -253,37 +290,118 @@ body[data-b] #hardware,body:not([data-b]) #facade{display:none}
 }
 @media(max-width:500px){
  .tabset button{font-size:12px}.stageTools{right:10px;gap:5px}.caption{left:12px}.info{font-size:11px}
- .views button{font-size:10.5px}.brand{gap:8px}.lab{padding-left:8px}.logo{font-size:19px}.logo svg{width:23px}
+ .views button{font-size:10.5px}
  #languages{font-size:11px}#languages button{width:29px;height:27px}
  .system{gap:8px}
  #cue{max-width:calc(100% - 188px)}
 }
 @media(max-width:374px){
- header{padding:0 8px}.logo{font-size:18px}.brand{gap:5px}.lab{padding-left:5px}
+ 
  .system{gap:4px}h1{font-size:20px}
  #tour{padding:0 7px}#tour .ico{display:none}
  .stageTools{right:6px;gap:3px}#cue{left:6px;max-width:calc(100% - 154px)}
- aside{padding:0 14px}.views button{width:auto}.line button{gap:6px;font-size:13px}
+ #productControls{padding:0 14px}.views button{width:auto}.line button{gap:6px;font-size:13px}
 }
 @container (max-width:336px){.quote .ico{display:none}}
 @container (max-width:290px){#copyBidSpec .ico{display:none}}
-@media(min-width:550px) and (max-width:740px) and (max-height:470px){
- header{position:sticky;top:0}
- aside{z-index:6}
- .bid{position:fixed;inset:0 106px auto 190px;padding:6px 0;border:0}
-}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Chipshow 3D Lab · navigation and inquiry */
+:root{--cs-brand:#01633D;--cs-hover:#014F30;--cs-blue:#006BB6;--cs-soft:#E6F4EE;--cs-line:#E2E8F0;--cs-ink:#0F172A;--cs-muted:#475569;--cs-header:64px;--cs-crumb:44px;--cs-gutter:24px;--cs-chrome:calc(var(--cs-header) + var(--cs-crumb));font-variant-numeric:tabular-nums}
+::selection{background:var(--cs-soft);color:var(--cs-hover)}
+:is(.cs-bar,.cs-crumb,.cs-qdrawer) :focus-visible{outline:3px solid var(--cs-blue);outline-offset:2px}
+.cs-bar,.cs-crumb{grid-column:1/-1;min-width:0;position:relative;z-index:5;display:flex;align-items:center;background:#fff;color:var(--cs-ink);padding:0 var(--cs-gutter)}
+.cs-bar{height:var(--cs-header);gap:16px}
+.cs-brand-link{display:flex;align-items:center;flex:none;min-height:44px;margin-left:-8px;background:#ffffff;border-radius:8px;padding:4px 8px}
+.cs-brand-link svg{display:block;width:148px;height:auto}
+.cs-trigger,.cs-qprimary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;flex:none;gap:10px;padding:0 17px;background:var(--cs-brand);color:#fff;font-size:14px;font-weight:650;border-radius:9px;text-decoration:none;white-space:nowrap}
+.cs-trigger:hover,.cs-qprimary:hover{background:var(--cs-hover);color:#fff}
+.cs-trigger svg,.cs-qprimary svg{width:18px;height:18px;flex:none}
+.cs-short{display:none}
+.cs-crumb{height:var(--cs-crumb);background:#F7F9FB;border-block:1px solid var(--cs-line);font-size:14px;line-height:1.3}
+.cs-crumb ol,.cs-crumb li{display:flex;align-items:center;list-style:none;padding:0;margin:0;min-width:0}
+.cs-crumb li:not(:last-child){flex:none}
+.cs-crumb a{display:block;line-height:42px;color:var(--cs-blue);text-decoration:none;font-weight:550;white-space:nowrap}
+.cs-crumb a:hover{text-decoration:underline;text-underline-offset:3px}
+.cs-crumb a[aria-current]{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--cs-ink);font-weight:600}
+.cs-crumb > ol > li + li::before{content:"/" / "";margin:0 11px;color:#788699}
+.cs-qdrawer{position:fixed;inset:16px 16px auto auto;z-index:20;width:min(400px,100%);max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain;scroll-padding-block-end:120px;margin:0;padding:16px 20px 0;background:white;color:var(--cs-ink);border:1px solid var(--cs-line);border-radius:12px;box-shadow:0 8px 28px #0f172a24;font-size:14px;line-height:1.45;color-scheme:light;accent-color:var(--cs-brand)}
+@supports not selector(:popover-open){
+  #csQuoteDrawer:not(.is-open){display:none}
+}
+.cs-qdrawer.is-open{display:block}
+.cs-qhead,.cs-supply,.cs-channels,.cs-sizes div{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cs-qhead{margin-bottom:16px}
+.cs-qhead h2{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.025em;margin:0}
+.cs-qhead button{display:grid;place-items:center;width:44px;height:44px;border-radius:8px;flex:none;color:var(--cs-muted);margin-right:-8px}
+.cs-qdrawer fieldset{margin:0 0 14px;padding:0;border:0;min-width:0}
+.cs-qdrawer legend,.cs-qdrawer h3{display:block;font-size:14px;font-weight:650;letter-spacing:0;padding:0;margin:0 0 7px}
+.cs-qdrawer label{display:flex;align-items:center;gap:8px;min-height:44px;flex:1;padding:7px 9px;border:1px solid var(--cs-line);border-radius:8px;font-size:13px;font-weight:500;cursor:pointer}
+.cs-qdrawer label+label{margin-top:6px}
+.cs-sizes label+label{margin-top:0}
+.cs-qdrawer input{flex:none;width:17px;height:17px;accent-color:var(--cs-brand);margin:0;cursor:pointer}
+.cs-qdrawer label:has(:checked){background:var(--cs-soft);border-color:var(--cs-brand);color:var(--cs-hover)}
+.cs-supply{color:var(--cs-muted);margin-bottom:18px}
+.cs-supply output{display:flex;align-items:center;gap:9px;color:inherit;background:none;font:inherit;font-size:13px;margin:0}
+.cs-supply [aria-current=true]{color:var(--cs-brand);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.cs-supply strong{border-radius:5px;padding:3px 9px;color:var(--cs-blue);background:#edf5fb;font-size:13px;white-space:nowrap}
+.cs-qspec{font:inherit;font-variant-numeric:tabular-nums;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;background:#F7F9FB;border-radius:8px;margin:0}
+.cs-actions{position:sticky;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:white;padding:10px 0 max(10px,env(safe-area-inset-bottom))}
+.cs-qprimary{grid-column:1/-1}
+.cs-channels{gap:4px}
+#csDrawerCopy,.cs-channels a{display:flex;font-size:13px;align-items:center;justify-content:center;min-height:44px;border-radius:8px;font-weight:600}
+#csDrawerCopy{border:1px solid #abc7bc;color:var(--cs-brand)}
+.cs-channels a{flex:1;color:var(--cs-blue);text-decoration:none}
+.cs-qhead button:hover,#csDrawerCopy:hover,.cs-channels a:hover{background:var(--cs-soft)}
+#csCopyStatus{position:absolute;bottom:calc(100% + 4px);justify-self:center;background:var(--cs-ink);color:white;font-size:13px;padding:8px 14px;border-radius:8px;text-align:center}
+@media(max-width:1020px){
+  .cs-bar{gap:10px}
+  .cs-long{display:none}
+  .cs-short{display:inline}
+  .cs-trigger{gap:6px;padding:0 12px;font-size:13px}
+}
+@media(max-width:780px){
+  :root{--cs-header:48px;--cs-gutter:12px}
+  .cs-brand-link svg{width:112px}
+  .cs-bar{gap:8px}
+  .cs-crumb{font-size:12px}
+  .cs-crumb > ol > li + li::before{margin:0 6px}
+  .cs-qdrawer{inset:auto 0 0;width:100%;max-height:75dvh;padding:10px 16px 0;border-radius:14px 14px 0 0}
+  .cs-qhead{margin-bottom:8px}
+  .cs-qdrawer fieldset,.cs-supply{margin-bottom:12px}
+  .cs-qspec{font-size:13px;line-height:1.45;padding:10px 12px}
+  .cs-sizes legend{float:left;line-height:44px;margin:0 16px 0 0}
+  .cs-sizes label{justify-content:center}
+}
+@media(max-width:374px){
+  .cs-bar{gap:4px;padding:0 7px}
+  .cs-trigger{font-size:12px;padding:0 7px;gap:3px}
+  .cs-trigger svg{width:15px}
+  .cs-brand-link svg{width:100px}
+  .cs-qdrawer label,.cs-supply output,#csDrawerCopy,.cs-channels a{font-size:12px}
+  .cs-supply output{gap:6px}
+  .cs-qprimary{font-size:13px;padding-inline:6px}
+}
+@media(max-height:520px){.cs-actions{position:relative}}
+.cs-bar .system,.cs-bar .tabset{margin-left:auto}
+#productControls{min-width:0}
+@media(max-width:780px){
+  #models{margin-top:9px}
+  #models button{height:38px}
+  .bid{position:relative}
+}
 </style>
 </head>
 <body>
-<header>
- <div class="brand">
-  <div class="logo" aria-label="Chipshow">
-   <svg width="36" height="34" viewBox="0 0 36 34" aria-hidden="true"><path fill="#0f50e6" d="m11 2 24 0-4 7H15l-5 8 5 8h16l4 7H11L1.8 17z"/><path fill="#4189ff" d="M17 13h8l-4.5 8H13z"/><path fill="#0f50e6" d="M28 13h7l-4.5 8h-7z"/></svg>
-   Chipshow<sup>®</sup>
-  </div>
-  <a href="../" class="lab" data-zh="3D 展厅">3D Lab</a>
- </div>
+<header class="cs-bar">
+ <a class="cs-brand-link" href="https://www.chipshow.com/" aria-label="Chipshow"><svg width="177" height="36" viewBox="0 0 177 36" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="177" height="36" fill="url(#pattern0_21467_897)"/>
+<defs>
+<pattern id="pattern0_21467_897" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_21467_897" transform="matrix(0.00251256 0 0 0.0123534 0 -0.00031407)"/>
+</pattern>
+<image id="image0_21467_897" width="398" height="81" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+</defs>
+</svg></a>
  <nav class="tabset" aria-label="Product" data-aria="选择产品" id="models">
   <button data-i="panel" aria-pressed="true">C-Fit-Easy</button><button data-i="strip" aria-pressed="false">C-Trans Facade</button>
  </nav>
@@ -293,7 +411,9 @@ body[data-b] #hardware,body:not([data-b]) #facade{display:none}
    <button lang="en" aria-label="English" aria-pressed="true">EN</button> / <button lang="zh-CN" aria-label="中文" aria-pressed="false">CN</button>
   </div>
  </div>
+ <button type="button" class="cs-trigger" popovertarget="csQuoteDrawer" aria-label="Get Project Quote &amp; CAD" data-aria="获取项目报价与 CAD"><span class="cs-long" data-zh="获取项目报价与 CAD">Get Project Quote &amp; CAD</span><span class="cs-short" data-zh="报价与 CAD">Quote &amp; CAD</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
 </header>
+<nav aria-label="Breadcrumb" class="cs-crumb" data-aria="面包屑导航"><ol><li><a href="https://www.chipshow.com/" data-zh="首页">Home</a></li><li><a href="https://www.chipshow.com/3d-lab/" data-zh="3D 工程实验室">3D Engineering Lab</a></li><li><a href="https://www.chipshow.com/3d-lab/c-fit-easy-c-trans/" aria-current="page" data-zh="C-Fit-Easy 与 C-Trans 幕墙">C-Fit-Easy &amp; C-Trans Facade</a></li></ol></nav>
 <main id="stage">
  <canvas id="scene" aria-label="3D outdoor LED display. Drag to orbit, scroll to zoom, right-drag to pan or double-click to reset the view." data-aria="户外 LED 显示屏三维模型，拖动旋转，滚轮缩放，右键平移，双击复位视角"></canvas>
  <div id="pins"></div>
@@ -322,10 +442,10 @@ body[data-b] #hardware,body:not([data-b]) #facade{display:none}
  </div>
  <p id="alert" role="alert" hidden></p>
 </main>
-<aside aria-label="Product controls" data-aria="产品与测试控制">
+<aside id="productControls" aria-label="Product controls" data-aria="产品与测试控制">
  <div class="bid">
   <button id="copyBidSpec" data-i="copy" data-zh="复制招标参数与链接">Copy Bid Spec &amp; Link</button>
-  <a class="quote" href="https://www.chipshow.com/contact/?studio_cfg=c-fit-easy_960x960" target="_blank" rel="noopener"><span data-zh="获取报价与 CAD">Request Quote &amp; CAD</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <a class="quote" href="https://www.chipshow.com/contact/?studio_cfg=eyJiaXREZXB0aCI6OCwiY2F0YWxvZ1ZlcnNpb24iOiIyMDI2cTItMTM5YzBjMjFhNDM1IiwiY29udHJvbGxlciI6Im5vdmFzdGFyIiwiZW52RG9tYWluIjoib3V0ZG9vcl9kb29oIiwiZnBzIjo2MCwiaE1tIjoyODgwLCJsYW1wIjoic3RkIiwibWFya2V0IjoiRVUiLCJwYWNrTW9kZSI6bnVsbCwicGhhc2VzIjozLCJwaXRjaFVtIjo2NjcwLCJwcm9kdWN0SWQiOiJkMS1tb2R1bGUtN2Y4NjBiOTEyZGE4MDM5NGYwOGMiLCJzaGFwZSI6eyJraW5kIjoiZmxhdCJ9LCJzaXRlViI6NDAwLCJ0aWVyIjoic3RhbmRhcmQiLCJ2IjoxLCJ3TW0iOjU3NjB9" target="_blank" rel="noopener"><span data-zh="获取报价与 CAD">Request Quote &amp; CAD</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   <div id="bidToast" role="status" hidden></div>
  </div>
  <section>
@@ -363,6 +483,26 @@ body[data-b] #hardware,body:not([data-b]) #facade{display:none}
    <button><span class="preview" data-i="off"></span><span data-zh="息屏">Off</span></button>
   </div>
  </section>
+</aside>
+<aside id="csQuoteDrawer" class="cs-qdrawer" popover="auto" aria-labelledby="csQTitle">
+  <div class="cs-qhead">
+    <h2 id="csQTitle" data-zh="项目参数与询价">Quick project spec &amp; inquiry</h2>
+    <button type="button" popovertarget="csQuoteDrawer" popovertargetaction="hide" aria-label="Close" data-aria="关闭"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </div>
+  <fieldset>
+    <legend data-zh="地区与电气标准">Region &amp; Electrical Standard</legend>
+    <label><input type="radio" name="market" value="EU" checked>EU · 230V / 400V 50Hz · CE</label>
+    <label><input type="radio" name="market" value="US">US · 120V / 208V / 240V / 277V 60Hz · UL 48</label>
+  </fieldset>
+  <div class="cs-supply" aria-live="polite"><output id="csVoltage"></output><strong id="csStandard"></strong></div>
+  <h3 id="csSpecLabel" data-zh="招标参数">Bid specification</h3>
+  <pre class="cs-qspec" aria-labelledby="csSpecLabel"></pre>
+  <div class="cs-actions">
+    <a class="cs-qprimary" id="csQuoteDirect" target="_blank" rel="noopener" href="https://www.chipshow.com/contact/?studio_cfg=eyJiaXREZXB0aCI6OCwiY2F0YWxvZ1ZlcnNpb24iOiIyMDI2cTItMTM5YzBjMjFhNDM1IiwiY29udHJvbGxlciI6Im5vdmFzdGFyIiwiZW52RG9tYWluIjoib3V0ZG9vcl9kb29oIiwiZnBzIjo2MCwiaE1tIjoyODgwLCJsYW1wIjoic3RkIiwibWFya2V0IjoiRVUiLCJwYWNrTW9kZSI6bnVsbCwicGhhc2VzIjozLCJwaXRjaFVtIjo2NjcwLCJwcm9kdWN0SWQiOiJkMS1tb2R1bGUtN2Y4NjBiOTEyZGE4MDM5NGYwOGMiLCJzaGFwZSI6eyJraW5kIjoiZmxhdCJ9LCJzaXRlViI6NDAwLCJ0aWVyIjoic3RhbmRhcmQiLCJ2IjoxLCJ3TW0iOjU3NjB9"><span data-zh="打开预填询价表">Open Pre-Filled Quote Form</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <button type="button" id="csDrawerCopy" data-zh="复制完整招标参数">Copy Exact Bid Spec</button>
+    <div class="cs-channels"><a id="csWhatsApp" target="_blank" rel="noopener">WhatsApp</a><a id="csEmail" data-zh="电子邮件">Email</a></div>
+    <div id="csCopyStatus" role="status" hidden></div>
+  </div>
 </aside>
 <script>
 const pageURL=new URL(location.href);
@@ -5263,6 +5403,7 @@ function pressed(id,index){
 }
 function toggle(id,enabled){
  $(id).setAttribute('aria-checked',String(enabled));
+ updateQuote();
 }
 function status(id,text){
  const el=$(id).querySelector('.state');
@@ -5329,37 +5470,124 @@ function command(id,on){
  if(id==='door')aim(2,on?1.44:1.2);
  if(id==='lock')aim(7);
 }
-let toastTimer;
-const quote=document.querySelector('.quote');
-$('copyBidSpec').onclick=async()=>{
- const spec=[
-  'Chipshow '+$('title').textContent+' · '+$('size').textContent.replaceAll(' × ','×'),
-  $('kind').textContent+' · '+(state.b?louvers.length+tr(' independent LED louvers',' 根独立 LED 灯条'):'IP65'),
-  document.querySelector('link[rel="canonical"]').href
- ].join('\n');
- const copySelection=()=>{
-  const field=document.createElement('textarea');
-  field.value=spec;
-  field.readOnly=true;
-  field.style.cssText='position:fixed;top:0;opacity:0';
-  document.body.append(field);
-  field.select();
-  const copied=document.execCommand('copy');
-  field.remove();
-  $('copyBidSpec').focus({preventScroll:true});
-  return copied;
- };
- const copied=navigator.clipboard?.writeText
-  ?await navigator.clipboard.writeText(spec).then(()=>true,copySelection):copySelection();
- const toast=$('bidToast');
- toast.textContent=copied?tr('Bid spec and link copied','已复制招标参数与链接'):tr('Allow clipboard access and try again','请允许访问剪贴板后重试');
- toast.hidden=false;
- clearTimeout(toastTimer);
- toastTimer=setTimeout(()=>toast.hidden=true,2400);
-};
+const csCompact=matchMedia('(max-width:780px)')
+function placeModels(){
+  if(csCompact.matches) $('productControls').prepend($('models'))
+  else document.querySelector('.system').before($('models'))
+}
+csCompact.addEventListener('change',placeModels)
+placeModels()
+const quote=document.querySelector('.quote'), bidToast=$('bidToast')
+const canonical=document.querySelector('link[rel="canonical"]').href
+// The viewer supplies the grid. Only a closed set of Studio v1 fields enters the URL.
+const csDrawer=$('csQuoteDrawer')
+const csTrigger=document.querySelector('.cs-trigger')
+const csSummary=csDrawer.querySelector('.cs-qspec')
+const csDirect=$('csQuoteDirect')
+const csStatus=$('csCopyStatus')
+const csMarket=csDrawer.querySelectorAll('input[name="market"]')
+function updateQuote(){
+  const market=Array.from(csMarket).find(radio=>radio.checked)?.value
+  if(market!=='EU'&&market!=='US') throw Error('Choose a project market (EU or US)')
+  const eu=market==='EU'
+  const standard=eu?'CE':'UL 48'
+  const hz=eu?50:60
+  const wMm=5760, hMm=2880, phases=3, siteV=eu?400:208
+  // Canonical intentCodec order. All fields are ASCII and independent of interface language.
+  const intent={
+    bitDepth:8,catalogVersion:'2026q2-139c0c21a435',controller:'novastar',
+    envDomain:'outdoor_dooh',fps:60,hMm,lamp:'std',market,packMode:null,phases,
+    pitchUm:6670,productId:'d1-module-7f860b912da80394f08c',shape:{kind:'flat'},siteV,tier:'standard',v:1,wMm
+  }
+  const token=btoa(JSON.stringify(intent)).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'')
+  quote.href=csDirect.href='https://www.chipshow.com/contact/?studio_cfg='+token
+  const supply=market+' · '+siteV+'V · '+phases+tr('-phase','相')+' · '+hz+'Hz'
+  const voltages=eu?[230,400]:[120,208,240,277]
+  $('csVoltage').replaceChildren(...voltages.map(volts=>{
+    const option=document.createElement('span')
+    option.textContent=volts+'V'
+    option.setAttribute('aria-current',String(volts===siteV))
+    return option
+  }))
+  $('csStandard').textContent=standard
+  const lines=['Chipshow '+(state.b?'C-Trans Facade':'C-Fit-Easy · P6.67')]
+  if(state.b){
+    lines.push('1000×500×75 mm · '+louvers.length+tr(' LED louvers',' 根 LED 灯条'),
+      tr('Glass backing','玻璃背板')+' · '+(state.glass?tr('On','已安装'):tr('Off','已移除')),
+      tr('Send this spec by email or WhatsApp for C-Trans engineering review. The form quotes C-Fit-Easy only.','请通过电子邮件或 WhatsApp 发送此参数，申请 C-Trans 工程复核。表单仅用于 C-Fit-Easy 报价。'))
+  }else{
+    lines.push('960×960×130 mm · IP65',
+      tr('Front-service module','前维护模组')+' · '+(state.drawer?tr('Extended','已抽出'):tr('Seated','已收回')),
+      tr('Rear door','检修门')+' · '+(state.door?tr('Open','已打开'):tr('Locked','已锁定')),
+      tr('Locks & eyebolts','快锁与吊环')+' · '+(state.lock?tr('Released','已释放'):tr('Locked','已锁定')),
+      tr('Cooling fans','散热风扇')+' · '+state.rpm+' RPM')
+  }
+  lines.splice(state.b?lines.length:1,0,(state.b?'C-Fit-Easy · P6.67 · ':'')+'6×3 · '+wMm+'×'+hMm+' mm')
+  quote.querySelector('span').textContent=state.b?tr('C-Fit-Easy quote','C-Fit-Easy 报价'):tr('Request Quote & CAD','获取报价与 CAD')
+  csDirect.querySelector('span').textContent=state.b?tr('Open C-Fit-Easy Quote Form','打开 C-Fit-Easy 询价表'):tr('Open Pre-Filled Quote Form','打开预填询价表')
+  lines.push(tr('Site supply','现场供电')+' · '+supply,tr('Documentation requested','所需文件')+' · '+standard)
+  if(siteV===400) lines.push(tr('400V site supply · Verify 230V branches.','400V 现场供电 · 核实 230V 分支回路。'))
+  const spec=lines.join('\n')
+  csSummary.textContent=spec
+  const body=encodeURIComponent(spec)
+  $('csWhatsApp').href='https://wa.me/8618148555033?text='+body
+  $('csEmail').href='mailto:manager@chipshow.com?subject='+encodeURIComponent(tr('Quote and CAD request','报价与 CAD 申请')+' · '+lines[0])+'&body='+body
+}
+csDrawer.onchange=updateQuote
+csTrigger.addEventListener('click',()=>{
+  stopTour()
+  updateQuote()
+  csStatus.hidden=true
+  csDrawer.scrollTop=0
+})
+if(!Object.hasOwn(HTMLElement.prototype,'popover')){
+  const setOpen=(open)=>{
+    csDrawer.classList.toggle('is-open',open)
+    csTrigger.setAttribute('aria-expanded',String(open))
+    if(open) csDrawer.querySelector('button').focus()
+    else csTrigger.focus({preventScroll:true})
+  }
+  csTrigger.setAttribute('aria-expanded','false')
+  csTrigger.onclick=()=>setOpen(!csDrawer.classList.contains('is-open'))
+  csDrawer.querySelector('button').onclick=()=>setOpen(false)
+  document.addEventListener('pointerdown',event=>{
+    if(csDrawer.classList.contains('is-open')&&!event.composedPath().includes(csDrawer)&&!event.composedPath().includes(csTrigger)) setOpen(false)
+  })
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape'&&csDrawer.classList.contains('is-open')) setOpen(false)
+  })
+}
+let toastTimer
+async function copySpec(withLink){
+  const button=$(withLink?'copyBidSpec':'csDrawerCopy')
+  const toast=withLink?bidToast:csStatus
+  const spec=csSummary.textContent+(withLink?'\n'+canonical:'')
+  const copySelection=()=>{
+    const field=document.createElement('textarea')
+    field.readOnly=true
+    field.value=spec
+    field.style.cssText='position:fixed;top:0;opacity:0'
+    button.after(field)
+    field.select()
+    const copied=document.execCommand('copy')
+    field.remove()
+    button.focus({preventScroll:true})
+    return copied
+  }
+  const copied=navigator.clipboard?.writeText
+    ?await navigator.clipboard.writeText(spec).then(()=>true,copySelection):copySelection()
+  bidToast.hidden=csStatus.hidden=true
+  toast.textContent=copied?(withLink?tr('Bid spec and link copied','已复制招标参数与链接'):tr('Bid spec copied','已复制招标参数')):tr('Allow clipboard access and try again','请允许访问剪贴板后重试')
+  toast.hidden=false
+  clearTimeout(toastTimer)
+  toastTimer=window.setTimeout(()=>toast.hidden=true,2400)
+}
+$('copyBidSpec').onclick=()=>copySpec(true)
+$('csDrawerCopy').onclick=()=>copySpec(false)
+
 function productCopy(){
  const b=state.b;
- quote.search='?studio_cfg='+(b?'c-trans-facade_12louver':'c-fit-easy_960x960');
+ updateQuote();
  $('title').textContent=b?'C-Trans Facade':'C-Fit-Easy';
  $('kind').textContent=b?tr('Transparent media facade','透明格栅幕墙'):tr('Outdoor fixed LED cabinet','户外固装屏');
  $('size').textContent=b?'1000 × 500 × 75 mm':'960 × 960 × 130 mm';
@@ -5373,7 +5601,7 @@ function product(b){
  document.body.toggleAttribute('data-b',b);
  pressed('models',Number(b));
  productCopy();
- document.querySelector('aside').scrollTop=0;
+ $('productControls').scrollTop=0;
  light($('elevation').valueAsNumber,$('azimuth').valueAsNumber);
  aim(0,1.15);
 }
