@@ -1,0 +1,10 @@
+# Chipshow LED Retrofit & 5-Year Cost Studio
+https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/retrofit-tco-lab/
+Static localized routes: /retrofit-tco-lab/ (en) and /retrofit-tco-lab/{ar,de,es,fr,ja,ko,pt-BR,vi,zh-CN,zh-TW,nl,it,ru,tr}/ (also supports ?lang=). Arabic uses RTL with <bdi dir="ltr"> technical isolation.
+Fit an LED array into an existing opening with edge allowances, joints and support mass. Compare native pixels, typical energy, cooling and year 0–5 costs. Check single-phase branch planning and both camera sampling axes. Confirm configuration compliance report at quote.
+Example: 2×2 VM55B-U to 16 C-MAX-A P1.25 units, 2400 × 1350 mm, 1920 × 1080 px, +6424 kWh display energy over five years at 16 h/day and 365 days/year. Support mass required for net load.
+Editable regional inputs are planning assumptions. Verify site rates, circuit protection, anchorage and camera performance.
+https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/retrofit-tco-lab/data/product_catalogue_2026_12.json
+https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/retrofit-tco-lab/data/regional_tariffs_7markets_2026_12.json
+https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/retrofit-tco-lab/data/regional_tariffs_7markets_2026_12.csv
+https://liujing2025sem.github.io/chipshow-3d-led-engineering-lab/retrofit-tco-lab/data/retrofit_benchmark_presets.json

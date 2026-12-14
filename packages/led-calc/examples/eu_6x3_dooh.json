@@ -1,0 +1,9 @@
+{
+  "description": "Hypothetical 6 by 3 m clear face. One orientation, zero added joints.",
+  "opening_um": ["6000000","3000000"],
+  "rows": [
+    {"tile_um":["500000","500000"],"grid":[12,6],"count":72,"spare_um":["0","0"]},
+    {"tile_um":["500000","1000000"],"grid":[12,3],"count":36,"spare_um":["0","0"]},
+    {"tile_um":["960000","960000"],"grid":[6,3],"count":18,"spare_um":["240000","120000"]}
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "title": "Commercial LED engineering benchmarks 2026",
+  "dataset_type": "worked_engineering_examples",
+  "description": "Deterministic engineering examples. All inputs are assumptions or cited limits. No equipment measurements.",
+  "scenarios": [
+    {
+      "scenario_id": "bulletin_500000x500000_um",
+      "category": "cabinet_inside_fit",
+      "profile": "48 x 14 ft clear",
+      "scope": "Hypothetical opening, width first, fixed orientation, no added joints. 1 ft = 304800 um.",
+      "source": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "method": "Floor each opening dimension divided by its cabinet dimension. Multiply counts. Retain both remainders.",
+      "inputs": {
+        "width_um": 14630400,
+        "height_um": 4267200,
+        "cabinet_width_um": 500000,
+        "cabinet_height_um": 500000
+      },
+      "results": {
+        "columns": 29,
+        "rows": 8,
+        "cabinets": 232,
+        "spare_width_um": 130400,
+        "spare_height_um": 267200,
+        "spare_width_mm": 130.4,
+        "spare_height_mm": 267.2,
+        "exact_fit": false
+      }
+    },
+    {
+      "scenario_id": "bulletin_960000x960000_um",
+      "category": "cabinet_inside_fit",
+      "profile": "48 x 14 ft clear",
+      "scope": "Hypothetical opening, width first, fixed orientation, no added joints. 1 ft = 304800 um.",
+      "source": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "method": "Floor each opening dimension divided by its cabinet dimension. Multiply counts. Retain both remainders.",
+      "inputs": {
+        "width_um": 14630400,
+        "height_um": 4267200,
+        "cabinet_width_um": 960000,
+        "cabinet_height_um": 960000
+      },
+      "results": {
+        "columns": 15,
+        "rows": 4,
+        "cabinets": 60,
+        "spare_width_um": 230400,
+        "spare_height_um": 427200,
+        "spare_width_mm": 230.4,
+        "spare_height_mm": 427.2,
+        "exact_fit": false
+      }
+    },
+    {
+      "scenario_id": "bulletin_609600x609600_um",
+      "category": "cabinet_inside_fit",
+      "profile": "48 x 14 ft clear",
+      "scope": "Hypothetical opening, width first, fixed orientation, no added joints. 1 ft = 304800 um.",
+      "source": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "method": "Floor each opening dimension divided by its cabinet dimension. Multiply counts. Retain both remainders.",
+      "inputs": {
+        "width_um": 14630400,
+        "height_um": 4267200,
+        "cabinet_width_um": 609600,
+        "cabinet_height_um": 609600
+      },
+      "results": {
+        "columns": 24,
+        "rows": 7,
+        "cabinets": 168,
+        "spare_width_um": 0,
+        "spare_height_um": 0,
+        "spare_width_mm": 0.0,
+        "spare_height_mm": 0.0,
+        "exact_fit": true
+      }
+    },
+    {
+      "scenario_id": "six_by_three_500000x500000_um",
+      "category": "cabinet_inside_fit",
+      "profile": "6 x 3 m clear",
+      "scope": "Hypothetical opening, width first, fixed orientation, no added joints. 1 ft = 304800 um.",
+      "source": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "method": "Floor each opening dimension divided by its cabinet dimension. Multiply counts. Retain both remainders.",
+      "inputs": {
+        "width_um": 6000000,
+        "height_um": 3000000,
+        "cabinet_width_um": 500000,
+        "cabinet_height_um": 500000
+      },
+      "results": {
+        "columns": 12,
+        "rows": 6,
+        "cabinets": 72,
+        "spare_width_um": 0,
+        "spare_height_um": 0,
+        "spare_width_mm": 0.0,
+        "spare_height_mm": 0.0,
+        "exact_fit": true
+      }
+    },
+    {
+      "scenario_id": "six_by_three_500000x1000000_um",
+      "category": "cabinet_inside_fit",
+      "profile": "6 x 3 m clear",
+      "scope": "Hypothetical opening, width first, fixed orientation, no added joints. 1 ft = 304800 um.",
+      "source": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "method": "Floor each opening dimension divided by its cabinet dimension. Multiply counts. Retain both remainders.",
+      "inputs": {
+        "width_um": 6000000,
+        "height_um": 3000000,
+        "cabinet_width_um": 500000,
+        "cabinet_height_um": 1000000
+      },
+      "results": {
+        "columns": 12,
+        "rows": 3,
+        "cabinets": 36,
+        "spare_width_um": 0,
+        "spare_height_um": 0,
+        "spare_width_mm": 0.0,
+        "spare_height_mm": 0.0,
+        "exact_fit": true
+      }
+    },
+    {
+      "scenario_id": "six_by_three_960000x960000_um",
+      "category": "cabinet_inside_fit",
+      "profile": "6 x 3 m clear",
+      "scope": "Hypothetical opening, width first, fixed orientation, no added joints. 1 ft = 304800 um.",
+      "source": "https://www.chipshow.com/led-engineering/led-wall-pixel-resolution-cabinet-matrix-workbench/",
+      "method": "Floor each opening dimension divided by its cabinet dimension. Multiply counts. Retain both remainders.",
+      "inputs": {
+        "width_um": 6000000,
+        "height_um": 3000000,
+        "cabinet_width_um": 960000,
+        "cabinet_height_um": 960000
+      },
+      "results": {
+        "columns": 6,
+        "rows": 3,
+        "cabinets": 18,
+        "spare_width_um": 240000,
+        "spare_height_um": 120000,
+        "spare_width_mm": 240.0,
+        "spare_height_mm": 120.0,
+        "exact_fit": false
+      }
+    },
+    {
+      "scenario_id": "uhd_mx",
+      "category": "controller_ports",
+      "profile": "MX40 Pro v1.5.0 / A10s Pro / 1G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=42",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 8,
+        "rows": 8,
+        "width_px": 480,
+        "height_px": 270,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 659722,
+        "physical_outputs": 20,
+        "available_outputs": 20,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 64,
+        "cabinet_px": 129600,
+        "total_px": 8294400,
+        "per_port": 5,
+        "pixel_only_minimum": 13,
+        "primary_ports": 13,
+        "headroom_px": 705600,
+        "enough_outputs": true,
+        "within_device_budget": true
+      }
+    },
+    {
+      "scenario_id": "uhd_xr",
+      "category": "controller_ports",
+      "profile": "COEX xR v1.0.1 / CX40 Pro + CA50E / 5G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2023/07/COEX-Solution-xR-Virtual-Shooting-Instruction-Manual-V1.0.1.pdf#page=24",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 8,
+        "rows": 8,
+        "width_px": 480,
+        "height_px": 270,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 2592000,
+        "physical_outputs": 6,
+        "available_outputs": 6,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 64,
+        "cabinet_px": 129600,
+        "total_px": 8294400,
+        "per_port": 20,
+        "pixel_only_minimum": 4,
+        "primary_ports": 4,
+        "headroom_px": 705600,
+        "enough_outputs": true,
+        "within_device_budget": true
+      }
+    },
+    {
+      "scenario_id": "uhd_cx",
+      "category": "controller_ports",
+      "profile": "CX40 Pro v1.5.0 / CA50E or XA50 Pro / 5G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2025/09/CX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=33",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 8,
+        "rows": 8,
+        "width_px": 480,
+        "height_px": 270,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 2951200,
+        "physical_outputs": 6,
+        "available_outputs": 6,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 64,
+        "cabinet_px": 129600,
+        "total_px": 8294400,
+        "per_port": 22,
+        "pixel_only_minimum": 3,
+        "primary_ports": 3,
+        "headroom_px": 705600,
+        "enough_outputs": true,
+        "within_device_budget": true
+      }
+    },
+    {
+      "scenario_id": "ten_mx",
+      "category": "controller_ports",
+      "profile": "MX40 Pro v1.5.0 / A10s Pro / 1G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=42",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 5,
+        "rows": 2,
+        "width_px": 512,
+        "height_px": 384,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 659722,
+        "physical_outputs": 20,
+        "available_outputs": 3,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 10,
+        "cabinet_px": 196608,
+        "total_px": 1966080,
+        "per_port": 3,
+        "pixel_only_minimum": 3,
+        "primary_ports": 4,
+        "headroom_px": 7033920,
+        "enough_outputs": false,
+        "within_device_budget": true
+      }
+    },
+    {
+      "scenario_id": "ten_xr",
+      "category": "controller_ports",
+      "profile": "COEX xR v1.0.1 / CX40 Pro + CA50E / 5G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2023/07/COEX-Solution-xR-Virtual-Shooting-Instruction-Manual-V1.0.1.pdf#page=24",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 5,
+        "rows": 2,
+        "width_px": 512,
+        "height_px": 384,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 2592000,
+        "physical_outputs": 6,
+        "available_outputs": 6,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 10,
+        "cabinet_px": 196608,
+        "total_px": 1966080,
+        "per_port": 13,
+        "pixel_only_minimum": 1,
+        "primary_ports": 1,
+        "headroom_px": 7033920,
+        "enough_outputs": true,
+        "within_device_budget": true
+      }
+    },
+    {
+      "scenario_id": "ten_cx",
+      "category": "controller_ports",
+      "profile": "CX40 Pro v1.5.0 / CA50E or XA50 Pro / 5G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2025/09/CX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=33",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 5,
+        "rows": 2,
+        "width_px": 512,
+        "height_px": 384,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 2951200,
+        "physical_outputs": 6,
+        "available_outputs": 6,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 10,
+        "cabinet_px": 196608,
+        "total_px": 1966080,
+        "per_port": 15,
+        "pixel_only_minimum": 1,
+        "primary_ports": 1,
+        "headroom_px": 7033920,
+        "enough_outputs": true,
+        "within_device_budget": true
+      }
+    },
+    {
+      "scenario_id": "ninth_row_mx",
+      "category": "controller_ports",
+      "profile": "MX40 Pro v1.5.0 / A10s Pro / 1G",
+      "scope": "Full tabulated load width, primary feeds only. Availability is a scenario input. Verify routes, mode and backup in VMP.",
+      "source": "https://oss.novastar.tech/uploads/2025/09/MX40-Pro-LED-Display-Controller-User-Manual-V1.5.0.pdf#page=42",
+      "method": "k = floor(budget / cabinet pixels). Primary ports = ceil(count / k). Pooled minimum = ceil(total / budget). Check outputs and chassis separately.",
+      "inputs": {
+        "columns": 8,
+        "rows": 9,
+        "width_px": 480,
+        "height_px": 270,
+        "bit_depth": 8,
+        "frame_rate_hz": 60,
+        "port_budget_px": 659722,
+        "physical_outputs": 20,
+        "available_outputs": 20,
+        "device_budget_px": 9000000
+      },
+      "results": {
+        "cabinets": 72,
+        "cabinet_px": 129600,
+        "total_px": 9331200,
+        "per_port": 5,
+        "pixel_only_minimum": 15,
+        "primary_ports": 15,
+        "headroom_px": -331200,
+        "enough_outputs": true,
+        "within_device_budget": false
+      }
+    },
+    {
+      "scenario_id": "louver_1000x500",
+      "category": "louver_clear_slots",
+      "profile": "Generic Reference Geometry — Confirm Project Mechanical Drawing per BOM",
+      "scope": "Front projection only. No optical transmission or wind-load reduction follows from geometry.",
+      "source": "https://www.chipshow.com/led-engineering/transparent-mesh-media-facade-led-selection-guide/",
+      "method": "Clear area = (bars - 1) * gap * (width - 2 * rail). Divide by width * height for the face. Divide gap by repeat for the section.",
+      "inputs": {
+        "width_mm": 1000,
+        "rail_mm": 30,
+        "flange_mm": 20,
+        "bars": 12,
+        "bar_height_mm": 20,
+        "clear_gap_mm": 20
+      },
+      "results": {
+        "height_mm": 500,
+        "slots": 11,
+        "slot_width_mm": 940,
+        "repeat_mm": 40,
+        "repeat_open_pct": 50.0,
+        "open_area_mm2": 206800,
+        "face_area_mm2": 500000,
+        "projected_open_pct": 41.36
+      }
+    },
+    {
+      "scenario_id": "tariff_19_cents",
+      "category": "energy_tariff",
+      "profile": "Illustrative flat rate",
+      "scope": "Assumed mean power and price. 365 identical days. Energy component only. Excludes demand, fixed charges and taxes.",
+      "source": "https://chipshow.eu/led-engineering/eu-commercial-dooh-eurostat-2026-energy-audit/",
+      "method": "Daily kWh = sum(watts * hours) / 1000. Annual EUR = daily kWh * days * tariff. One cent sensitivity = annual kWh / 100.",
+      "inputs": {
+        "day_w": 3200,
+        "day_h": 10,
+        "evening_w": 1200,
+        "evening_h": 6,
+        "standby_w": 100,
+        "standby_h": 8,
+        "days": 365,
+        "tariff_eur_per_kwh": 0.19
+      },
+      "results": {
+        "daily_kwh": 40.0,
+        "annual_kwh": 14600,
+        "annual_eur": 2774.0,
+        "eur_per_one_cent_change": 146.0
+      }
+    },
+    {
+      "scenario_id": "tariff_20_cents",
+      "category": "energy_tariff",
+      "profile": "Illustrative flat rate",
+      "scope": "Assumed mean power and price. 365 identical days. Energy component only. Excludes demand, fixed charges and taxes.",
+      "source": "https://chipshow.eu/led-engineering/eu-commercial-dooh-eurostat-2026-energy-audit/",
+      "method": "Daily kWh = sum(watts * hours) / 1000. Annual EUR = daily kWh * days * tariff. One cent sensitivity = annual kWh / 100.",
+      "inputs": {
+        "day_w": 3200,
+        "day_h": 10,
+        "evening_w": 1200,
+        "evening_h": 6,
+        "standby_w": 100,
+        "standby_h": 8,
+        "days": 365,
+        "tariff_eur_per_kwh": 0.2
+      },
+      "results": {
+        "daily_kwh": 40.0,
+        "annual_kwh": 14600,
+        "annual_eur": 2920.0,
+        "eur_per_one_cent_change": 146.0
+      }
+    },
+    {
+      "scenario_id": "tariff_21_cents",
+      "category": "energy_tariff",
+      "profile": "Illustrative flat rate",
+      "scope": "Assumed mean power and price. 365 identical days. Energy component only. Excludes demand, fixed charges and taxes.",
+      "source": "https://chipshow.eu/led-engineering/eu-commercial-dooh-eurostat-2026-energy-audit/",
+      "method": "Daily kWh = sum(watts * hours) / 1000. Annual EUR = daily kWh * days * tariff. One cent sensitivity = annual kWh / 100.",
+      "inputs": {
+        "day_w": 3200,
+        "day_h": 10,
+        "evening_w": 1200,
+        "evening_h": 6,
+        "standby_w": 100,
+        "standby_h": 8,
+        "days": 365,
+        "tariff_eur_per_kwh": 0.21
+      },
+      "results": {
+        "daily_kwh": 40.0,
+        "annual_kwh": 14600,
+        "annual_eur": 3066.0,
+        "eur_per_one_cent_change": 146.0
+      }
+    },
+    {
+      "scenario_id": "leakage_15_supplies",
+      "category": "rcd_leakage",
+      "profile": "IEC 60364-5-53:2019/AMD1:2020 §531.2.3.2 | 30 mA RCD | < 9 mA",
+      "scope": "Conditional unwanted-tripping comparison. Assumed contributions before auxiliaries. No trip prediction or allowed supply count. Verify national rules and applicable edition.",
+      "source": "https://cdn.standards.iteh.ai/samples/23558/d63598af90cf412a9fc620ef55d4219c/IEC-60364-5-53-2019-AMD1-2020.pdf#page=7",
+      "method": "Sum = supplies * assumed leakage. Compare sum < 0.3 * rated residual current. Equality fails.",
+      "inputs": {
+        "rated_residual_ma": 30,
+        "factor": 0.3,
+        "supplies": 15,
+        "assumed_per_supply_ma": 0.6
+      },
+      "results": {
+        "exclusive_limit_ma": 9.0,
+        "subtotal_ma": 9.0,
+        "above_limit_ma": 0.0,
+        "strictly_below_limit": false
+      }
+    },
+    {
+      "scenario_id": "leakage_16_supplies",
+      "category": "rcd_leakage",
+      "profile": "IEC 60364-5-53:2019/AMD1:2020 §531.2.3.2 | 30 mA RCD | < 9 mA",
+      "scope": "Conditional unwanted-tripping comparison. Assumed contributions before auxiliaries. No trip prediction or allowed supply count. Verify national rules and applicable edition.",
+      "source": "https://cdn.standards.iteh.ai/samples/23558/d63598af90cf412a9fc620ef55d4219c/IEC-60364-5-53-2019-AMD1-2020.pdf#page=7",
+      "method": "Sum = supplies * assumed leakage. Compare sum < 0.3 * rated residual current. Equality fails.",
+      "inputs": {
+        "rated_residual_ma": 30,
+        "factor": 0.3,
+        "supplies": 16,
+        "assumed_per_supply_ma": 0.6
+      },
+      "results": {
+        "exclusive_limit_ma": 9.0,
+        "subtotal_ma": 9.6,
+        "above_limit_ma": 0.6,
+        "strictly_below_limit": false
+      }
+    }
+  ]
+}
