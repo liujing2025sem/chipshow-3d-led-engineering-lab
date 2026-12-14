@@ -38,9 +38,13 @@ Ghép nguyên cabin, bẫy cổng thứ 4 ở 10 cabin, so sánh MX40 Pro 1G v�
 
 Khoảng cách nhìn, chiều cao chữ đọc rõ, tần số quét 3.840/7.680 Hz chống sọc máy quay và cabin kín vs C-Trans 41,36%.
 
-### [Biển LED và màn hình sự kiện](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/vi/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/vi.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Biển LED và màn hình sự kiện](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/vi/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/vi.md)
 
-Tính số thùng LED cho mặt tiền, kiểm tra tải treo, công suất máy phát và số thùng vận chuyển.
+Xếp thùng Chipshow C-Slim theo ô chờ mặt tiền và tính tải treo Chipshow C-Carbon cho sân khấu ngoài trời.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14.000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Độ thoáng 65% · GOB · ≤150 W/m²
 
 ### [Bộ cấu hình màn hình LED Chipshow Studio](https://www.chipshow.com/3d-lab/wall-configurator/)
 

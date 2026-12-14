@@ -38,9 +38,13 @@
 
 联动最近/最远视距、最小可读字高、3,840/7,680 Hz 演播高刷与封闭户外箱对比 C-Trans 41.36% 玻璃幕墙。
 
-### [户外招牌与租赁屏吊装](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-cn/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-cn.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · 户外招牌与租赁屏吊装](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-cn/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-cn.md)
 
-按净开口排箱，核算双面用电、演出吊挂、发电机容量和运输箱数量。
+用 Chipshow C-Slim 排双面立柱广告屏，用 Chipshow C-Carbon 核算户外演出主屏与侧翼的吊挂重量。
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26.5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14,000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12.5 kg · 透风率 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio LED 显示屏配置器](https://www.chipshow.com/3d-lab/wall-configurator/)
 

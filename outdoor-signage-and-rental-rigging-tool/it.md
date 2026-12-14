@@ -1,12 +1,18 @@
 # [Progetta insegne LED e maxischermi per eventi all’aperto](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/it/)
 
-Parti dalla luce netta del vano o dalle misure del palco e ricava la distinta dei pannelli e il piano di distribuzione.
+Dimensiona un’insegna bifacciale Chipshow C-Slim o calcola il peso sospeso di un fondale Chipshow C-Carbon.
 
 ## Quanti pannelli servono per un’insegna bifacciale o per il palco di una piazza?
 
-Rileva la luce netta del vano dopo la posa della cornice. Per un’insegna bifacciale su palo, calcola i pannelli di una faccia e raddoppia la quantità. La scheda firmata di Chipshow C-Slim P10 riporta 323 W di potenza massima, 106 W di media e 29 kg per pannello. Se manca lo spazio per la passerella, valuta la manutenzione frontale di Chipshow C-Fit-Easy. Per una targa stretta prova Chipshow C-Smart. In piazza, una colonna alta 2,5 m richiede due pannelli da un metro e uno quadrato della stessa serie, a scelta fra Chipshow C-Shine-Plus, Chipshow C-Rock e Chipshow C-Lite-Plus. Per le quinte curve Chipshow C-Arc utilizza solo pannelli quadrati. Tranne che per il P10, potenze e masse attendono la firma della scheda tecnica. Sottoponi al tecnico il piano degli appendimenti e delle zavorre.
+Un vano da 4,80 × 2,88 m accoglie 15 pannelli Chipshow C-Slim P10 da 29 kg per faccia. Le due facce pesano 870 kg prima della carpenteria. Per il disegno degli attacchi confronta Alloy DH da 26,5 kg con AlloyPro DH da 1000×1000 mm e 25 kg.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · Facciata esposta al sole · 14.000 cd/m². C-Slim (CA) · Angolo continuo · 90° · R ≥ 382 mm.
+
+Per un concerto in piazza, il fondale Chipshow C-Carbon P3.91 pesa 20 kg per pannello. Le quinte P8.92 Mesh da 12,5 kg hanno protezione GOB e una superficie aperta del 65% per il passaggio dell’aria.
+
+Palco principale · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. Quinte permeabili al vento · P8.92 Mesh 12,5 kg · Superficie aperta 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 Italia · Insegne e allestimenti per spettacoli all’aperto · 230/400V 50Hz
 
@@ -36,14 +42,28 @@ Per un’insegna permanente indica gli ingombri e la modalità di manutenzione. 
 
 | Serie e misure | Impiego | Composizione | Verifica sul posto |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | Insegna bifacciale | 29 kg · Media 106 W · Picco 323 W · 7.500–8.500 cd/m² · 3.840 Hz | Verificare le linee a 230 V secondo CEI 64-8. |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | Catodo comune · 26,5 kg · 5.000–6.000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · Media 180 W/m² (166 W) · Picco 550 W/m² (507 W) | Manutenzione anteriore e posteriore · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | Catodo comune · 25 kg · 4.500–6.000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · Media 180 W/m² (180 W) · Guadagno di efficienza 35% | IP65/IP65 · Picco · In attesa della scheda tecnica firmata |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | Facciata esposta al sole | Mg · ≈25–26 kg | 5.000 / 8.000 / 10.000 / 12.000 / 14.000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | Angolo continuo | 90° · R ≥ 382 mm | Manutenzione frontale · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | Palco principale · 20 kg · Fibra di carbonio e lega di magnesio · 1 m² = 4 × (500×500 mm) | 256×256 px · 6.000 cd/m² · 3.840 Hz · IP65/IP65 · Media ≤195 W/m² · DC 4.6V | Moduli magnetici 500×250 mm · Manutenzione anteriore e posteriore · Picco · In attesa della scheda tecnica firmata |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | Quinte permeabili al vento · Superficie aperta 65% · 20 kg → 12,5 kg (−37,5%) | 112×112 px · 1.000–4.000 cd/m² · Media ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · Picco · In attesa della scheda tecnica firmata |
 | Chipshow C-Fit-Easy (960×960×90 mm) | Vetrina | IP65 davanti, IP54 dietro | Proteggere il retro dalla pioggia. |
-| Chipshow C-Slim P10 (960×960×90 mm · Scheda firmata) | Insegna bifacciale | Conteggio su due facce | Verificare le linee a 230 V secondo CEI 64-8. |
 | Chipshow C-Smart (500×500×75 mm) | Totem di ingresso | P3.91 o P5.95 | Controllare la sporgenza autorizzata. |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Palco in piazza | Altezze a passi di 0,5 m | Verificare i punti sull’americana. |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Palco in piazza | P1.953 GOB – P3.91 | Verificare i punti sull’americana. |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | Tournée | Flight case distinti per formato | Verificare la stabilità al vento. |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | Quinte laterali | C-Lite-Plus in due altezze | C-Arc solo da 500×500 mm. |
+| Chipshow C-Arc · 500×500 mm | Quinte laterali | 45° | C-Arc solo da 500×500 mm. |
 
 ## Cosa verificare prima dell’ordine e del montaggio?
+
+### Quale variante scegliere tra C-Slim (Ma) e C-Slim (CA) per un negozio ad angolo?
+
+C-Slim (Ma) offre cinque livelli di luminosità fino a 14.000 cd/m². Il pannello in lega di magnesio da 960×960×95 mm pesa circa 25–26 kg. C-Slim (CA) realizza una curva continua di 90° con raggio minimo di 382 mm, profondità di 95 mm e manutenzione frontale.
+
+### Come si calcola la potenza del gruppo elettrogeno con quinte a rete?
+
+I telai C-Carbon P3.91 e P8.92 Mesh si agganciano direttamente. Separa le superfici nel computo. La potenza media è al massimo di 195 W e 150 W per pannello. Inserisci i picchi confermati per ciascun modello prima di scegliere il gruppo.
 
 ### Quali dati servono al Comune per l’insegna luminosa?
 

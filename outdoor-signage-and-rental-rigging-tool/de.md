@@ -1,12 +1,18 @@
 # [LED-Werbeanlagen und Rigging im Freien planen](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/de/)
 
-Vom lichten Einbaumaß zur Stückliste für den Werbepylon oder zum Hängeplan für die Bühne.
+Ermitteln Sie die Stückliste für einen Chipshow C-Slim Werbepylon und die Hängelast einer Chipshow C-Carbon Bühnenwand.
 
 ## Wie viele Gehäuse passen in den Werbepylon und welche Last hängt an der Traverse?
 
-Bei einem doppelseitigen Werbepylon zählt das lichte Maß nach Abzug von Rahmen und Blenden. In eine Öffnung von 4,80 × 2,88 m passen je Seite 15 Gehäuse der Serie Chipshow C-Slim P10. Beide Seiten zusammen benötigen bei Volllast 9,69 kW. Das freigegebene Datenblatt nennt je Gehäuse 323 W maximal, 106 W im Mittel und 29 kg. Prüfen Sie die Nachtabsenkung am nächstgelegenen schutzbedürftigen Fenster. Für wandbündige Anlagen bietet sich Chipshow C-Fit-Easy an, für schmale Stelen Chipshow C-Smart. Bei einer Mietwand aus Chipshow C-Shine-Plus, Chipshow C-Rock oder Chipshow C-Lite-Plus lassen sich innerhalb einer Serie zwei Bauhöhen kombinieren. Für gebogene Bühnenflügel hat Chipshow C-Arc ausschließlich quadratische Gehäuse. Die schwerste Spalte ist ein Ausgangswert für den Riggingplan. Für alle Varianten außer P10 bleiben Leistung und Masse bis zur Datenblattfreigabe offen.
+In einen 4,80 × 2,88 m großen Ausschnitt passen pro Seite 15 Gehäuse des Chipshow C-Slim P10 mit je 29 kg. Der doppelseitige Pylon erreicht 9,69 kW Spitzenleistung. Schreiben Sie im Leistungsverzeichnis das Raster aus. Alloy DH wiegt 26,5 kg, AlloyPro DH im Raster 1000×1000 mm wiegt 25 kg.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · Sonnenfassade · 14.000 cd/m². C-Slim (CA) · Nahtlose Ecke · 90° · R ≥ 382 mm.
+
+Für eine 6 × 3 m große Open-Air-Bühne ergeben 18 Chipshow C-Carbon P3.91 mit je 20 kg eine Gehäuselast von 360 kg. Mit P8.92 Mesh sind es bei 12,5 kg je Gehäuse 225 kg. Die GOB-geschützten Seitenflächen haben 65 % offene Fläche.
+
+Hauptbühne · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. Winddurchlässige Seitenflächen · P8.92 Mesh 12,5 kg · Offene Fläche 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 Deutschland · Werbeanlagen und Veranstaltungstechnik im DACH-Raum · 230/400V 50Hz
 
@@ -36,14 +42,28 @@ Trennen Sie die Positionen für ortsfeste Werbeanlagen von der Miettechnik. Im L
 
 | Serie und Abmessungen | Einsatz | Auslegung | Nachweis vor Montage |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | Werbepylon | 29 kg · Mittelwert 106 W · Spitze 323 W · 7.500–8.500 cd/m² · 3.840 Hz | Windlast nach DIN EN 1991-1-4. |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | Gemeinsame Kathode · 26,5 kg · 5.000–6.000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · Mittelwert 180 W/m² (166 W) · Spitze 550 W/m² (507 W) | Wartung von vorn und hinten · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | Gemeinsame Kathode · 25 kg · 4.500–6.000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · Mittelwert 180 W/m² (180 W) · Effizienzgewinn 35% | IP65/IP65 · Spitze · Datenblattfreigabe ausstehend |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | Sonnenfassade | Mg · ≈25–26 kg | 5.000 / 8.000 / 10.000 / 12.000 / 14.000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | Nahtlose Ecke | 90° · R ≥ 382 mm | Frontwartung · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | Hauptbühne · 20 kg · Kohlefaser und Magnesiumlegierung · 1 m² = 4 × (500×500 mm) | 256×256 px · 6.000 cd/m² · 3.840 Hz · IP65/IP65 · Mittelwert ≤195 W/m² · DC 4.6V | Magnetmodule 500×250 mm · Wartung von vorn und hinten · Spitze · Datenblattfreigabe ausstehend |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | Winddurchlässige Seitenflächen · Offene Fläche 65% · 20 kg → 12,5 kg (−37,5%) | 112×112 px · 1.000–4.000 cd/m² · Mittelwert ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · Spitze · Datenblattfreigabe ausstehend |
 | Chipshow C-Fit-Easy (960×960×90 mm) | Ladenfassade | Vorne IP65, hinten IP54 | Rückraum gegen Schlagregen schützen. |
-| Chipshow C-Slim P10 (960×960×90 mm · Freigegebene Daten) | Werbepylon | 230 V am Abgang prüfen | Windlast nach DIN EN 1991-1-4. |
 | Chipshow C-Smart (500×500×75 mm) | Schmale Stele | P3.91 oder P5.95 | Sichtachse am Gehweg prüfen. |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Open-Air-Bühne | 1 m und 0,5 m je Spalte | Anschlagpunkte nach Hängeplan. |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Open-Air-Bühne | P1.953 GOB – P3.91 | Anschlagpunkte nach Hängeplan. |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | Tourneebetrieb | Cases nach Bauhöhe trennen | Ballastplan und Windgrenzen freigeben. |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | Bühnenflügel | C-Lite-Plus in beiden Höhen | C-Arc nur 500×500 mm. |
+| Chipshow C-Arc · 500×500 mm | Bühnenflügel | 45° | C-Arc nur 500×500 mm. |
 
 ## Was ist vor Ausschreibung und Aufbau zu klären?
+
+### Welche Angaben gehören für C-Slim (Ma) und C-Slim (CA) ins Leistungsverzeichnis?
+
+C-Slim (Ma) bietet fünf Helligkeitsstufen bis 14.000 cd/m². Das 960×960×95 mm große Gehäuse aus Magnesiumlegierung wiegt etwa 25–26 kg. Für eine durchgehende 90°-Ecke mit C-Slim (CA) sind mindestens 382 mm Radius und 95 mm Tiefe mit Frontwartung einzuplanen.
+
+### Wie plane ich die Einspeisung für eine gemischte Festivalwand?
+
+Die Rahmen von C-Carbon P3.91 und P8.92 Mesh lassen sich verbinden. Erfassen Sie die beiden Teilflächen getrennt. Die Mittelwerte liegen bei höchstens 195 W und 150 W je Gehäuse. Tragen Sie für die Aggregatplanung die bestätigten Spitzenwerte ein und prüfen Sie die Ableitströme je Schutzschalter.
 
 ### Welche Unterlagen braucht die Behörde für den Nachtbetrieb?
 

@@ -27,20 +27,26 @@ globalThis.CSLabEngine = (() => {
     trans: ['C-Trans P3.91-7.8', null, 'engineering_review', null, 7800, 1000, 500, null, null]
   };
   const additions = {
+    cslim_alloy_dh: ['C-Slim Alloy DH', null, 'engineering_review', 'outdoor_dooh', 4000, 960, 960, null, null],
+    cslim_alloypro_dh: ['C-Slim AlloyPro DH', null, 'engineering_review', 'outdoor_dooh', 2970, 1000, 1000, null, null],
+    ccarbon391: ['C-Carbon P3.91', null, 'engineering_review', 'rental_outdoor', 3910, 1000, 1000, 256, 256],
+    ccarbon892: ['C-Carbon P8.92 Mesh (GOB)', null, 'engineering_review', 'rental_outdoor', 8920, 1000, 1000, 112, 112],
     csmart500: ['C-Smart', null, 'engineering_review', 'outdoor_dooh', 3910, 500, 500, null, null],
     crock: ['C-Rock', null, 'engineering_review', 'rental_outdoor', 3910, 500, 500, null, null],
-    clite: ['C-Lite-Plus', null, 'engineering_review', 'rental_outdoor', 3910, 500, 500, null, null],
     carc: ['C-Arc', null, 'engineering_review', 'rental_outdoor', 3910, 500, 500, null, null]
   };
   const variants = {
     // depth in mm, permitted heights in mm, permitted pitches in µm
-    fit:       [90, [960], [6670]],
     p10:       [90, [960], [10000]],
+    cslim_alloy_dh: [90, [960], [4000, 4440, 5000, 5710, 6670, 8000, 10000]],
+    cslim_alloypro_dh: [null, [1000], [2970, 3910, 4810, 6250, 7810, 10420]],
     p667:      [90, [960], [6670]],
+    fit:       [90, [960], [6670]],
     csmart500: [75, [500], [3910, 5950]],
+    ccarbon391: [null, [1000], [3910]],
+    ccarbon892: [null, [1000], [8920]],
     shine:     [75, [500, 1000], [1953, 2600, 2970, 3910]],
     crock:     [75, [500, 1000], [2600, 2970, 3910]],
-    clite:     [75, [500, 1000], [3910, 4810]],
     carc:      [75, [500], [2970, 3910]]
   };
   Object.assign(products, additions);
@@ -52,6 +58,14 @@ globalThis.CSLabEngine = (() => {
   }));
   const matrix = { p4: 240, p667: 144, p8: 120, p10: 96 };
   const p10 = { maximum: 323, average: 106, mass: 29 };
+  // Per cabinet. A null peak requires a project-specific input, never a multiple of average watts.
+  const verified = {
+    p10: { maxW: p10.maximum, avgW: p10.average, kg: p10.mass },
+    cslim_alloy_dh: { maxW: 507, avgW: 166, kg: 26.5 },
+    cslim_alloypro_dh: { maxW: null, avgW: 180, kg: 25 },
+    ccarbon391: { maxW: null, avgW: 195, kg: 20 },
+    ccarbon892: { maxW: null, avgW: 150, kg: 12.5 }
+  };
   const architectures = {
     slim: { name: 'Chipshow C-Slim 960 IP66', w: 960, h: 960 },
     reference: { name: 'Generic 500 × 500 mm reference', w: 500, h: 500 },
@@ -128,7 +142,7 @@ globalThis.CSLabEngine = (() => {
     return [locale, { volts, frequencies: profile.frequencies, branches: volts.filter(v => v <= 240) }];
   }));
 
-  function signageRentalDefaults(locale, mode = 'signage', sku = mode === 'signage' ? 'p10' : 'shine') {
+  function signageRentalDefaults(locale, mode = 'signage', sku = mode === 'signage' ? 'p10' : 'ccarbon391') {
     const { opening, supply } = localeProfiles[locale];
     const pitchUm = catalog[sku].pitchUm;
     const job = mode === 'signage' ? {
@@ -186,15 +200,18 @@ globalThis.CSLabEngine = (() => {
     const tool=(name,description,inputSchema,result)=>({name,description,annotations:{readOnlyHint:true},inputSchema,outputSchema:O({content:A(O({type:E("text"),text:T}),1),structuredContent:result})})
     const peak = Z(I(1, 5000)), avg = Z(F(0, 5000)), kg = Z(F(.001, 250))
     const ua = Z(I(0, 1000000)), nit = Z(F(0, 100000)), fc = Z(F(0, 1000))
+    const signs = ['p10','cslim_alloy_dh','cslim_alloypro_dh','p667','fit','csmart500']
+    const rentals = ['ccarbon391','ccarbon892','shine','crock','carc']
+    const pitches = keys => E(...new Set(keys.flatMap(key => variants[key][2])))
     const signJob = O({
-      mode: E("signage"), sku: E("fit","p10","p667","csmart500"),
-      pitchUm: E(3910,5950,6670,10000), mount: E("pylon","monument","flush_wall"),
+      mode: E("signage"), sku: E(...signs),
+      pitchUm: pitches(signs), mount: E("pylon","monument","flush_wall"),
       faces: E(1,2), service: E("front","rear"), maximum: peak, average: avg, mass: kg,
       leakUa: ua, nightNits: nit, limitNits: nit, onFc: fc, ambientFc: fc
     })
     const rentalJob = O({
-      mode: E("rental"), sku: E("shine","crock","clite","carc"),
-      pitchUm: E(1953,2600,2970,3910,4810), support: E("flown","ground"),
+      mode: E("rental"), sku: E(...rentals),
+      pitchUm: pitches(rentals), support: E("flown","ground"),
       max500: peak, avg500: avg, kg500: kg, leak500Ua: ua,
       max1000: peak, avg1000: avg, kg1000: kg, leak1000Ua: ua,
       denominator: I(1,10000), case500: E(6,8), case1000: E(6,8)
@@ -217,7 +234,7 @@ globalThis.CSLabEngine = (() => {
       cases500:J,cases1000:J,cases:J,branch500:circuit4,branch1000:circuit4
     })
     const result4 = O({
-      locale,sku:E("fit","p10","p667","csmart500","shine","crock","clite","carc"),
+      locale,sku:E(...signs,...rentals),
       pitchUm:J,fit:layout4,totalCabinets:J,details:U(signResult,rentalResult),
       power:O({peakW:Z(N),averageW:Z(N),weightKg:Z(N),peakA:Z(N),designA:Z(N),
                branchV:Z(J),circuits:Z(J),blocked:B}),
@@ -624,6 +641,7 @@ globalThis.CSLabEngine = (() => {
   }
 
   function signageName({ sku, pitchUm }) {
+    if (sku === 'p10') return 'C-Slim P10 Outdoor';
     const series = sku === 'shine' ? 'C-Shine-Plus' : catalog[sku].name;
     return series.includes(' P') ? series : series + ' P' + pitchUm / 1000;
   }
@@ -720,27 +738,33 @@ globalThis.CSLabEngine = (() => {
         maximum: job['max' + h], average: job['avg' + h], mass: job['kg' + h], leak: job['leak' + h + 'Ua']
       }));
     range(locale === 'de' || (baseUa === null && ratings.every(f => f.leak === null)), 'Leakage profile is German only');
+    const { wMm, hMm } = catalog[sku];
+    const metre = !sign && wMm === 1000;
+    if (metre) range(Object.values(ratings[0]).every(v => v === null), 'C-Carbon uses only 1000×1000 mm ratings');
+    if (sku === 'carc') range(Object.values(ratings[1]).every(v => v === null), 'C-Arc has no tall format');
+    const spec = verified[sku];
+    if (spec) {
+      const rating = ratings[metre ? 1 : 0];
+      range(rating.average === null && rating.mass === null, sku + ' uses verified average power and mass');
+      range(spec.maxW === null || rating.maximum === null, sku + ' uses verified peak power');
+      rating.mass = spec.kg;
+      rating.average = spec.avgW;
+      if (spec.maxW !== null) rating.maximum = spec.maxW;
+    }
     for (const { maximum, average } of ratings) {
       range(maximum === null || average === null || average <= maximum, 'Average watts exceed maximum');
     }
-    if (sku === 'p10') {
-      range(Object.keys(p10).every(key => job[key] === null), 'P10 uses signed ratings');
-      Object.assign(ratings[0], p10);
-    }
-    if (sku === 'carc') range(Object.values(ratings[1]).every(v => v === null), 'C-Arc has no tall format');
     if (sign) {
       range(locale === 'en' || (job.onFc === null && job.ambientFc === null), 'Glare readings are US only');
       range(job.onFc === null || job.ambientFc === null || job.onFc >= job.ambientFc, 'Sign on must be at least ambient');
     }
 
-    // The square tiling gives both the exact remainder and half-metre courses for hire.
-    const { cols, rows: courses, widthMm, heightMm, gapWUm, gapHUm, exact } = sign
-      ? wallFor(sku, opening).fit
-      : geometry(tile(dimensionUm(opening.width, opening.unit), dimensionUm(opening.height, opening.unit),
-        500000n, 500000n), 500, 500);
-    const rows1000 = !sign && sku !== 'carc' ? Math.floor(courses / 2) : 0;
-    const rows500 = courses - 2 * rows1000;
-    const rows = rows1000 + rows500;
+    // Only dual-height frames can replace two half-metre courses with one tall row.
+    const { cols, rows: courses, widthMm, heightMm, gapWUm, gapHUm, exact } = wallFor(sku, opening).fit;
+    const paired = variants[sku][1].length === 2 ? Math.floor(courses / 2) : 0;
+    const rows1000 = metre ? courses : paired;
+    const rows500 = !sign && hMm === 500 ? courses - 2 * paired : 0;
+    const rows = courses - paired;
     const fit = { cols, rows, count: cols * rows, widthMm, heightMm, gapWUm, gapHUm, exact };
     const totalCabinets = fit.count * (sign ? job.faces : 1);
     const counts = sign ? [totalCabinets] : [cols * rows500, cols * rows1000];
@@ -753,8 +777,7 @@ globalThis.CSLabEngine = (() => {
 
     const [n500, n1000] = counts;
     const { support, denominator } = job;
-    const columnKg = power.weightKg === null ? null
-      : (rows500 ? rows500 * job.kg500 : 0) + (rows1000 ? rows1000 * job.kg1000 : 0);
+    const columnKg = power.weightKg === null ? null : power.weightKg / cols;
     const cases500 = Math.ceil(n500 / job.case500);
     const cases1000 = Math.ceil(n1000 / job.case1000);
     const details = {
@@ -846,6 +869,7 @@ ${drawing}</svg>`;
     const opening = `${distance(width * 1000)} × ${distance(height * 1000)} ${unit}`;
     const gaps = `Δ ${distance(g.gapWUm)} / ${distance(g.gapHUm)} ${unit}`;
     const quantity = sign ? `${g.cols} × ${g.rows} × ${d.faces} = ${totalCabinets}`
+      : catalog[result.sku].wMm === 1000 ? `${g.cols} × ${g.rows} = ${totalCabinets} · 1000×1000 mm`
       : `${d.n1000} × 1000 + ${d.n500} × 500 mm`;
     const border = `<rect ${pos(440 - width * scale / 2, 146 - height * scale / 2)} ${size(width * scale, height * scale)} fill="none" stroke="#006BB6" stroke-dasharray="5 4"/>`;
     let installation = '';
@@ -870,6 +894,10 @@ ${drawing}</svg>`;
       installation = d.support === 'flown' ? truss :
         `<rect ${pos(x - 14, y + h)} ${size(w + 28, 9)} fill="#436478"/>`;
       if (d.rows1000) installation += gridFace(id + '-tall', x, y, w, tall, g.cols, d.rows1000, false);
+      if (result.sku === 'ccarbon892') installation +=
+        `<defs><pattern id="cs-mesh" patternUnits="userSpaceOnUse" width="5" height="5">
+<circle cx="2.5" cy="2.5" r="1.5" fill="#b1e4dc" opacity=".48"/></pattern></defs>
+<rect ${pos(x, y)} ${size(w, h)} fill="url(#cs-mesh)"/>`;
       if (d.rows500) installation += gridFace(id + '-square', x, y + tall, w, h - tall, g.cols, d.rows500, false);
       if (d.rows1000 && d.rows500) installation +=
         `<path d="M${coord(x)} ${coord(y + tall)}h${coord(w)}" stroke="#52dfbb" stroke-width="3"/>`;
@@ -934,7 +962,7 @@ ${drawing}</svg>`;
     intent, quoteURL, unitUm, micrometres, fit, ports, sunlight, night, windUS, windEU, leakage, electrical, operating,
     localeProfiles, luxPresets, scenes, targets, outdoorDefaults, portsDefaults, pitchDefaults, legacyXR,
     tile, portPlan, louverOpenFraction, padding, runOutdoor, runPorts, runPitch, buildQuote,
-    signageSupply, variants, signageName, signageMeasurements, signageRentalDefaults, runSignageRental, renderSignageRentalSvg,
+    signageSupply, variants, verified, signageName, signageMeasurements, signageRentalDefaults, runSignageRental, renderSignageRentalSvg,
     WEBMCP_TOOLS, executeWebMcp, renderOutdoorSvg, renderPortsSvg, renderPitchSvg
   });
 })();

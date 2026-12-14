@@ -38,9 +38,13 @@ Incasso a cabinet interi, trappola della 4ª porta su 10 cabinet, MX40 Pro 1G vs
 
 Linee di vista, altezza minima del testo, refresh 3.840/7.680 Hz per regie IMAG/TV e cabinet pieno vs C-Trans 41,36%.
 
-### [Insegne e schermi a noleggio](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/it/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/it.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Insegne e schermi a noleggio](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/it/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/it.md)
 
-Calcola i pannelli, le linee elettriche e i carichi di sospensione per l’insegna o il palco.
+Dimensiona un’insegna bifacciale Chipshow C-Slim o calcola il peso sospeso di un fondale Chipshow C-Carbon.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14.000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Superficie aperta 65% · GOB · ≤150 W/m²
 
 ### [Configuratore LED wall Chipshow Studio](https://www.chipshow.com/3d-lab/wall-configurator/)
 

@@ -1,12 +1,18 @@
 # [Planifica rótulos LED y pantallas de alquiler al aire libre](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/es/)
 
-Mide el hueco útil o define el escenario para obtener el despiece, el reparto de circuitos y los baúles de transporte.
+Calcula las dos caras de un monoposte Chipshow C-Slim o prepara la carga suspendida de un escenario Chipshow C-Carbon.
 
 ## ¿Cómo se calcula el despiece de un rótulo a dos caras o de una pantalla para fiestas patronales?
 
-Descuenta el cerco y los remates antes de medir el hueco del rótulo. En un monoposte de dos caras, multiplica las columnas por las filas y duplica el resultado. Para una fachada sin acceso posterior, estudia Chipshow C-Fit-Easy. Si el hueco es estrecho, prueba Chipshow C-Smart. Cada gabinete Chipshow C-Slim P10 pesa 29 kg y consume 323 W de máxima y 106 W de media según la ficha firmada. Usa la máxima para repartir los circuitos y comprueba el horario de apagado del ayuntamiento. En una verbena, combina gabinetes de 1 m y 0,5 m de una misma serie, sea Chipshow C-Shine-Plus, Chipshow C-Rock o Chipshow C-Lite-Plus. Reserva los cuadrados Chipshow C-Arc para los laterales curvos. Salvo en P10, quedan pendientes de firma la potencia y la masa de cada formato.
+Un monoposte de 3,84 × 1,92 m admite ocho gabinetes Chipshow C-Slim P10 de 29 kg por cara. Las dos caras suman 464 kg antes de añadir los herrajes. Para el proyecto municipal compara Alloy DH de 26,5 kg con AlloyPro DH de 1000×1000 mm y 25 kg.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · Fachada soleada · 14.000 cd/m². C-Slim (CA) · Esquina continua · 90° · R ≥ 382 mm.
+
+En un festival al aire libre, reserva Chipshow C-Carbon P3.91 de 20 kg para la pantalla central. Cada P8.92 Mesh de 12,5 kg aligera las alas en 7,5 kg por posición. La malla con protección GOB deja pasar el aire por un 65 % de superficie abierta.
+
+Escenario principal · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. Alas permeables al viento · P8.92 Mesh 12,5 kg · Superficie abierta 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 España · Rótulos comerciales y espectáculos al aire libre · 230/400V 50Hz
 
@@ -36,14 +42,28 @@ El permiso del rótulo depende del emplazamiento. Para un contrato de alquiler, 
 
 | Serie y dimensiones | Uso | Despiece | Comprobación en obra |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | Monoposte | 29 kg · Media 106 W · Pico 323 W · 7.500–8.500 cd/m² · 3.840 Hz | Verificar circuitos de 230 V según el REBT. |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | Cátodo común · 26,5 kg · 5.000–6.000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · Media 180 W/m² (166 W) · Pico 550 W/m² (507 W) | Mantenimiento frontal y posterior · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | Cátodo común · 25 kg · 4.500–6.000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · Media 180 W/m² (180 W) · Mejora de eficiencia 35% | IP65/IP65 · Pico · Pendiente de firma de la ficha técnica |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | Fachada soleada | Mg · ≈25–26 kg | 5.000 / 8.000 / 10.000 / 12.000 / 14.000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | Esquina continua | 90° · R ≥ 382 mm | Acceso frontal · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | Escenario principal · 20 kg · Fibra de carbono y aleación de magnesio · 1 m² = 4 × (500×500 mm) | 256×256 px · 6.000 cd/m² · 3.840 Hz · IP65/IP65 · Media ≤195 W/m² · DC 4.6V | Módulos magnéticos 500×250 mm · Mantenimiento frontal y posterior · Pico · Pendiente de firma de la ficha técnica |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | Alas permeables al viento · Superficie abierta 65% · 20 kg → 12,5 kg (−37,5%) | 112×112 px · 1.000–4.000 cd/m² · Media ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · Pico · Pendiente de firma de la ficha técnica |
 | Chipshow C-Fit-Easy (960×960×90 mm) | Fachada comercial | IP65 delante e IP54 detrás | Resguardar la trasera de la lluvia. |
-| Chipshow C-Slim P10 (960×960×90 mm · Ficha firmada) | Monoposte | Una o dos caras | Verificar circuitos de 230 V según el REBT. |
 | Chipshow C-Smart (500×500×75 mm) | Tótem de acceso | P3.91 o P5.95 | Respetar el paso peatonal. |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Festival | Dos alturas en cada columna | Compatibilidad de cierres y barras. |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Festival | P1.953 GOB – P3.91 | Compatibilidad de cierres y barras. |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | Gira de verano | Baúles por tamaño | Validar lastre y exposición al viento. |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | Escenario con alas | C-Lite-Plus admite ambas alturas | C-Arc solo admite 500×500 mm. |
+| Chipshow C-Arc · 500×500 mm | Escenario con alas | 45° | C-Arc solo admite 500×500 mm. |
 
 ## ¿Qué conviene comprobar antes de contratar el montaje?
+
+### ¿Qué diferencia hay entre C-Slim (Ma) y C-Slim (CA) en una fachada?
+
+Para una fachada a pleno sol, C-Slim (Ma) ofrece cinco niveles de hasta 14.000 cd/m². Su gabinete de aleación de magnesio mide 960×960×95 mm y pesa unos 25–26 kg. Para girar 90° sin juntas, C-Slim (CA) admite un radio mínimo de 382 mm con 95 mm de fondo y acceso frontal.
+
+### ¿Cómo preparo la ficha de potencia para el grupo electrógeno?
+
+Los bastidores de C-Carbon P3.91 y P8.92 Mesh encajan entre sí. Separa los tramos en el despiece. Su consumo medio es de hasta 195 W y 150 W por gabinete, respectivamente. Introduce la potencia de pico confirmada de cada modelo antes de contratar el grupo.
 
 ### ¿Puedo dejar encendido el rótulo al cerrar el comercio?
 

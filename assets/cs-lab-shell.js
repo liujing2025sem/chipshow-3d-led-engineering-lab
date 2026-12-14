@@ -195,11 +195,18 @@
       const { job } = current;
       const sign = job.mode === 'signage';
       const units = E.signageMeasurements(result);
+      const spec = E.verified[job.sku];
+      const metre = !sign && E.catalog[job.sku].wMm === 1000;
       const entered = [result.power.peakW, result.power.averageW, result.power.weightKg].some(n => n !== null);
+      let source = entered ? ui.user_entered : ui.pending;
+      if (spec) {
+        source = job.sku === 'p10' ? ui.signed_data : ui.verified_data;
+        if (spec.maxW === null && result.power.peakW !== null) source += ' · ' + ui.max_w + ' · ' + ui.user_entered;
+      }
       Object.assign(values, units, {
         active: [units.activeW, units.activeH].map(n => format(n)).join(' × '),
         grid: result.totalCabinets ? values.grid : ui.no_fit,
-        source: job.sku === 'p10' ? ui.signed_data : entered ? ui.user_entered : ui.pending,
+        source, report: metre ? 'carbon' : job.mode,
         modeLabel: ui[job.mode + '_label'],
         ...sign ? { mount: ui[job.mount], service: ui[job.service + '_service'] }
           : { support: job.support === 'flown' ? ui.flown_truss : ui.ground_stack }
@@ -208,9 +215,11 @@
       byId('csFace').hidden = job.faces !== 2;
       byId('csModeName').textContent = values.modeLabel;
       const light = byId('csBrightness');
-      light.hidden = !['p10','p667'].includes(job.sku);
+      light.hidden = !Object.hasOwn(ui, job.sku + '_brightness');
       if (!light.hidden) light.textContent = direction(ui[job.sku + '_brightness']);
-      for (const row of document.querySelectorAll('[data-job]')) row.hidden = row.dataset.job !== job.mode;
+      for (const row of document.querySelectorAll('[data-job]')) {
+        row.hidden = row.dataset.job !== job.mode || (metre && row.hasAttribute('data-half-grid'));
+      }
     }
     const comparisons = new Map();
     for (const node of bindings) {
@@ -239,7 +248,7 @@
       const next = new DOMParser().parseFromString(drawing, 'image/svg+xml').documentElement;
       syncSvg(figure, next);
     }
-    const template = planner ? data.rfpTemplate[current.job.mode] : data.rfpTemplate;
+    const template = planner ? data.rfpTemplate[values.report] : data.rfpTemplate;
     const summary = template
       ? template.replace(/\{([\w.]+)\}/g, (_, key) => direction(display(values, key)))
       : [document.querySelector('h1').textContent, byId('csReport').innerText,
@@ -472,15 +481,28 @@
     const active = byId('panel-' + job.mode);
     const pitch = active.querySelector('[name="job.pitchUm"]');
     pitch.replaceChildren(...E.variants[job.sku][2].map(n => new Option(String(n / 1000), String(n))));
-    const group = byId(job.mode === 'signage' ? 'csRatings' : 'csTall');
-    group.hidden = group.disabled = job.sku === 'p10' || job.sku === 'carc';
+    const spec = E.verified[job.sku];
+    const sign = job.mode === 'signage';
+    const group = byId(sign ? 'csRatings' : 'csTall');
+    group.hidden = group.disabled = sign ? Boolean(spec && spec.maxW !== null) : job.sku === 'carc';
+    for (const field of group.querySelectorAll('[name="job.average"],[name="job.mass"],[name="job.avg1000"],[name="job.kg1000"]')) {
+      field.disabled = field.parentElement.hidden = Boolean(spec);
+    }
+    if (!sign) {
+      const square = byId('csSquare');
+      const metre = E.catalog[job.sku].wMm === 1000;
+      square.hidden = square.disabled = metre;
+      const label = (metre ? ui.count_metre : ui.count_1000).replace(/\d+×1000 mm/, direction);
+      group.querySelector('legend').textContent = label;
+      document.querySelector('[data-cs="details.n1000"]').closest('div').querySelector('dt').textContent = label;
+    }
     fill(current, active);
   }
 
   function track(event, fields) {
     const payload = {
       intent_vertical: vertical(), locale, sku: current.job.sku,
-      cs_page_group: '3d_lab_v4_1', ...fields
+      cs_page_group: '3d_lab_v4_2', ...fields
     };
     window.ChipshowUJ?.track?.(event, { ...payload });
     (window.dataLayer ||= []).push({ event, ...payload });

@@ -38,9 +38,13 @@
 
 試算最近/最遠視距、最小可讀字高、3,840/7,680 Hz 轉播高刷及實牆箱體對比 C-Trans 41.36% 玻璃帷幕。
 
-### [戶外招牌與展演吊掛](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-tw/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-tw.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · 戶外招牌與展演吊掛](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-tw/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-tw.md)
 
-試排招牌箱體，估算活動背牆的吊掛荷重、發電機容量及航空箱數。
+試排騎樓店面的 Chipshow C-Slim 招牌，或估算音樂祭 Chipshow C-Carbon 背牆的吊掛荷重。
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26.5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14,000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12.5 kg · 透風率 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio LED 電視牆規劃工具](https://www.chipshow.com/3d-lab/wall-configurator/)
 

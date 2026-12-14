@@ -52,7 +52,7 @@ Verifizierte DACH/EU-Referenzwerte 2026 für Sonnenlicht, Eurocode-1-Statik und 
 | Chipshow C-Slim 960 P10 (15x4 Großfläche, 60 Cabinets) | 14.400 x 3.840 x 94 mm (55,30 m2) · IP66 Front / IP65 Heck · ≤1.740 kg | D65 ≥5.500 nits sichert ≥5:1 Kontrast bei 100.000 lux Direktsonne | 19,38 kW Spitze → 24,23 kW (1,25x) an 400V TN-S 50 Hz; <9,0 mA je 30-mA-RCD; DIN EN 1991-1-4 |
 | Chipshow C-Fit-Easy 960 P6.67 (3x2 Ausleger, 6 Cabinets) | 2.880 x 1.920 x 130 mm (5,53 m2) · IP65 · 4x4 Frontservice + 115°-Tür | Ganzzahlige Einpassung floor(B/960) x floor(H/960) ohne Sonderzuschnitt | 14.600 kWh/Jahr 3-Stufen-Dimmprofil (62,5% Abendabsenkung); LAI-Nachtgrenzwerte einhalten |
 | Chipshow C-Trans P3.91-7.8 (12-Lamellen-Medienfassade) | 1.000 x 500 x 75 mm · 11 Schlitze x 20 mm x 940 mm = 206.800 mm2 | A_open = 206.800 / 500.000 = 41,36% freie Rahmenfläche (statt 50,00% Rohprofil) | 41,36% Öffnung ist KEIN 1:1-Windlastabzug; cw-Beiwerte durch Tragwerksplaner gemäß BOM |
-| Chipshow C-Tra-KXB / C-Slim VMS (EN-12966-Abgrenzung) | Autobahn-Wechselverkehrszeichen mit gerichteter Verkehrsoptik | Geprüft nach EN 12966 Leuchtdichte-, Abstrahl- und Temperaturklassen | EN 12966 gilt NUR für Straßenverkehrs-VMS, niemals für kommerzielle DOOH-Displays |
+| Chipshow C-Tra-KXB / C-Slim VMS (EN-12966-Abgrenzung) | Autobahn-Wechselverkehrszeichen mit gerichteter Verkehrsoptik | Geprüft nach EN 12966 (Autobahn-VMS) Leuchtdichte-, Abstrahl- und Temperaturklassen | EN 12966 gilt NUR für Straßenverkehrs-VMS, niemals für kommerzielle DOOH-Displays |
 
 ## Technische Fachfragen für Planer & Einkäufer?
 
@@ -64,7 +64,7 @@ Katalog-Spitzenwerte gelten unkalibriert bei kaltweißem Farbort (~8.500-9.500 K
 
 Nach IEC 60364-5-53 / VDE 0100-530 sollte der stationäre Schutzleiter-Ableitstrom unter 9,0 mA (0,3 x I_delta_n) pro 30-mA-RCD liegen, um Fehlauslösungen zu verhindern. Bei typisch 0,6 mA je Schaltnetzteil dürfen maximal 14 Netzteile (8,4 mA) auf einen einphasigen 230V/30-mA-FI/LS gelegt werden; Zuleitungen für 60 Chipshow C-Slim 960 P10 Cabinets sind auf 1,25x Vollweiß-Spitzenlast (24,23 kW an 400V 50 Hz) auszulegen, unabhängig vom gedimmten Jahresverbrauch (14.600 kWh/Jahr).
 
-### Reduziert die 41,36% Öffnungsfläche der Chipshow C-Trans die Eurocode-1-Windlast eins zu eins, und wann gilt EN 12966?
+### Reduziert die 41,36% Öffnungsfläche der Chipshow C-Trans die Eurocode-1-Windlast eins zu eins, und wann gilt EN 12966 (Autobahn-VMS)?
 
 Nein. Obwohl Chipshow C-Trans (1.000x500x75 mm, 12 Lamellen) exakt 206.800 / 500.000 = 41,36% projizierte Öffnungsfläche besitzt, erzeugen Schräganströmung und Fassadenrückstau aerodynamische Widerstandsbeiwerte, die ein Tragwerksplaner nach DIN EN 1991-1-4 nachweisen muss. Ebenso gilt EN 12966 ausschließlich für Straßenverkehrs-Wechselverkehrszeichen (Chipshow C-Tra-KXB / C-Slim VMS) und niemals für kommerzielle DOOH-Medienflächen.
 

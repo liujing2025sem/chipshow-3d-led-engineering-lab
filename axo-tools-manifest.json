@@ -1,5 +1,5 @@
 {
-  "release": "20261214-3d-lab-v4.1-signage-rental",
+  "release": "20261214-3d-lab-v4.2-ccarbon-cslim",
   "catalogVersion": "2026q2-139c0c21a435",
   "tools": [
     {
@@ -2018,18 +2018,30 @@
                   },
                   "sku": {
                     "enum": [
-                      "fit",
                       "p10",
+                      "cslim_alloy_dh",
+                      "cslim_alloypro_dh",
                       "p667",
+                      "fit",
                       "csmart500"
                     ]
                   },
                   "pitchUm": {
                     "enum": [
-                      3910,
-                      5950,
+                      10000,
+                      4000,
+                      4440,
+                      5000,
+                      5710,
                       6670,
-                      10000
+                      8000,
+                      2970,
+                      3910,
+                      4810,
+                      6250,
+                      7810,
+                      10420,
+                      5950
                     ]
                   },
                   "mount": {
@@ -2176,19 +2188,20 @@
                   },
                   "sku": {
                     "enum": [
+                      "ccarbon391",
+                      "ccarbon892",
                       "shine",
                       "crock",
-                      "clite",
                       "carc"
                     ]
                   },
                   "pitchUm": {
                     "enum": [
+                      3910,
+                      8920,
                       1953,
                       2600,
-                      2970,
-                      3910,
-                      4810
+                      2970
                     ]
                   },
                   "support": {
@@ -2496,13 +2509,16 @@
               },
               "sku": {
                 "enum": [
-                  "fit",
                   "p10",
+                  "cslim_alloy_dh",
+                  "cslim_alloypro_dh",
                   "p667",
+                  "fit",
                   "csmart500",
+                  "ccarbon391",
+                  "ccarbon892",
                   "shine",
                   "crock",
-                  "clite",
                   "carc"
                 ]
               },
@@ -9504,8 +9520,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -9532,23 +9548,23 @@
           },
           "expected": {
             "locale": "en",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 29,
+              "cols": 14,
               "rows": 4,
-              "count": 116,
-              "widthMm": 14500,
+              "count": 56,
+              "widthMm": 14000,
               "heightMm": 4000,
-              "gapWUm": 130400,
+              "gapWUm": 630400,
               "gapHUm": 267200,
               "exact": false
             },
-            "totalCabinets": 116,
+            "totalCabinets": 56,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 10920,
+              "weightKg": 1120,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -9557,18 +9573,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20en%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20en%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 4,
               "rows500": 0,
-              "n1000": 116,
+              "n1000": 56,
               "n500": 0,
-              "hangingBars": 29,
-              "columnKg": null,
+              "hangingBars": 14,
+              "columnKg": 80,
               "generatorKva": null,
               "refresh": [
                 {
@@ -9583,8 +9599,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 20,
-              "cases": 20,
+              "cases1000": 10,
+              "cases": 10,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -9707,7 +9723,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ar%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ar%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -9736,8 +9752,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -9764,23 +9780,23 @@
           },
           "expected": {
             "locale": "ar",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -9789,18 +9805,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20ar%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20ar%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -9815,8 +9831,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -9832,7 +9848,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ar%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ar%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ar/?cfg={base64url}"
     },
@@ -9968,8 +9984,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -9996,23 +10012,23 @@
           },
           "expected": {
             "locale": "de",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -10021,18 +10037,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20de%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20de%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -10047,8 +10063,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -10199,8 +10215,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -10227,23 +10243,23 @@
           },
           "expected": {
             "locale": "es",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -10252,18 +10268,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20es%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20es%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -10278,8 +10294,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -10430,8 +10446,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -10458,23 +10474,23 @@
           },
           "expected": {
             "locale": "fr",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -10483,18 +10499,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20fr%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20fr%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -10509,8 +10525,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -10633,7 +10649,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ja%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ja%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -10662,8 +10678,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -10690,23 +10706,23 @@
           },
           "expected": {
             "locale": "ja",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -10715,18 +10731,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20ja%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20ja%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -10741,8 +10757,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -10758,7 +10774,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ja%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ja%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ja/?cfg={base64url}"
     },
@@ -10866,7 +10882,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ko%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ko%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -10895,8 +10911,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -10923,23 +10939,23 @@
           },
           "expected": {
             "locale": "ko",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -10948,18 +10964,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20ko%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20ko%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -10974,8 +10990,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -10991,7 +11007,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ko%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ko%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ko/?cfg={base64url}"
     },
@@ -11099,7 +11115,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -11128,8 +11144,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -11156,23 +11172,23 @@
           },
           "expected": {
             "locale": "pt-BR",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -11181,18 +11197,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -11207,8 +11223,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -11224,7 +11240,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/pt-br/?cfg={base64url}"
     },
@@ -11332,7 +11348,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20vi%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20vi%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -11361,8 +11377,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -11389,23 +11405,23 @@
           },
           "expected": {
             "locale": "vi",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -11414,18 +11430,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20vi%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20vi%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -11440,8 +11456,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -11457,7 +11473,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20vi%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20vi%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/vi/?cfg={base64url}"
     },
@@ -11565,7 +11581,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20zh-CN%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20zh-CN%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -11594,8 +11610,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -11622,23 +11638,23 @@
           },
           "expected": {
             "locale": "zh-CN",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -11647,18 +11663,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20zh-CN%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20zh-CN%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -11673,8 +11689,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -11690,7 +11706,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20zh-CN%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20zh-CN%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-cn/?cfg={base64url}"
     },
@@ -11798,7 +11814,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -11827,8 +11843,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -11855,23 +11871,23 @@
           },
           "expected": {
             "locale": "zh-TW",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -11880,18 +11896,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -11906,8 +11922,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -11923,7 +11939,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-tw/?cfg={base64url}"
     },
@@ -12059,8 +12075,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -12087,23 +12103,23 @@
           },
           "expected": {
             "locale": "nl",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -12112,18 +12128,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20nl%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20nl%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -12138,8 +12154,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -12290,8 +12306,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -12318,23 +12334,23 @@
           },
           "expected": {
             "locale": "it",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -12343,18 +12359,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20it%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20it%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -12369,8 +12385,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -12493,7 +12509,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ru%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ru%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -12522,8 +12538,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -12550,23 +12566,23 @@
           },
           "expected": {
             "locale": "ru",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -12575,18 +12591,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20ru%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20ru%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -12601,8 +12617,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -12618,7 +12634,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ru%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ru%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ru/?cfg={base64url}"
     },
@@ -12726,7 +12742,7 @@
             "quote": {
               "mode": "review",
               "reason": "MARKET",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20tr%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20tr%20%C2%B7%20Outdoor%20signage%20engineering%20review"
             },
             "details": {
               "mode": "signage",
@@ -12755,8 +12771,8 @@
             },
             "job": {
               "mode": "rental",
-              "sku": "shine",
-              "pitchUm": 2600,
+              "sku": "ccarbon391",
+              "pitchUm": 3910,
               "support": "flown",
               "max500": null,
               "avg500": null,
@@ -12783,23 +12799,23 @@
           },
           "expected": {
             "locale": "tr",
-            "sku": "shine",
-            "pitchUm": 2600,
+            "sku": "ccarbon391",
+            "pitchUm": 3910,
             "fit": {
-              "cols": 12,
+              "cols": 6,
               "rows": 3,
-              "count": 36,
+              "count": 18,
               "widthMm": 6000,
               "heightMm": 3000,
               "gapWUm": 0,
               "gapHUm": 0,
               "exact": true
             },
-            "totalCabinets": 36,
+            "totalCabinets": 18,
             "power": {
               "peakW": null,
-              "averageW": null,
-              "weightKg": null,
+              "averageW": 3510,
+              "weightKg": 360,
               "peakA": null,
               "designA": null,
               "branchV": null,
@@ -12808,18 +12824,18 @@
             },
             "quote": {
               "mode": "review",
-              "reason": "CATALOG_ONLY",
-              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Shine-Plus%20P2.6%20%C2%B7%20tr%20%C2%B7%20Outdoor%20rental%20engineering%20review"
+              "reason": "BOM",
+              "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Carbon%20P3.91%20%C2%B7%20tr%20%C2%B7%20Outdoor%20rental%20engineering%20review"
             },
             "details": {
               "mode": "rental",
               "support": "flown",
               "rows1000": 3,
               "rows500": 0,
-              "n1000": 36,
+              "n1000": 18,
               "n500": 0,
-              "hangingBars": 12,
-              "columnKg": null,
+              "hangingBars": 6,
+              "columnKg": 60,
               "generatorKva": null,
               "refresh": [
                 {
@@ -12834,8 +12850,8 @@
                 }
               ],
               "cases500": 0,
-              "cases1000": 6,
-              "cases": 6,
+              "cases1000": 3,
+              "cases": 3,
               "branch500": {
                 "capacity": null,
                 "circuits": 0
@@ -12851,7 +12867,7 @@
       "quote": {
         "mode": "review",
         "reason": "MARKET",
-        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20tr%20%C2%B7%20Outdoor%20signage%20engineering%20review"
+        "url": "mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20tr%20%C2%B7%20Outdoor%20signage%20engineering%20review"
       },
       "queryTemplate": "https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/tr/?cfg={base64url}"
     }

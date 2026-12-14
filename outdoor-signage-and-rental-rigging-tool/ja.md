@@ -1,12 +1,18 @@
 # [屋外LED看板の割り付けとレンタルビジョンの吊り込み計画](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ja/)
 
-開口の内寸またはステージの有効寸法から、筐体の内訳と電源系統を確認できます。
+Chipshow C-Slim の両面看板を割り付け、野外公演用の Chipshow C-Carbon の吊り荷重を計算します。
 
 ## 両面看板の筐体数と野外ステージの吊り荷重はどう見積もりますか?
 
-看板は化粧枠を除いた開口内寸で割り付けます。幅3.84 m、高さ1.92 mの開口に Chipshow C-Slim P10 を納めると、横4列、縦2段で片面8台、両面16台です。承認済み仕様書の値は1台当たり最大323 W、平均106 W、質量29 kgです。背面に歩廊を設けにくい店舗には Chipshow C-Fit-Easy、幅の狭い案内看板には Chipshow C-Smart が候補になります。野外公演では Chipshow C-Shine-Plus、Chipshow C-Rock、Chipshow C-Lite-Plus のいずれかに統一し、高さ1 mと0.5 mの筐体を組み合わせます。曲面の袖に使う Chipshow C-Arc は正方形のみです。P10以外の消費電力と質量は仕様書の承認待ちです。吊り元には金具や配線の質量も加えた荷重表を提出し、仮設電源は会場の周波数に合わせて手配します。
+駅前の独立看板で開口が 3.84 × 1.92 m なら、Chipshow C-Slim P10 は片面に横 4 列、縦 2 段の計 8 台です。1 台 29 kg で両面の筐体質量は 464 kg です。下地の間隔に合わせて、26.5 kg の Alloy DH と 1000×1000 mm、25 kg の AlloyPro DH を比較できます。
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · 日当たりの強い壁面 · 14,000 cd/m². C-Slim (CA) · 継ぎ目のないコーナー · 90° · R ≥ 382 mm.
+
+野外フェスのメイン映像には 1 台 20 kg の Chipshow C-Carbon P3.91、ステージ袖には 12.5 kg の P8.92 Mesh が適しています。開口率 65% のメッシュは風を通し、GOB で表面を保護します。
+
+メインステージ · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. 風を通す袖スクリーン · P8.92 Mesh 12.5 kg · 開口率 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 日本国内・屋外広告と仮設ステージ · 100/200V 50/60Hz
 
@@ -36,14 +42,28 @@
 
 | シリーズ・寸法 | 用途 | 選定の目安 | 現場確認 |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | 独立看板 | 29 kg · 平均 106 W · 最大 323 W · 7,500–8,500 cd/m² · 3,840 Hz | 100 Vと200 Vの回路を区別。 |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | 共通カソード · 26.5 kg · 5,000–6,000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · 平均 180 W/m² (166 W) · 最大 550 W/m² (507 W) | 前後メンテナンス · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | 共通カソード · 25 kg · 4,500–6,000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · 平均 180 W/m² (180 W) · 効率向上 35% | IP65/IP65 · 最大 · 仕様書の承認待ち |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | 日当たりの強い壁面 | Mg · ≈25–26 kg | 5,000 / 8,000 / 10,000 / 12,000 / 14,000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | 継ぎ目のないコーナー | 90° · R ≥ 382 mm | 前面保守 · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | メインステージ · 20 kg · 炭素繊維とマグネシウム合金 · 1 m² = 4 × (500×500 mm) | 256×256 px · 6,000 cd/m² · 3,840 Hz · IP65/IP65 · 平均 ≤195 W/m² · DC 4.6V | マグネット式モジュール 500×250 mm · 前後メンテナンス · 最大 · 仕様書の承認待ち |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | 風を通す袖スクリーン · 開口率 65% · 20 kg → 12.5 kg (−37.5%) | 112×112 px · 1,000–4,000 cd/m² · 平均 ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · 最大 · 仕様書の承認待ち |
 | Chipshow C-Fit-Easy (960×960×90 mm) | 店舗の壁面 | 前面IP65・背面IP54 | 背面への雨の吹き込みを確認。 |
-| Chipshow C-Slim P10 (960×960×90 mm · 承認済み仕様) | 独立看板 | 片面・両面 | 100 Vと200 Vの回路を区別。 |
 | Chipshow C-Smart (500×500×75 mm) | 駅前の案内板 | P3.91・P5.95 | 屋外広告物条例の許可条件を確認。 |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | 野外ライブ | 高さを0.5 m刻みで調整 | 吊りバーと連結部を照合。 |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | 野外ライブ | P1.953 GOB – P3.91 | 吊りバーと連結部を照合。 |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | 巡回公演 | 高さ別にケース分け | 搬入口と待機場所を確保。 |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | ステージ袖 | C-Lite-Plus は2サイズ | C-Arc は500×500 mmのみ。 |
+| Chipshow C-Arc · 500×500 mm | ステージ袖 | 45° | C-Arc は500×500 mmのみ。 |
 
 ## 発注や搬入の前に確認することは？
+
+### 西日が当たる壁面と角部で C-Slim (Ma) と C-Slim (CA) をどう使い分けますか？
+
+C-Slim (Ma) は最高 14,000 cd/m² まで 5 段階で調光できます。マグネシウム合金製の筐体は 960×960×95 mm、約 25–26 kg です。90° の角を連続表示する C-Slim (CA) は最小半径 382 mm、奥行き 95 mm で前面から保守できます。
+
+### メイン画面と袖を連結する場合、発電機はどう選びますか？
+
+C-Carbon P3.91 と P8.92 Mesh は同じ 1000×1000 mm の枠で連結できます。平均消費電力はそれぞれ 1 台あたり 195 W 以下、150 W 以下です。区画ごとに確認済みの最大電力を入力し、会場の電源周波数と分電盤を照合します。
 
 ### 壁面看板の前面保守なら背面を完全に塞げますか？
 
@@ -75,4 +95,4 @@
 
 [60fps 3D で構造確認](https://www.chipshow.com/3d-lab/c-slim-960-outdoor/) · [3D 技術ラボ](https://www.chipshow.com/3d-lab/ja/)
 
-[技術担当に確認を依頼](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ja%20%C2%B7%20Outdoor%20signage%20engineering%20review)
+[技術担当に確認を依頼](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ja%20%C2%B7%20Outdoor%20signage%20engineering%20review)

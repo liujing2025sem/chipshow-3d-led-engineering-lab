@@ -38,9 +38,13 @@ D65 주간 명암비(≥5:1), 15x4 C-Slim 960 빌보드 배열, KDS 풍하중 �
 
 최단/최장 시청거리, 최소 가독 글자 높이, 3,840/7,680 Hz 예배·방송 주사율 및 C-Trans 41.36% 유리벽 비교.
 
-### [옥외 전광판과 공연용 LED 월](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ko/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ko.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · 옥외 전광판과 공연용 LED 월](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ko/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ko.md)
 
-양면 간판 수량과 야외 무대의 매달림 하중, 발전기 용량, 운송 케이스 수를 계산합니다.
+Chipshow C-Slim 양면 지주 간판의 수량과 Chipshow C-Carbon 야외 무대의 매달림 하중을 계산하세요.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26.5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14,000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12.5 kg · 개구율 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio LED 전광판 설계 도구](https://www.chipshow.com/3d-lab/wall-configurator/)
 

@@ -230,6 +230,12 @@ bdi[dir="ltr"] { display: inline-block; direction: ltr; unicode-bidi: isolate; m
 .cs-workbench[data-tool="signage"] #csReport > .cs-sub { margin-top: 12px; }
 .cs-workbench[data-tool="signage"] #csInputs summary { line-height: 1.4; padding-block: 12px; }
 .cs-workbench[data-tool="signage"] #csMetrics strong { font-size: clamp(1rem, 1.6vw, 1.5rem); }
+.cs-workbench[data-tool="signage"] .cs-fields:has([name="job.sku"]) { grid-template-columns: minmax(0, 1fr); }
+@media screen {
+  .cs-workbench[data-tool="signage"] .cs-table-wrap table { min-inline-size: 46rem; }
+}
+.cs-workbench[data-tool="signage"] .cs-table-wrap :is(th, td) { overflow-wrap: anywhere; }
+.cs-workbench[data-tool="signage"] .cs-table-wrap :is(th, td) bdi { white-space: normal; }
 .cs-desk {
   display: grid;
   min-width: 0;

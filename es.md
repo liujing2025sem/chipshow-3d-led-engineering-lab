@@ -38,9 +38,13 @@ Encaje de gabinetes enteros, trampa del 4.º puerto en 10 gabinetes, MX40 Pro 1G
 
 Distancias visuales, altura de texto legible, refresco 3.840/7.680 Hz para cámaras y gabinete sólido vs C-Trans 41,36%.
 
-### [Rótulos y pantallas de alquiler](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/es/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/es.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Rótulos y pantallas de alquiler](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/es/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/es.md)
 
-Calcula cuántos módulos caben en la fachada o prepara el montaje y el suministro eléctrico de un festival.
+Calcula las dos caras de un monoposte Chipshow C-Slim o prepara la carga suspendida de un escenario Chipshow C-Carbon.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14.000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Superficie abierta 65% · GOB · ≤150 W/m²
 
 ### [Configurador de pantallas LED de Chipshow Studio](https://www.chipshow.com/3d-lab/wall-configurator/)
 

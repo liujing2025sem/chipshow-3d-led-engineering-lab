@@ -1,12 +1,18 @@
 # [戶外 LED 招牌與展演吊掛規劃](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/zh-tw/)
 
-輸入招牌開口或舞台背牆尺寸，取得箱體配置、配電分路與裝箱明細。
+試排騎樓店面的 Chipshow C-Slim 招牌，或估算音樂祭 Chipshow C-Carbon 背牆的吊掛荷重。
 
 ## 騎樓店招怎麼抓尺寸，戶外音樂祭的背牆要備多少箱體?
 
-騎樓店招先扣掉收邊與固定件，再量開口淨寬、淨高。走道狹窄時，可評估從正面抽換模組的 Chipshow C-Fit-Easy。入口直式招牌則可用 Chipshow C-Smart 試排。若採 Chipshow C-Slim P10，簽核資料為每箱最大功率 323 W、平均功率 106 W、重量 29 kg。雙面樹立廣告須計入兩面的負載，並核對縣市核准的點燈時段。音樂祭背牆寬 6 m、高 2.5 m，可從 Chipshow C-Shine-Plus、Chipshow C-Rock 或 Chipshow C-Lite-Plus 擇一，以 24 台長箱搭配 12 台方箱。弧形側翼的 Chipshow C-Arc 僅用方箱。除 P10 外，各規格的重量與功率均待規格書簽核。進場前請技師確認吊掛點或地面配重，並與主辦單位約定強風時的降屏程序。
+騎樓招牌扣除收邊後若淨寬 2.88 m、淨高 1.92 m，單面可排 6 箱 Chipshow C-Slim P10。每箱 29 kg，合計 174 kg。固定座施工前，可比較每箱 26.5 kg 的 Alloy DH 與 1000×1000 mm、25 kg 的 AlloyPro DH。
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · 向陽外牆 · 14,000 cd/m². C-Slim (CA) · 無縫轉角 · 90° · R ≥ 382 mm.
+
+戶外音樂祭的主牆採用 Chipshow C-Carbon P3.91，每箱 20 kg。兩側可拼接每箱 12.5 kg 的 P8.92 Mesh，網面有 GOB 防護，透風率為 65%。沿海場地應另核對陣風停演條件。
+
+主舞台 · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. 透風側幕 · P8.92 Mesh 12.5 kg · 透風率 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 台灣 · 商用招牌與戶外展演 · 220/380V 60Hz
 
@@ -36,14 +42,28 @@
 
 | 系列與尺寸 | 應用場地 | 配置方式 | 現勘重點 |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | 雙面樹立廣告 | 29 kg · 平均 106 W · 峰值 323 W · 7,500–8,500 cd/m² · 3,840 Hz | 核對 220 V 分路與支架耐風設計。 |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | 共陰極節能 · 26.5 kg · 5,000–6,000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · 平均 180 W/m² (166 W) · 峰值 550 W/m² (507 W) | 前後雙向維護 · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | 共陰極節能 · 25 kg · 4,500–6,000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · 平均 180 W/m² (180 W) · 能效提升 35% | IP65/IP65 · 峰值 · 待規格書簽核 |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | 向陽外牆 | Mg · ≈25–26 kg | 5,000 / 8,000 / 10,000 / 12,000 / 14,000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | 無縫轉角 | 90° · R ≥ 382 mm | 正面維修 · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | 主舞台 · 20 kg · 碳纖維與鎂合金複合框架 · 1 m² = 4 × (500×500 mm) | 256×256 px · 6,000 cd/m² · 3,840 Hz · IP65/IP65 · 平均 ≤195 W/m² · DC 4.6V | 磁吸模組 500×250 mm · 前後雙向維護 · 峰值 · 待規格書簽核 |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | 透風側幕 · 透風率 65% · 20 kg → 12.5 kg (−37.5%) | 112×112 px · 1,000–4,000 cd/m² · 平均 ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · 峰值 · 待規格書簽核 |
 | Chipshow C-Fit-Easy (960×960×90 mm) | 騎樓店面 | 正面 IP65、背面 IP54 | 確認背面防潑雨及排水。 |
-| Chipshow C-Slim P10 (960×960×90 mm · 簽核規格) | 雙面樹立廣告 | 兩面分開計數 | 核對 220 V 分路與支架耐風設計。 |
 | Chipshow C-Smart (500×500×75 mm) | 商場入口 | P3.91 或 P5.95 | 確認突出距離與行人動線。 |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | 音樂祭主舞台 | 每 0.5 m 調整高度 | 比對吊點圖與吊桿相容性。 |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | 音樂祭主舞台 | P1.953 GOB – P3.91 | 比對吊點圖與吊桿相容性。 |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | 巡迴演出 | 按高度分裝航空箱 | 確認卸貨區及地坪承載。 |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | 弧形側翼 | C-Lite-Plus 提供兩種箱高 | C-Arc 限 500×500 mm。 |
+| Chipshow C-Arc · 500×500 mm | 弧形側翼 | 45° | C-Arc 限 500×500 mm。 |
 
 ## 發包與進場前有哪些細節要先確認？
+
+### 西曬牆面和街角招牌如何選用 C-Slim (Ma) 與 C-Slim (CA)？
+
+C-Slim (Ma) 採用 960×960×95 mm 鎂合金箱體，約 25–26 kg，提供五段亮度，最高可達 14,000 cd/m²。C-Slim (CA) 可做連續 90° 轉角，最小半徑為 382 mm，深度 95 mm，可從正面維修。
+
+### 主牆與透風側幕共用發電機時，如何估算容量？
+
+C-Carbon P3.91 與 P8.92 Mesh 的框架可直接互鎖。先分區計算箱數，兩款的單箱平均功率分別為 195 W 以下與 150 W 以下。取得各款的峰值功率後再輸入，依總峰值負載評估發電機與配電盤。
 
 ### 招牌靠近住宅，調暗後能整晚播放嗎？
 
@@ -75,4 +95,4 @@
 
 [60fps 3D 結構檢視](https://www.chipshow.com/3d-lab/c-slim-960-outdoor/) · [3D 工程實驗室](https://www.chipshow.com/3d-lab/zh-tw/)
 
-[洽工程人員複核](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20signage%20engineering%20review)
+[洽工程人員複核](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20zh-TW%20%C2%B7%20Outdoor%20signage%20engineering%20review)

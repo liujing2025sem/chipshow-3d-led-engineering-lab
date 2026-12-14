@@ -1,12 +1,18 @@
 # [Plan buitenreclame en de ophanging van een ledwand](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/nl/)
 
-Vul de vrije maat in voor een paneelindeling, groepenstaat en paklijst per formaat.
+Bereken de indeling van een Chipshow C-Slim reclamezuil of de hanglast van een Chipshow C-Carbon festivalwand.
 
 ## Hoeveel panelen passen in een reclamezuil en wat hangt er per kolom aan de truss?
 
-Meet de sparing binnen de afwerkranden. Een reclamezuil met twee gelijke beeldvlakken vraagt tweemaal zoveel panelen als een enkelzijdige zuil. Bij Chipshow C-Slim P10 vermeldt het ondertekende datablad per paneel 323 W piekvermogen, 106 W gemiddeld en 29 kg. Gebruik het piekvermogen voor de groepenstaat. Toets de nachtstand aan de vergunning en de NSVV-richtlijn. Kies bij beperkte onderhoudsruimte achter de gevel voor fronttoegang met Chipshow C-Fit-Easy. Chipshow C-Smart past in smalle vitrines. Voor een festivalwand van 3,5 m hoog combineert u per kolom drie hoge panelen en één vierkant paneel binnen Chipshow C-Shine-Plus, Chipshow C-Rock of Chipshow C-Lite-Plus. Gebogen zijwanden van Chipshow C-Arc bestaan uitsluitend uit vierkante panelen. Voor alle uitvoeringen behalve P10 wachten vermogen en massa op een ondertekend datablad.
+In een sparing van 3,84 × 2,88 m passen twaalf panelen Chipshow C-Slim P10 van elk 29 kg. Bij twee zijden weegt het geheel zonder draagconstructie 696 kg. Vergelijk voor de gevelankers Alloy DH van 26,5 kg met AlloyPro DH van 1000×1000 mm en 25 kg.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · Zonbelaste gevel · 14.000 cd/m². C-Slim (CA) · Naadloze hoek · 90° · R ≥ 382 mm.
+
+Aan de kust vraagt een buitenpodium om een windplan per schermvlak. Een Chipshow C-Carbon P3.91 weegt 20 kg. De P8.92 Mesh met GOB-bescherming weegt 12,5 kg en laat wind door dankzij 65% open oppervlak.
+
+Hoofdpodium · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. Winddoorlatende zijschermen · P8.92 Mesh 12,5 kg · Open oppervlak 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 Nederland · Gevelreclame en buitenevenementen · 230/400V 50Hz
 
@@ -36,14 +42,28 @@ Neem voor een permanente installatie de vrije gevelopening en onderhoudszijde op
 
 | Serie en maten | Toepassing | Indeling | Controle op locatie |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | Reclamezuil | 29 kg · Gemiddeld 106 W · Piek 323 W · 7.500–8.500 cd/m² · 3.840 Hz | Toets de 230 V-groepen aan NEN 1010. |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | Gemeenschappelijke kathode · 26,5 kg · 5.000–6.000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · Gemiddeld 180 W/m² (166 W) · Piek 550 W/m² (507 W) | Onderhoud voor en achter · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | Gemeenschappelijke kathode · 25 kg · 4.500–6.000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · Gemiddeld 180 W/m² (180 W) · Efficiëntiewinst 35% | IP65/IP65 · Piek · Wacht op ondertekend datablad |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | Zonbelaste gevel | Mg · ≈25–26 kg | 5.000 / 8.000 / 10.000 / 12.000 / 14.000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | Naadloze hoek | 90° · R ≥ 382 mm | Onderhoud aan de voorzijde · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | Hoofdpodium · 20 kg · Koolstofvezel en magnesiumlegering · 1 m² = 4 × (500×500 mm) | 256×256 px · 6.000 cd/m² · 3.840 Hz · IP65/IP65 · Gemiddeld ≤195 W/m² · DC 4.6V | Magnetische modules 500×250 mm · Onderhoud voor en achter · Piek · Wacht op ondertekend datablad |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | Winddoorlatende zijschermen · Open oppervlak 65% · 20 kg → 12,5 kg (−37,5%) | 112×112 px · 1.000–4.000 cd/m² · Gemiddeld ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · Piek · Wacht op ondertekend datablad |
 | Chipshow C-Fit-Easy (960×960×90 mm) | Winkelgevel | IP65 voor, IP54 achter | Scherm de achterkant af tegen slagregen. |
-| Chipshow C-Slim P10 (960×960×90 mm · Ondertekend datablad) | Reclamezuil | Beide zijden meetellen | Toets de 230 V-groepen aan NEN 1010. |
 | Chipshow C-Smart (500×500×75 mm) | Smal informatiebord | P3.91 of P5.95 | Controleer de zichtlijn vanaf het fietspad. |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Festivalpodium | Stappen van 0,5 m | Stem hijsbalk en sluitingen op elkaar af. |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Festivalpodium | P1.953 GOB – P3.91 | Stem hijsbalk en sluitingen op elkaar af. |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | Tourproductie | Flightcases per hoogte | Controleer de draagkracht van het terrein. |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | Podiumvleugel | C-Lite-Plus in beide hoogten | C-Arc uitsluitend 500×500 mm. |
+| Chipshow C-Arc · 500×500 mm | Podiumvleugel | 45° | C-Arc uitsluitend 500×500 mm. |
 
 ## Wat moet u vóór de opdracht met de leverancier afstemmen?
+
+### Wanneer kies ik C-Slim (Ma) of C-Slim (CA) voor een winkelgevel?
+
+C-Slim (Ma) heeft vijf helderheidsstanden tot 14.000 cd/m². De behuizing van magnesiumlegering meet 960×960×95 mm en weegt circa 25–26 kg. Voor een doorlopende hoek van 90° heeft C-Slim (CA) een minimale straal van 382 mm, een diepte van 95 mm en toegang aan de voorzijde.
+
+### Hoe bepaal ik het aggregaatvermogen voor een podium met zijschermen?
+
+De frames van C-Carbon P3.91 en P8.92 Mesh koppelen direct. Bereken elk schermvlak apart. Het gemiddelde verbruik is maximaal 195 W en 150 W per paneel. Vul de bevestigde piekvermogens in en controleer daarna de verdeling over de groepen.
 
 ### Hoe onderbouw ik de nachtstand bij de gemeente?
 

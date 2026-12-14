@@ -38,9 +38,13 @@
 
 Дистанции обзора, минимальная высота букв, частота 3 840/7 680 Гц для трансляций и кабинет против C-Trans 41,36%.
 
-### [Наружные вывески и прокат экранов](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ru/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ru.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Наружные вывески и прокат экранов](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ru/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ru.md)
 
-Рассчитайте раскладку кабинетов, нагрузку на подвес, генератор и количество транспортных кофров.
+Рассчитайте раскладку рекламной стелы Chipshow C-Slim или нагрузку на подвес сцены с экранами Chipshow C-Carbon.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14 000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Открытая площадь 65% · GOB · ≤150 W/m²
 
 ### [Конфигуратор LED-экранов Chipshow Studio](https://www.chipshow.com/3d-lab/wall-configurator/)
 

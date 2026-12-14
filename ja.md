@@ -38,9 +38,13 @@ D65 昼間コントラスト（≥5:1）、15×4 C-Slim 960 配列、建築基�
 
 最短/最遠視線、最小文字サイズ、3,840/7,680 Hz 配信・スタジオ撮影対応、密閉筐体 vs C-Trans 41.36% ガラス壁面を比較。
 
-### [屋外看板と仮設ビジョン](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ja/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ja.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · 屋外看板と仮設ビジョン](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ja/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ja.md)
 
-看板の割り付けから野外公演の吊り荷重、発電機、搬入ケース数まで算出します。
+Chipshow C-Slim の両面看板を割り付け、野外公演用の Chipshow C-Carbon の吊り荷重を計算します。
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26.5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14,000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12.5 kg · 開口率 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio LEDビジョン設計ツール](https://www.chipshow.com/3d-lab/wall-configurator/)
 

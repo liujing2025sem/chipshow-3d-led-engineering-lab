@@ -38,9 +38,13 @@ Whole-cabinet inside-fit, 10-cabinet 4th-port trap proof, NovaStar MX40 Pro 1G v
 
 Map nearest/farthest sightlines, min character height, 3,840/7,680 Hz worship/broadcast refresh, and solid vs C-Trans 41.36% glass.
 
-### [Outdoor signs & rental rigging](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Outdoor signs & rental rigging](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool.md)
 
-Fit one or two sign faces, then plan stage loads, generator capacity and truck space.
+Size a Chipshow C-Slim pylon in feet or plan a Chipshow C-Carbon stage wall by weight and power.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26.5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14,000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12.5 kg · Open area 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio 3D LED Wall Configurator](https://www.chipshow.com/3d-lab/wall-configurator/)
 

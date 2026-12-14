@@ -52,7 +52,7 @@ Geverifieerde Benelux/EU-Referentiewaarden 2026 voor Zonlicht, NEN-EN 1991-1-4 W
 | Chipshow C-Slim 960 P10 (15x4 Mastbord, 60 Kabinetten) | 14.400 x 3.840 x 94 mm (55,30 m2) · IP66 voor / IP65 achter · ≤1.740 kg | D65 ≥5.500 nits houdt ≥5:1 contrast bij 100.000 lux directe zon | 19,38 kW piek → 24,23 kW (1,25x) op 400V TN-S 50 Hz; <9,0 mA per 30 mA RCD; NEN-EN 1991-1-4 |
 | Chipshow C-Fit-Easy 960 P6.67 (3x2 Gevelscherm, 6 Kabinetten) | 2.880 x 1.920 x 130 mm (5,53 m2) · IP65 · 4x4 front-service + 115°-deur | Hele-kabinet inpassing floor(B/960) x floor(H/960) zonder maatwerkzaagsneden | 14.600 kWh/jaar 3-traps dimprofiel (-62,5% avond); lichthinder conform Omgevingswet / NSVV |
 | Chipshow C-Trans P3.91-7.8 (12-Lamellen Mediagevel) | 1.000 x 500 x 75 mm · 11 sleuven x 20 mm x 940 mm = 206.800 mm2 | A_open = 206.800 / 500.000 = 41,36% netto omlijst open oppervlak | 41,36% open vlak is GEEN 1:1 windreductie; stuwdrukcoëfficiënt via constructeur volgens BOM |
-| Chipshow C-Tra-KXB / C-Slim VMS (Exclusieve EN 12966 Afbakening) | Snelweg- en wegverkeersbord (DRIP/VMS) met gerichte verkeersoptiek | Gekwalificeerd volgens EN 12966 luminantie-, bundel- en temperatuurklassen | EN 12966 geldt UITSLUITEND voor wegverkeer-VMS, nooit voor commerciële DOOH-schermen |
+| Chipshow C-Tra-KXB / C-Slim VMS (Exclusieve EN 12966 Afbakening) | Snelweg- en wegverkeersbord (DRIP/VMS) met gerichte verkeersoptiek | Gekwalificeerd volgens EN 12966 (VMS op snelwegen) luminantie-, bundel- en temperatuurklassen | EN 12966 geldt UITSLUITEND voor wegverkeer-VMS, nooit voor commerciële DOOH-schermen |
 
 ## Technische FAQ voor Adviseurs & Inkopers?
 
@@ -64,7 +64,7 @@ Datasheet-piekhelderheid wordt ontkalibreerd gemeten bij koudwit (~8.500-9.500 K
 
 Volgens IEC 60364-5-53 en NEN 1010 moet de stationaire aardlekstroom onder 9,0 mA per 30 mA aardlekschakelaar blijven om ongewenst aanspreken te voorkomen: sluit maximaal 14 geschakelde voedingen van 0,6 mA (8,4 mA) aan per enkelfasige 230V/30 mA alamat op een 400V 3-fasen verdeler. Dimensioneer de hoofdvoeding van 60 Chipshow C-Slim 960 P10 kabinetten op 1,25x volwit piekvermogen (24,23 kW) en bereken stroomkosten apart via het dimprofiel (14.600 kWh/jaar).
 
-### Verlaagt het 41,36% open oppervlak van Chipshow C-Trans de kustwindbelasting met 41,36%, en wanneer geldt EN 12966?
+### Verlaagt het 41,36% open oppervlak van Chipshow C-Trans de kustwindbelasting met 41,36%, en wanneer geldt EN 12966 (VMS op snelwegen)?
 
 Nee op beide punten. Hoewel Chipshow C-Trans (1.000x500x75 mm, 12 lamellen) exact 206.800 / 500.000 = 41,36% geprojecteerd open oppervlak heeft, veroorzaken schuine aanstroming en geveltegendruk hogere weerstandscoëfficiënten die een constructeur volgens NEN-EN 1991-1-4 moet vaststellen. Daarnaast geldt EN 12966 uitsluitend voor dynamische wegverkeersborden (Chipshow C-Tra-KXB / C-Slim VMS) en nooit voor commerciële DOOH-reclameschermen.
 

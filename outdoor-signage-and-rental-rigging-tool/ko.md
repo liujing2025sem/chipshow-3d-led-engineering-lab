@@ -1,12 +1,18 @@
 # [옥외 전광판과 공연용 LED 월 설치 계획](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ko/)
 
-간판 개구부나 무대 치수를 입력해 캐비닛 배치와 전원 분배 내역을 확인하세요.
+Chipshow C-Slim 양면 지주 간판의 수량과 Chipshow C-Carbon 야외 무대의 매달림 하중을 계산하세요.
 
 ## 양면 지주 간판과 지역 축제 무대에는 캐비닛이 몇 대 필요할까요?
 
-양면 간판은 테두리를 뺀 유효 너비와 높이를 기준으로 한 면에 들어가는 수량을 구한 뒤 두 배로 계산합니다. 너비 4.8 m, 높이 1.92 m라면 Chipshow C-Slim P10이 한 면에 10대씩 총 20대 들어갑니다. 승인 사양서 기준으로 한 대당 최대 소비전력은 323 W, 평균은 106 W, 질량은 29 kg입니다. 뒤쪽 통로가 좁은 점포에는 Chipshow C-Fit-Easy를, 폭이 좁은 안내판에는 Chipshow C-Smart를 검토하세요. 야간 휘도는 구청 허가 조건과 대조합니다. 축제 무대에는 Chipshow C-Shine-Plus, Chipshow C-Rock, Chipshow C-Lite-Plus 가운데 한 시리즈를 골라 두 높이를 섞어 배치합니다. 곡면 날개에 쓰는 Chipshow C-Arc는 정사각형만 지원합니다. P10 이외 제품의 소비전력과 질량은 사양서 승인 후 확정합니다. 발전기를 예약하기 전에 임시 분전반의 회로별 부하도 확인하세요. 공연장에는 열별 하중표와 강풍 시 철수 계획을 함께 제출하세요.
+지주 간판의 유효 면적이 4.8 × 1.92 m이면 Chipshow C-Slim P10이 한 면에 10대 들어갑니다. 한 대가 29 kg이므로 양면의 캐비닛 무게는 580 kg입니다. 건물 외벽은 26.5 kg인 Alloy DH와 1000×1000 mm 규격의 25 kg AlloyPro DH를 비교하세요.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · 직사광선이 강한 외벽 · 14,000 cd/m². C-Slim (CA) · 이음매 없는 모서리 · 90° · R ≥ 382 mm.
+
+야외 공연의 중앙 화면에는 대당 20 kg인 Chipshow C-Carbon P3.91을, 양쪽 날개에는 12.5 kg인 P8.92 Mesh를 배치할 수 있습니다. GOB로 보호한 망의 개구율은 65%입니다. 해안 행사장은 돌풍 시 운영 기준도 확인하세요.
+
+메인 무대 · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. 바람이 통하는 날개 화면 · P8.92 Mesh 12.5 kg · 개구율 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 대한민국 · 옥외 전광판 및 야외 공연장 · 220/380V 60Hz
 
@@ -36,14 +42,28 @@
 
 | 시리즈와 치수 | 용도 | 규격 선택 | 현장 점검 |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | 양면 지주 간판 | 29 kg · 평균 106 W · 최대 323 W · 7,500–8,500 cd/m² · 3,840 Hz | KEC에 따라 220 V 분기 확인 |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | 공통 음극 · 26.5 kg · 5,000–6,000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · 평균 180 W/m² (166 W) · 최대 550 W/m² (507 W) | 전후면 유지보수 · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | 공통 음극 · 25 kg · 4,500–6,000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · 평균 180 W/m² (180 W) · 효율 향상 35% | IP65/IP65 · 최대 · 사양서 승인 대기 중 |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | 직사광선이 강한 외벽 | Mg · ≈25–26 kg | 5,000 / 8,000 / 10,000 / 12,000 / 14,000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | 이음매 없는 모서리 | 90° · R ≥ 382 mm | 전면 정비 · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | 메인 무대 · 20 kg · 탄소섬유와 마그네슘 합금 · 1 m² = 4 × (500×500 mm) | 256×256 px · 6,000 cd/m² · 3,840 Hz · IP65/IP65 · 평균 ≤195 W/m² · DC 4.6V | 자석식 모듈 500×250 mm · 전후면 유지보수 · 최대 · 사양서 승인 대기 중 |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | 바람이 통하는 날개 화면 · 개구율 65% · 20 kg → 12.5 kg (−37.5%) | 112×112 px · 1,000–4,000 cd/m² · 평균 ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · 최대 · 사양서 승인 대기 중 |
 | Chipshow C-Fit-Easy (960×960×90 mm) | 점포 벽면 | 전면 IP65, 후면 IP54 | 후면 빗물 유입 방지 |
-| Chipshow C-Slim P10 (960×960×90 mm · 승인 사양) | 양면 지주 간판 | 면별 수량 합산 | KEC에 따라 220 V 분기 확인 |
 | Chipshow C-Smart (500×500×75 mm) | 보행자 안내판 | P3.91 또는 P5.95 | 옥외광고물법과 조례 확인 |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | 축제 주 무대 | 높이 0.5 m 단위 | 트러스 허용 하중 검토 |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | 축제 주 무대 | P1.953 GOB – P3.91 | 트러스 허용 하중 검토 |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | 순회공연 | 규격별 케이스 구분 | 돌풍 시 운영 계획 확인 |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | 무대 양쪽 날개 | C-Lite-Plus는 두 높이 지원 | C-Arc는 500×500 mm 전용 |
+| Chipshow C-Arc · 500×500 mm | 무대 양쪽 날개 | 45° | C-Arc는 500×500 mm 전용 |
 
 ## 발주와 현장 반입 전에 무엇을 확인해야 하나요?
+
+### C-Slim (Ma)와 C-Slim (CA)는 어떤 외벽에 적합한가요?
+
+C-Slim (Ma)는 밝기를 5단계로 조절하며 최대 14,000 cd/m²입니다. 마그네슘 합금 캐비닛은 960×960×95 mm로 약 25–26 kg입니다. C-Slim (CA)는 최소 반경 382 mm로 90° 모서리를 매끄럽게 연결하며 깊이는 95 mm이고 전면에서 정비합니다.
+
+### 두 종류의 무대 화면을 연결할 때 발전기 용량은 어떻게 계산하나요?
+
+C-Carbon P3.91과 P8.92 Mesh는 같은 크기의 프레임으로 서로 연결됩니다. 대당 평균 소비전력은 각각 195 W 이하와 150 W 이하입니다. 화면별로 수량을 나누고 확인된 최대 소비전력을 입력한 뒤 발전기 용량과 분기 회로를 검토하세요.
 
 ### 양면 간판의 전원 신청에는 어떤 값이 필요한가요?
 
@@ -75,4 +95,4 @@ KC 적용 대상과 인증 모델을 확인하고 한국전기설비규정(KEC)�
 
 [60fps 3D 구조 점검](https://www.chipshow.com/3d-lab/c-slim-960-outdoor/) · [3D 엔지니어링 랩](https://www.chipshow.com/3d-lab/ko/)
 
-[기술 검토 요청](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20ko%20%C2%B7%20Outdoor%20signage%20engineering%20review)
+[기술 검토 요청](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20ko%20%C2%B7%20Outdoor%20signage%20engineering%20review)

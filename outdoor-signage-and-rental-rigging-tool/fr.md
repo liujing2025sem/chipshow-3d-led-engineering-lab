@@ -1,12 +1,18 @@
 # [Dimensionnez votre enseigne ou votre mur LED de plein air](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/fr/)
 
-Saisissez la baie libre ou les dimensions de scène pour établir le calepinage et la liste de matériel.
+Calepinez une enseigne Chipshow C-Slim ou préparez la fiche d’accroche d’un mur de scène Chipshow C-Carbon.
 
 ## Comment dimensionner une enseigne double face et préparer l’accroche d’un mur de festival ?
 
-Pour une enseigne en façade, relevez la largeur et la hauteur entre les habillages. Avec Chipshow C-Fit-Easy, prévoyez la dépose des modules par l’avant. Chipshow C-Smart permet un calepinage au pas de 0,50 m sur un totem étroit. Sur un mât double face, comptez les deux faces pour établir le bilan de puissance. La fiche signée de Chipshow C-Slim P10 indique 323 W en crête, 106 W en moyenne et 29 kg par dalle. Vérifiez ensuite les horaires d’extinction du RLPi. Pour un festival, une colonne de 2,50 m associe deux grandes dalles et une carrée de la même série, Chipshow C-Shine-Plus, Chipshow C-Rock ou Chipshow C-Lite-Plus. Les ailes courbes Chipshow C-Arc utilisent des carrés. Hors P10, les masses et puissances restent à valider sur fiche technique signée.
+Une baie de 4,80 × 1,92 m reçoit dix dalles Chipshow C-Slim P10 de 29 kg par face. Un totem double face représente donc 580 kg de dalles. Pour le dossier de pose, comparez Alloy DH à 26,5 kg et AlloyPro DH au format 1000×1000 mm à 25 kg.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · Façade ensoleillée · 14 000 cd/m². C-Slim (CA) · Angle sans joint · 90° · R ≥ 382 mm.
+
+Pour une scène de plein air, dix dalles Chipshow C-Carbon P3.91 de 20 kg pèsent 200 kg. À surface égale, dix P8.92 Mesh de 12,5 kg pèsent 125 kg. Le maillage protégé par GOB présente 65 % de vide pour laisser passer le vent.
+
+Scène principale · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. Ailes perméables au vent · P8.92 Mesh 12,5 kg · Surface ouverte 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 France · Enseignes et prestations scéniques de plein air · 230/400V 50Hz
 
@@ -36,14 +42,28 @@ Le calepinage distingue les dalles fixes des dalles de tournée. Pour chaque lig
 
 | Série et cotes | Application | Choix du format | Point de contrôle |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | Totem double face | 29 kg · Moyenne 106 W · Crête 323 W · 7 500–8 500 cd/m² · 3 840 Hz | Vérifier les départs 230 V selon la NF C 15-100. |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | Cathode commune · 26,5 kg · 5 000–6 000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · Moyenne 180 W/m² (166 W) · Crête 550 W/m² (507 W) | Maintenance avant et arrière · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | Cathode commune · 25 kg · 4 500–6 000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · Moyenne 180 W/m² (180 W) · Gain de rendement 35% | IP65/IP65 · Crête · Fiche technique en attente de visa |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | Façade ensoleillée | Mg · ≈25–26 kg | 5 000 / 8 000 / 10 000 / 12 000 / 14 000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | Angle sans joint | 90° · R ≥ 382 mm | Accès avant · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | Scène principale · 20 kg · Fibre de carbone et alliage de magnésium · 1 m² = 4 × (500×500 mm) | 256×256 px · 6 000 cd/m² · 3 840 Hz · IP65/IP65 · Moyenne ≤195 W/m² · DC 4.6V | Modules magnétiques 500×250 mm · Maintenance avant et arrière · Crête · Fiche technique en attente de visa |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | Ailes perméables au vent · Surface ouverte 65% · 20 kg → 12,5 kg (−37,5%) | 112×112 px · 1 000–4 000 cd/m² · Moyenne ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · Crête · Fiche technique en attente de visa |
 | Chipshow C-Fit-Easy (960×960×90 mm) | Devanture | IP65 en face avant, IP54 à l’arrière | Protéger la contre-face. |
-| Chipshow C-Slim P10 (960×960×90 mm · Fiche signée) | Totem double face | Deux jeux de dalles | Vérifier les départs 230 V selon la NF C 15-100. |
 | Chipshow C-Smart (500×500×75 mm) | Entrée de galerie | P3.91 ou P5.95 | Mesurer la saillie autorisée. |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Scène de festival | Dalles de 1 m et de 0,5 m | Faire viser le plan d’accroche. |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Scène de festival | P1.953 GOB – P3.91 | Faire viser le plan d’accroche. |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | Tournée estivale | Conditionnement par hauteur | Contrôler le lest et la portance du sol. |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | Retours de scène | Deux hauteurs pour C-Lite-Plus | C-Arc uniquement en 500×500 mm. |
+| Chipshow C-Arc · 500×500 mm | Retours de scène | 45° | C-Arc uniquement en 500×500 mm. |
 
 ## Quels points valider avant de passer commande ?
+
+### Quand retenir C-Slim (Ma) ou C-Slim (CA) pour une enseigne d’angle ?
+
+C-Slim (Ma) propose cinq niveaux de luminance jusqu’à 14 000 cd/m². Sa dalle en alliage de magnésium de 960×960×95 mm pèse environ 25–26 kg. Pour un retour continu à 90°, C-Slim (CA) demande un rayon minimal de 382 mm et une profondeur de 95 mm avec maintenance par l’avant.
+
+### Comment chiffrer le groupe électrogène pour des ailes ajourées ?
+
+Les cadres C-Carbon P3.91 et P8.92 Mesh s’assemblent directement. Calculez les deux zones séparément. La puissance moyenne atteint au plus 195 W et 150 W par dalle. Saisissez les puissances de crête validées avant de réserver le groupe et faites vérifier les réactions aux points d’accroche.
 
 ### Le RLPi impose-t-il le même horaire à toutes les enseignes ?
 

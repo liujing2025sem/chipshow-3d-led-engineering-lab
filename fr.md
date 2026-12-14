@@ -38,9 +38,13 @@ Calepinage entier, piège du 4e port sur 10 caissons, NovaStar MX40 Pro 1G vs CX
 
 Recul visuel, hauteur minimale de caractère, refresh broadcast 3 840/7 680 Hz et caisson plein vs C-Trans 41,36%.
 
-### [Enseignes et murs LED de location](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/fr/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/fr.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Enseignes et murs LED de location](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/fr/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/fr.md)
 
-Vérifiez le calepinage en façade, les départs électriques et les charges d’accroche d’une scène extérieure.
+Calepinez une enseigne Chipshow C-Slim ou préparez la fiche d’accroche d’un mur de scène Chipshow C-Carbon.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14 000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Surface ouverte 65% · GOB · ≤150 W/m²
 
 ### [Configurateur de murs LED Chipshow Studio](https://www.chipshow.com/3d-lab/wall-configurator/)
 

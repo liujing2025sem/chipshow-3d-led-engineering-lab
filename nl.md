@@ -38,9 +38,13 @@ Hele-kabinet inpassing, 10-kabinetten 4e-poort valkuil, MX40 Pro 1G vs CX40 Pro 
 
 Kijkafstanden, minimale letterhoogte, 3.840/7.680 Hz broadcast/podium refresh en gesloten kast vs C-Trans 41,36% glasgevel.
 
-### [Gevelreclame en verhuurschermen](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/nl/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/nl.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Gevelreclame en verhuurschermen](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/nl/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/nl.md)
 
-Pas de panelen in de sparing of bereken de kolomlast, stroomgroepen en flightcases voor een buitenpodium.
+Bereken de indeling van een Chipshow C-Slim reclamezuil of de hanglast van een Chipshow C-Carbon festivalwand.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14.000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Open oppervlak 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio voor ledwanden](https://www.chipshow.com/3d-lab/wall-configurator/)
 

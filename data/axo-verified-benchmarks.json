@@ -1,5 +1,5 @@
 {
-  "release": "20261214-3d-lab-v4.1-signage-rental",
+  "release": "20261214-3d-lab-v4.2-ccarbon-cslim",
   "catalogVersion": "2026q2-139c0c21a435",
   "cases": [
     {
@@ -2975,7 +2975,7 @@
         },
         "job": {
           "mode": "rental",
-          "sku": "clite",
+          "sku": "crock",
           "pitchUm": 3910,
           "support": "ground",
           "max500": null,
@@ -3026,6 +3026,308 @@
         "refresh": "Hz"
       },
       "source": "Wave 3 Track A · CRM geometry, illustrative user ratings only"
+    },
+    {
+      "id": "fr-ccarbon391",
+      "tool": "T4",
+      "locale": "fr",
+      "input": {
+        "locale": "fr",
+        "opening": {
+          "width": "6.75",
+          "height": "3.85",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "rental",
+          "sku": "ccarbon391",
+          "pitchUm": 3910,
+          "support": "flown",
+          "max500": null,
+          "avg500": null,
+          "kg500": null,
+          "leak500Ua": null,
+          "max1000": null,
+          "avg1000": null,
+          "kg1000": null,
+          "leak1000Ua": null,
+          "denominator": 60,
+          "case500": 6,
+          "case1000": 6
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "sku": "ccarbon391",
+        "fit": {
+          "cols": 6,
+          "rows": 3,
+          "count": 18,
+          "gapWUm": 750000,
+          "gapHUm": 850000
+        },
+        "totalCabinets": 18,
+        "power": {
+          "peakW": null,
+          "averageW": 3510,
+          "weightKg": 360,
+          "circuits": null
+        },
+        "quote": {
+          "mode": "review",
+          "reason": "BOM"
+        },
+        "details": {
+          "n500": 0,
+          "n1000": 18,
+          "rows1000": 3,
+          "rows500": 0,
+          "columnKg": 60.0,
+          "hangingBars": 6,
+          "generatorKva": null,
+          "cases": 3
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Chipshow · hero_flagships_ccarbon_cslim_truth.json · 2026-12-14 · ccarbon391"
+    },
+    {
+      "id": "fr-ccarbon892",
+      "tool": "T4",
+      "locale": "fr",
+      "input": {
+        "locale": "fr",
+        "opening": {
+          "width": "6.75",
+          "height": "3.85",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "rental",
+          "sku": "ccarbon892",
+          "pitchUm": 8920,
+          "support": "ground",
+          "max500": null,
+          "avg500": null,
+          "kg500": null,
+          "leak500Ua": null,
+          "max1000": null,
+          "avg1000": null,
+          "kg1000": null,
+          "leak1000Ua": null,
+          "denominator": 60,
+          "case500": 6,
+          "case1000": 6
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "sku": "ccarbon892",
+        "fit": {
+          "cols": 6,
+          "rows": 3,
+          "count": 18,
+          "gapWUm": 750000,
+          "gapHUm": 850000
+        },
+        "totalCabinets": 18,
+        "power": {
+          "peakW": null,
+          "averageW": 2700,
+          "weightKg": 225,
+          "circuits": null
+        },
+        "quote": {
+          "mode": "review",
+          "reason": "BOM"
+        },
+        "details": {
+          "n500": 0,
+          "n1000": 18,
+          "rows1000": 3,
+          "rows500": 0,
+          "columnKg": 37.5,
+          "hangingBars": 0,
+          "generatorKva": null,
+          "cases": 3
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Chipshow · hero_flagships_ccarbon_cslim_truth.json · 2026-12-14 · ccarbon892"
+    },
+    {
+      "id": "fr-cslim_alloy_dh",
+      "tool": "T4",
+      "locale": "fr",
+      "input": {
+        "locale": "fr",
+        "opening": {
+          "width": "6.75",
+          "height": "3.85",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "cslim_alloy_dh",
+          "pitchUm": 4000,
+          "mount": "pylon",
+          "faces": 1,
+          "service": "rear",
+          "maximum": null,
+          "average": null,
+          "mass": null,
+          "leakUa": null,
+          "nightNits": null,
+          "limitNits": null,
+          "onFc": null,
+          "ambientFc": null
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "sku": "cslim_alloy_dh",
+        "fit": {
+          "cols": 7,
+          "rows": 4,
+          "count": 28,
+          "gapWUm": 30000,
+          "gapHUm": 10000
+        },
+        "totalCabinets": 28,
+        "power": {
+          "peakW": 14196,
+          "averageW": 4648,
+          "weightKg": 742,
+          "circuits": null
+        },
+        "quote": {
+          "mode": "review",
+          "reason": "BOM"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Chipshow · hero_flagships_ccarbon_cslim_truth.json · 2026-12-14 · cslim_alloy_dh"
+    },
+    {
+      "id": "fr-cslim_alloypro_dh",
+      "tool": "T4",
+      "locale": "fr",
+      "input": {
+        "locale": "fr",
+        "opening": {
+          "width": "6.75",
+          "height": "3.85",
+          "unit": "m"
+        },
+        "job": {
+          "mode": "signage",
+          "sku": "cslim_alloypro_dh",
+          "pitchUm": 2970,
+          "mount": "pylon",
+          "faces": 1,
+          "service": "rear",
+          "maximum": null,
+          "average": null,
+          "mass": null,
+          "leakUa": null,
+          "nightNits": null,
+          "limitNits": null,
+          "onFc": null,
+          "ambientFc": null
+        },
+        "supply": {
+          "siteV": 230,
+          "phases": 1,
+          "hz": 50
+        },
+        "branchV": null,
+        "pf": null,
+        "breakerA": null,
+        "factor": null,
+        "baseUa": null
+      },
+      "expected": {
+        "sku": "cslim_alloypro_dh",
+        "fit": {
+          "cols": 6,
+          "rows": 3,
+          "count": 18,
+          "gapWUm": 750000,
+          "gapHUm": 850000
+        },
+        "totalCabinets": 18,
+        "power": {
+          "peakW": null,
+          "averageW": 3240,
+          "weightKg": 450,
+          "circuits": null
+        },
+        "quote": {
+          "mode": "review",
+          "reason": "BOM"
+        }
+      },
+      "units": {
+        "opening": "m",
+        "geometry": "mm",
+        "power": "W",
+        "mass": "kg",
+        "leakage": "µA",
+        "generator": "kVA",
+        "refresh": "Hz"
+      },
+      "source": "Chipshow · hero_flagships_ccarbon_cslim_truth.json · 2026-12-14 · cslim_alloypro_dh"
     }
   ]
 }

@@ -52,7 +52,7 @@ Referencias Verificadas 2026 para España/UE en Contraste Solar, Eurocódigo 1 y
 | Chipshow C-Slim 960 P10 (Valla 15x4, 60 Gabinetes) | 14.400 x 3.840 x 94 mm (55,30 m2) · IP66 frente / IP65 dorso · ≤1.740 kg | D65 ≥5.500 nits garantiza contraste ≥5:1 bajo 100.000 lux directos | 19,38 kW pico → 24,23 kW (1,25x) en 400V 50 Hz; <9,0 mA por RCD 30 mA; UNE-EN 1991-1-4 |
 | Chipshow C-Fit-Easy 960 P6.67 (Pórtico 3x2, 6 Gabinetes) | 2.880 x 1.920 x 130 mm (5,53 m2) · IP65 · 4x4 módulos frontales + puerta 115° | Ajuste entero floor(An/960) x floor(Al/960) sin cortes fraccionarios | 14.600 kWh/año con curva de 3 tramos (62,5% ahorro vespertino) y control nocturno RD 1890/2008 |
 | Chipshow C-Trans P3.91-7.8 (Fachada de 12 Lamas) | 1.000 x 500 x 75 mm · 11 ranuras x 20 mm x 940 mm = 206.800 mm2 | A_open = 206.800 / 500.000 = 41,36% de área libre enmarcada | El 41,36% de hueco NO descuenta viento 1:1; validar coeficiente aerodinámico según BOM |
-| Chipshow C-Tra-KXB / C-Slim VMS (Frontera Exclusiva EN 12966) | Panel de mensaje variable vial con óptica colimada de carretera | Certificado en clases ópticas y térmicas conforme a EN 12966 | EN 12966 aplica SOLO a señalización vial/autopistas, nunca a pantallas DOOH comerciales |
+| Chipshow C-Tra-KXB / C-Slim VMS (Frontera Exclusiva EN 12966) | Panel de mensaje variable vial con óptica colimada de carretera | Certificado en clases ópticas y térmicas conforme a EN 12966 (VMS de autopista) | EN 12966 (VMS de autopista) aplica SOLO a señalización vial/autopistas, nunca a pantallas DOOH comerciales |
 
 ## Preguntas Frecuentes de Ingeniería y Licitación?
 
@@ -64,7 +64,7 @@ El brillo nominal de catálogo se mide en blanco frío sin calibrar (~8.500-9.50
 
 Según IEC 60364-5-53 y el REBT, la corriente de fuga permanente a tierra debe mantenerse por debajo de 9,0 mA por cada diferencial RCD de 30 mA (máximo 14 fuentes conmutadas SMPS de 0,6 mA = 8,4 mA por circuito, repartiendo sobre RCBO trifásicos de 400V 50 Hz). Además, la acometida de 60 gabinetes Chipshow C-Slim 960 P10 se dimensiona a 1,25x potencia pico en blanco pleno (24,23 kW) y no sobre el consumo anual atenuado (14.600 kWh/año).
 
-### ¿El 41,36% de apertura de Chipshow C-Trans reduce el viento un 41,36%, y cuándo es exigible la norma EN 12966?
+### ¿El 41,36% de apertura de Chipshow C-Trans reduce el viento un 41,36%, y cuándo es exigible la norma EN 12966 (VMS de autopista)?
 
 No en ninguno de los dos casos. Aunque Chipshow C-Trans (1.000x500x75 mm, 12 lamas) ofrece exactamente 206.800 / 500.000 = 41,36% de área proyectada libre, la turbulencia oblicua y la succión de fachada impiden descontar viento 1:1 sin estudio estático UNE-EN 1991-1-4. Asimismo, la norma EN 12966 regula exclusivamente paneles viales de tráfico (Chipshow C-Tra-KXB / C-Slim VMS) y nunca pantallas publicitarias DOOH.
 

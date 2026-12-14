@@ -38,9 +38,13 @@
 
 حساب مسافة الرؤية وارتفاع الخط وتردد البث <bdi dir="ltr">3,840/7,680 Hz</bdi> ومقارنة الخزائن المصمتة مع <bdi dir="ltr">C-Trans 41.36%</bdi>.
 
-### [اللوحات الخارجية وشاشات الفعاليات](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ar/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ar.md)
+### [<bdi dir="ltr">Chipshow C-Slim</bdi> · <bdi dir="ltr">Chipshow C-Carbon</bdi> · اللوحات الخارجية وشاشات الفعاليات](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ar/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/ar.md)
 
-احسب عدد الخزائن للواجهة أو المسرح، وراجع التعليق وقدرة المولّد وشحن المعدات.
+حدّد مقاس لوحة <bdi dir="ltr">Chipshow C-Slim</bdi> على الواجهة واحسب وزن شاشة <bdi dir="ltr">Chipshow C-Carbon</bdi> فوق المسرح قبل حجز الرافعة.
+
+<bdi dir="ltr">Chipshow C-Slim</bdi> · <bdi dir="ltr">P10 29 kg</bdi> · <bdi dir="ltr">Alloy DH 26.5 kg</bdi> · <bdi dir="ltr">AlloyPro DH 1000×1000 mm 25 kg</bdi> · <bdi dir="ltr">Ma 14,000 cd/m²</bdi> · <bdi dir="ltr">CA 90°</bdi>
+
+<bdi dir="ltr">Chipshow C-Carbon</bdi> · <bdi dir="ltr">P3.91 1000×1000 mm 20 kg</bdi> · <bdi dir="ltr">DC 4.6V</bdi> · <bdi dir="ltr">≤195 W/m²</bdi> · <bdi dir="ltr">IP65/IP65</bdi> · <bdi dir="ltr">P8.92 Mesh 12.5 kg</bdi> · نسبة الفتحات <bdi dir="ltr">65%</bdi> · <bdi dir="ltr">GOB</bdi> · <bdi dir="ltr">≤150 W/m²</bdi>
 
 ### [تصميم شاشات <bdi dir="ltr">LED</bdi> في <bdi dir="ltr">Chipshow Studio</bdi>](https://www.chipshow.com/3d-lab/wall-configurator/)
 

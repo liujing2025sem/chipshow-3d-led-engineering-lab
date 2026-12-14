@@ -38,9 +38,13 @@ Tam kabin yerleşimi, 10 kabinde 4. port tuzağı, MX40 Pro 1G vs CX40 Pro 5G ka
 
 İzleme mesafesi, minimum okunabilir harf boyu, 3.840/7.680 Hz yayın yenileme hızı ve kapalı kabin vs C-Trans %41,36 cephe.
 
-### [Açık hava tabelaları ve kiralık ekranlar](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/tr/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/tr.md)
+### [Chipshow C-Slim · Chipshow C-Carbon · Açık hava tabelaları ve kiralık ekranlar](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/tr/) · [Markdown](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/tr.md)
 
-Tabela yerleşimini, sahne askı yükünü, jeneratör gücünü ve taşıma sandıklarını hesaplayın.
+Chipshow C-Slim totem tabelanın iki yüzünü planlayın veya Chipshow C-Carbon sahne ekranının askı yükünü hesaplayın.
+
+Chipshow C-Slim · P10 29 kg · Alloy DH 26,5 kg · AlloyPro DH 1000×1000 mm 25 kg · Ma 14.000 cd/m² · CA 90°
+
+Chipshow C-Carbon · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65 · P8.92 Mesh 12,5 kg · Açık alan 65% · GOB · ≤150 W/m²
 
 ### [Chipshow Studio LED ekran yapılandırıcısı](https://www.chipshow.com/3d-lab/wall-configurator/)
 

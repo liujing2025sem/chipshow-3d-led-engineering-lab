@@ -1,12 +1,18 @@
 # [Planeje o painel de LED da fachada ou do palco](https://www.chipshow.com/3d-lab/outdoor-signage-and-rental-rigging-tool/pt-br/)
 
-Use o vão livre para montar a lista de gabinetes e conferir distribuição elétrica, suspensão e transporte.
+Calcule um letreiro dupla face Chipshow C-Slim ou confira o peso do painel Chipshow C-Carbon para um show ao ar livre.
 
 ## Como dimensionar um letreiro de duas faces e separar a carga de um show ao ar livre?
 
-Meça o vão depois de descontar o acabamento. Um letreiro de 2,88 m por 1,92 m comporta seis gabinetes Chipshow C-Slim P10 por face. Com duas faces, são doze gabinetes. A ficha assinada informa 323 W de potência máxima, 106 W de média e 29 kg por unidade. Para uma fachada rente à parede, avalie o acesso frontal do Chipshow C-Fit-Easy. Em totens estreitos, teste o Chipshow C-Smart. Na locação para uma festa de rua, separe as peças por altura e combine apenas gabinetes compatíveis da mesma série, como Chipshow C-Shine-Plus, Chipshow C-Rock ou Chipshow C-Lite-Plus. O Chipshow C-Arc usa peças quadradas nas curvas. Fora do P10, potência e massa aguardam assinatura da ficha técnica. Antes de fechar o gerador, confirme com a produção as tensões disponíveis no quadro do palco.
+Um vão de 2,88 × 1,92 m comporta seis gabinetes Chipshow C-Slim P10 de 29 kg por face. Com doze gabinetes, o letreiro pesa 348 kg sem a estrutura. Compare o Alloy DH de 26,5 kg com o AlloyPro DH de 1000×1000 mm e 25 kg antes de definir os pontos de fixação.
 
-## Chipshow C-Slim 960 P10
+C-Slim (Ma) · Fachada ensolarada · 14.000 cd/m². C-Slim (CA) · Quina contínua · 90° · R ≥ 382 mm.
+
+Em um trio elétrico ou palco de rua, separe o painel central Chipshow C-Carbon P3.91 de 20 kg das laterais P8.92 Mesh de 12,5 kg por gabinete. A malha com proteção GOB deixa 65% da área aberta para a passagem do vento.
+
+Palco principal · P3.91 1000×1000 mm 20 kg · DC 4.6V · ≤195 W/m² · IP65/IP65. Laterais permeáveis ao vento · P8.92 Mesh 12,5 kg · Área aberta 65% · GOB · ≤150 W/m².
+
+## Chipshow C-Slim P10 Outdoor
 
 Brasil · Comunicação visual e locação para eventos · 127/220/380V 60Hz
 
@@ -36,14 +42,28 @@ Separe no orçamento os materiais fixos, a diária da estrutura e a logística d
 
 | Série e dimensões | Aplicação | Composição | Conferência no local |
 | --- | --- | --- | --- |
+| Chipshow C-Slim P10 Outdoor · 960×960×90 mm | Painel em poste | 29 kg · Média 106 W · Pico 323 W · 7.500–8.500 cd/m² · 3.840 Hz | Conferir os circuitos de 127 V ou 220 V. |
+| Chipshow C-Slim Alloy DH · 960×960×90 mm | Cátodo comum · 26,5 kg · 5.000–6.000 cd/m² | P4/P4.44/P5/P5.71/P6.67/P8/P10 · Média 180 W/m² (166 W) · Pico 550 W/m² (507 W) | Manutenção frontal e traseira · IP65/IP65 · −20°C … +50°C |
+| Chipshow C-Slim AlloyPro DH · 1000×1000 mm | Cátodo comum · 25 kg · 4.500–6.000 cd/m² | P2.97/P3.91/P4.81/P6.25/P7.81/P10.42 · Média 180 W/m² (180 W) · Ganho de eficiência 35% | IP65/IP65 · Pico · Aguardando assinatura da ficha técnica |
+| Chipshow C-Slim (Ma) · 960×960×95 mm | Fachada ensolarada | Mg · ≈25–26 kg | 5.000 / 8.000 / 10.000 / 12.000 / 14.000 cd/m² |
+| Chipshow C-Slim (CA) · 560–600×960×95 mm | Quina contínua | 90° · R ≥ 382 mm | Acesso frontal · 95 mm |
+| Chipshow C-Carbon P3.91 · 1000×1000 mm | Palco principal · 20 kg · Fibra de carbono e liga de magnésio · 1 m² = 4 × (500×500 mm) | 256×256 px · 6.000 cd/m² · 3.840 Hz · IP65/IP65 · Média ≤195 W/m² · DC 4.6V | Módulos magnéticos 500×250 mm · Manutenção frontal e traseira · Pico · Aguardando assinatura da ficha técnica |
+| Chipshow C-Carbon P8.92 Mesh (GOB) · 1000×1000 mm | Laterais permeáveis ao vento · Área aberta 65% · 20 kg → 12,5 kg (−37,5%) | 112×112 px · 1.000–4.000 cd/m² · Média ≤150 W/m² | C-Carbon P3.91 ↔ P8.92 · Pico · Aguardando assinatura da ficha técnica |
 | Chipshow C-Fit-Easy (960×960×90 mm) | Fachada de loja | IP65 na frente e IP54 atrás | Resguardar a traseira da chuva. |
-| Chipshow C-Slim P10 (960×960×90 mm · Ficha assinada) | Painel em poste | Somar as duas faces | Conferir os circuitos de 127 V ou 220 V. |
 | Chipshow C-Smart (500×500×75 mm) | Totem de entrada | P3.91 ou P5.95 | Checar a lei municipal de anúncios. |
-| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Palco de festival | Alturas de 0,5 m e 1 m | Validar as barras com a equipe de rigging. |
+| Chipshow C-Shine-Plus (500×500 + 500×1000 mm) | Palco de festival | P1.953 GOB – P3.91 | Validar as barras com a equipe de rigging. |
 | Chipshow C-Rock (500×500 + 500×1000 mm) | Turnê | Cases separados por tamanho | Revisar a ação do vento conforme a ABNT NBR 6123. |
-| Chipshow C-Lite-Plus / C-Arc (500×500 & 500×1000 mm) | Laterais curvas | C-Lite-Plus aceita as duas alturas | C-Arc usa apenas 500×500 mm. |
+| Chipshow C-Arc · 500×500 mm | Laterais curvas | 45° | C-Arc usa apenas 500×500 mm. |
 
 ## O que conferir antes de fechar o pedido?
+
+### Quando usar C-Slim (Ma) ou C-Slim (CA) em uma loja de esquina?
+
+O C-Slim (Ma) tem cinco níveis de brilho até 14.000 cd/m². O gabinete de liga de magnésio mede 960×960×95 mm e pesa cerca de 25–26 kg. Para uma curva contínua de 90°, o C-Slim (CA) permite raio mínimo de 382 mm, profundidade de 95 mm e manutenção frontal.
+
+### Como calcular o gerador para um palco com laterais vazadas?
+
+Os gabinetes C-Carbon P3.91 e P8.92 Mesh se encaixam entre si. Calcule cada trecho em separado. As médias por gabinete chegam a 195 W e 150 W, respectivamente. Informe a potência de pico confirmada de cada modelo e confira a tensão de saída do quadro antes de reservar o gerador.
 
 ### A rede de 380 V do pavilhão atende ao painel?
 
@@ -75,4 +95,4 @@ Solicite a lista de materiais assinada com fontes, módulos de reposição do me
 
 [Inspecionar em 3D 60fps](https://www.chipshow.com/3d-lab/c-slim-960-outdoor/) · [Laboratório 3D](https://www.chipshow.com/3d-lab/pt-br/)
 
-[Solicitar análise técnica](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20960%20P10%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20signage%20engineering%20review)
+[Solicitar análise técnica](mailto:manager@chipshow.com?subject=Chipshow%20C-Slim%20P10%20Outdoor%20%C2%B7%20pt-BR%20%C2%B7%20Outdoor%20signage%20engineering%20review)
